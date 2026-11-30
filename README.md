@@ -2,6 +2,8 @@
 
 Personal study site built from Schulich MD lecture slides.
 
+**Live site:** https://mednotes-851.pages.dev (Cloudflare Pages, rebuilds automatically on every push to `main`; output directory `docs`).
+
 ```
 Courses
 ├── Foundations of Medicine
@@ -20,8 +22,7 @@ python3 -m http.server -d docs 8000   # preview at http://localhost:8000
 ```
 
 No dependencies beyond Python 3. The output in `docs/` is plain static HTML, so it
-can be served by GitHub Pages (Settings → Pages → branch `main`, folder `/docs`),
-Netlify, or anything else.
+is served by Cloudflare Pages straight from `docs/` (no build command).
 
 ## Layout
 
