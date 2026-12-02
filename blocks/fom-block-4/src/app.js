@@ -2,7 +2,7 @@
 /* ---------- index ---------- */
 const LEC=[];const BY={};
 B4.weeks.forEach(w=>w.groups.forEach(g=>g.lectures.forEach(l=>{l.week=w;l.group=g;LEC.push(l);BY[l.id]=l;})));
-const MAPS=(B4.maps||[]).map(m=>{const flows=parseFlows(m.f);const lecs=new Set();const walk=n=>{if(n.src)lecs.add(n.src);n.kids.forEach(walk);};flows.forEach(x=>walk(x.root));flows.forEach(x=>{x.lecs=new Set();const w=n=>{if(n.src)x.lecs.add(n.src);n.kids.forEach(w);};w(x.root);});return {...m,flows,lecs};});
+const MAPS=(B4.maps||[]).map(m=>{const flows=parseFlows(m.f);const lecs=new Set();flows.forEach(x=>x.lecs.forEach(v=>lecs.add(v)));return {...m,flows,lecs};});
 LEC.forEach(l=>{l.story=(B4.story||{})[l.id]||'';l.maps=MAPS.filter(m=>m.lecs.has(l.id));});
 LEC.forEach(l=>{const c=(B4.cal||{})[l.id];if(!c)return;l.exam=c.exam;l.secs.forEach(s=>{if(c.tier&&c.tier[s.t])s.y=c.tier[s.t];if(c.why&&c.why[s.t])s.w=c.why[s.t];});if(c.q&&c.q.length)l.quiz=c.q.concat(l.quiz);});
 const WK={};B4.weeks.forEach(w=>WK['w'+w.n]=w);
@@ -138,7 +138,7 @@ function viewLecture(l,tab){
  pane(l);
 }
 function pane(l){
- stopAllViz();const p=$('#pane');
+ stopAllViz();const p=$('#pane');main.classList.toggle('wide',curTab==='flow');
  if(curTab==='learn')learn(p,l);
  else if(curTab==='flow')flows(p,l);
  else if(curTab==='rr')rapid(p,l);
@@ -267,40 +267,56 @@ document.addEventListener('keydown',e=>{if(keyH)keyH(e);});
 
 /* ---------- router ---------- */
 
-/* ---------- flowcharts ---------- */
+/* ---------- flowcharts (swimlane) ---------- */
+function splitMeta(s){let k=false,src='';s=s.trim();if(/\s\*$/.test(s)){k=true;s=s.replace(/\s*\*$/,'');}const m=s.match(/\s*\{([\w-]+)\}\s*$/);if(m){src=m[1];s=s.slice(0,m.index);}if(/\s\*$/.test(s)){k=true;s=s.replace(/\s*\*$/,'');}return {s:s.trim(),k,src};}
+function parseBox(raw){const {s,k,src}=splitMeta(raw);const [t,rest]=s.split(/\s\|\s?|\|$/);const b=(rest||'').split(/;\s+/).map(x=>x.trim()).filter(Boolean);return {t:(t||'').trim(),b,k,src};}
 function parseFlows(src){
- const out=[];let cur=null;const stack=[];
+ const out=[];let c=null,col=null,grp=null;
  src.split('\n').forEach(line=>{
-  if(!line.trim())return;
-  if(line.startsWith('@')){let L=line.slice(1);let src='';const sm=L.match(/\s*\{([\w-]+)\}\s*$/);if(sm){src=sm[1];L=L.slice(0,sm.index);}const [m0,how]=L.split('||');const [t,d]=m0.split('|');cur={t:t.trim(),d:(d||'').trim(),how:(how||'').trim(),src,root:null};out.push(cur);stack.length=0;return;}
-  if(!cur)return;
-  const ind=line.match(/^ */)[0].length/2;let s=line.trim();
-  let k=false;if(/\s\*$/.test(s)||s==='*'){k=true;s=s.replace(/\s*\*$/,'');}
-  let lab='';const m=s.match(/^\[([^\]]*)\]\s*/);if(m){lab=m[1];s=s.slice(m[0].length);}
-  let src='';const sm=s.match(/\s*\{([\w-]+)\}\s*$/);if(sm){src=sm[1];s=s.slice(0,sm.index);}
-  let how='';const hi=s.indexOf(' || ');if(hi>-1){how=s.slice(hi+4).trim();s=s.slice(0,hi);}
-  let [t,d]=s.split(' | ');t=(t||'').trim();d=(d||'').trim();
-  if(!t){t=lab;lab='';}
-  const n={t,d,how,lab,k,src,kids:[]};
-  if(ind===0||!stack.length){cur.root=n;stack.length=0;stack.push(n);return;}
-  stack.length=Math.min(stack.length,ind);const par=stack[stack.length-1]||cur.root;par.kids.push(n);stack.push(n);
+  const L=line.trim();if(!L)return;
+  if(L.startsWith('@')){c={t:L.slice(1).trim(),lines:[],rows:[],cols:[],groups:[],lecs:new Set()};out.push(c);col=null;grp=null;return;}
+  if(!c)return;
+  if(L.startsWith('!')){c.lines.push(L.slice(1).trim());return;}
+  if(L.startsWith('rows:')){c.rows=L.slice(5).split('|').map(x=>{const [k,l]=x.split('=');return {k:k.trim(),l:(l||k).trim()};});return;}
+  if(L==='##.'){grp=null;return;}
+  if(L.startsWith('##')){const [t,sub]=L.slice(2).split('|');grp={t:t.trim(),sub:(sub||'').trim(),start:c.cols.length,span:0};c.groups.push(grp);return;}
+  if(L.startsWith('#')){const m=splitMeta(L.slice(1));const [t,sub]=m.s.split('|');col={t:t.trim(),sub:(sub||'').trim(),k:m.k,src:m.src,cells:{},grp};if(grp)grp.span++;c.cols.push(col);if(m.src)c.lecs.add(m.src);return;}
+  const mm=L.match(/^([A-Z]+):\s*(.*)$/);
+  if(mm&&col){const boxes=mm[2].split(/\s;;\s/).map(parseBox);boxes.forEach(b=>b.src&&c.lecs.add(b.src));col.cells[mm[1]]=boxes;}
  });
- return out.filter(f=>f.root);
+ return out;
 }
-function flowNode(n,here){
- const sl=n.src&&BY[n.src]?`<a class="fsrc" href="#${n.src}" title="From: ${esc(BY[n.src].title)}">${esc(BY[n.src].short||BY[n.src].title)}</a>`:'';
- const box=`<div class="fn${n.k?' fk':''}${n.kids.length?'':' fleaf'}${here&&n.src===here?' fhere':''}">${n.lab?`<span class="fel">${esc(n.lab)}</span>`:''}<span class="ft">${esc(n.t)}</span>${n.d?`<span class="fd">${esc(n.d)}</span>`:''}${n.how?`<span class="fhow"><b>How to decide</b>${esc(n.how)}</span>`:''}<span class="fmeta">${n.k?'<span class="fstar" title="Tested on past exams">★ tested</span>':''}${sl}</span></div>`;
- return `<li>${box}${n.kids.length?`<ul${n.kids.length>3?' class="wrap"':''}>${n.kids.map(c=>flowNode(c,here)).join('')}</ul>`:''}</li>`;
+const ROWKIND=k=>/^(TELL|HOW|LAB|STORY|FOUND|TIME|CSF|USE)$/.test(k)?'tell':/^(AVOID|TRAP|LIMIT|NOT|WATCH)$/.test(k)?'avoid':/^(DO|CHOOSE|TREAT|WEAR|NEXT|ACT)$/.test(k)?'do':/^(WORRY)$/.test(k)?'warn':'info';
+function boxHTML(b,here,cs){
+ const sl=b.src&&b.src!==cs&&BY[b.src]?`<a class="fsrc" href="#${b.src}" title="From: ${esc(BY[b.src].title)}">${esc(BY[b.src].title)}</a>`:'';
+ return `<div class="bx${b.k?' fk':''}${here&&b.src===here?' fhere':''}">${b.t&&b.t!=='—'?`<b class="bxt">${esc(b.t)}</b>`:''}${b.b.length?`<ul>${b.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${b.k?'<span class="bxstar" title="Tested on past exams">★</span>':''}${sl?`<span class="fmeta">${sl}</span>`:''}</div>`;
 }
-const FHELP=`<p class="small fhelp">Read each chart from the top down. Grey tags on a box are the finding that sends you down that branch. Blue <b>How to decide</b> notes tell you what to look at to choose a branch. <span class="fstar">★ tested</span> = has come up on past exams. Small coloured tags show which lecture a step comes from (tap to go there). Dotted words = tap for a definition.</p>`;
-function flowCard(f,i,here){return `<section class="flow card"><header><h2>${esc(f.t)}</h2>${f.d?`<p class="fq">${esc(f.d)}</p>`:''}${f.how?`<div class="fhowh"><b>How to answer this question</b>${esc(f.how)}</div>`:''}</header><div class="ftree"><ul>${flowNode(f.root,here)}</ul></div></section>`;}
-function fitTrees(root){requestAnimationFrame(()=>root.querySelectorAll('.ftree').forEach(t=>{if(t.scrollWidth>t.clientWidth+4){t.scrollLeft=(t.scrollWidth-t.clientWidth)/2;if(!t.previousElementSibling||!t.previousElementSibling.classList.contains('fscroll')){const h=document.createElement('p');h.className='fscroll';h.textContent='↔ Wide chart: scroll sideways to see every branch.';t.before(h);}}}));}
+function flowCard(c,i,here){
+ const N=c.cols.length,R=c.rows.length,hasG=c.groups.length>0;
+ const rowStart=hasG?4:3;let h='';
+ h+=`<div class="slbus" style="grid-row:1;grid-column:2/-1"></div>`;
+ c.cols.forEach((col,ci)=>{
+  const gc=ci+2,cc='c'+(ci%7);
+  if(hasG){const g=c.groups.find(g=>g.start===ci);if(g)h+=`<div class="slgrp" style="grid-row:2;grid-column:${gc}/span ${g.span}"><b>${esc(g.t)}</b>${g.sub?`<span>${esc(g.sub)}</span>`:''}</div>`;else if(!col.grp)h+=`<div class="slgrp blank" style="grid-row:2;grid-column:${gc}"></div>`;}
+  h+=`<div class="slch ${cc}${col.k?' fk':''}${here&&col.src===here?' fhere':''}" style="grid-row:${rowStart-1};grid-column:${gc}"><b>${esc(col.t)}</b>${col.sub?`<span>${esc(col.sub)}</span>`:''}${col.src&&BY[col.src]?`<a class="slsrc" href="#${col.src}">${esc(BY[col.src].title)}</a>`:''}</div>`;
+  let prev=true;
+  c.rows.forEach((r,ri)=>{
+   const bx=col.cells[r.k];const last=ri===R-1;
+   h+=`<div class="slc ${cc} r-${ROWKIND(r.k)}${bx?(prev?' arr':''):' empty'}${last?' last':''}" data-row="${esc(r.l)}" style="grid-row:${rowStart+ri};grid-column:${gc}">${bx?`<span class="rowtag">${esc(r.l)}</span>`:''}${bx?(bx.length>1?`<div class="split">${bx.map(b=>boxHTML(b,here,col.src)).join('')}</div>`:boxHTML(bx[0],here,col.src)):''}</div>`;
+   if(bx)prev=true;
+  });
+ });
+ c.rows.forEach((r,ri)=>{h+=`<div class="slrl r-${ROWKIND(r.k)}" style="grid-row:${rowStart+ri};grid-column:1"><span>${esc(r.l)}</span></div>`;});
+ return `<section class="sl card"><div class="slhd"><b>${esc(c.t)}</b>${c.lines.map(x=>`<span>${esc(x)}</span>`).join('')}</div><div class="slwrap"><div class="slg" style="--n:${N};grid-template-columns:34px repeat(${N},minmax(${N>5?172:190}px,1fr))">${h}</div></div></section>`;
+}
+const FHELP=`<p class="small fhelp">Each chart starts with a dark summary box: the overall logic and key rules. Every <b>column</b> is one branch of the decision. The <b>row labels</b> on the left are the questions every column answers, top to bottom. <span class="lgd tell">Blue</span> = how you tell, <span class="lgd do">green</span> = what to do, <span class="lgd avoid">red</span> = traps to avoid. <span class="fstar">★</span> = on past exams. Each column header links to its main lecture; grey tags mark boxes from a different lecture. Dotted words = tap for a definition.</p>`;
+function fitTrees(root){requestAnimationFrame(()=>root.querySelectorAll('.slwrap').forEach(t=>{if(t.scrollWidth>t.clientWidth+4){if(!t.previousElementSibling||!t.previousElementSibling.classList.contains('fscroll')){const h=document.createElement('p');h.className='fscroll';h.textContent='↔ Wide chart: scroll sideways to see every column.';t.before(h);}}}));}
 function flows(p,l){
  if(!l.maps.length){p.innerHTML='<p class="note">This lecture isn\'t part of a concept flowchart yet.</p>';return;}
  p.innerHTML=`<p class="lead">Flowcharts here are organised by <b>concept</b>, not by lecture, so you can see how this lecture connects to the rest of the block. Steps from <b>this lecture</b> are outlined in colour.</p>`+FHELP+
   l.maps.map(m=>{const fs=m.flows.filter(f=>f.lecs.has(l.id));return `<div class="mapgrp"><div class="maph"><div><span class="kick">Concept</span><h2>${esc(m.title)}</h2><p>${esc(m.blurb)}</p></div><a class="btn" href="#map-${m.id}">Open the whole concept (${m.flows.length} charts) →</a></div>${fs.map((f,i)=>flowCard(f,i,l.id)).join('')}</div>`;}).join('')+
   `<div class="endbox"><b>Can you redraw these from memory?</b><span>Cover a chart, sketch it on paper, then compare. That's the fastest way to organise this in your head.</span><div class="row"><a class="btn" href="#flowcharts">All concept flowcharts</a><button class="btn saf" data-jump="quiz">Quiz yourself →</button></div></div>`;
- glossify(p,'.fn .ft, .fn .fd, .fhow, .fhowh, .maph p');fitTrees(p);
+ glossify(p,'.bx, .slhd span, .maph p');fitTrees(p);
  p.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>{curTab=b.dataset.jump;main.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x.dataset.t===curTab));pane(l);$('.tabs').scrollIntoView({behavior:'smooth'});});
 }
 function viewMaps(){
@@ -310,11 +326,11 @@ function viewMaps(){
 }
 function viewMap(m){
  const i=MAPS.indexOf(m),prev=MAPS[i-1],next=MAPS[i+1];
- main.innerHTML=`<div class="crumb"><a href="#home">Home</a> › <a href="#flowcharts">Flowcharts</a> › ${esc(m.title)}</div><div class="lh"><h1>${esc(m.title)}</h1><div class="meta"><span>${m.flows.length} charts</span><span>Draws on: ${[...m.lecs].filter(x=>BY[x]).map(x=>`<a href="#${x}">${esc(BY[x].title)}</a>`).join(', ')}</span></div></div>
+ main.classList.add('wide');main.innerHTML=`<div class="crumb"><a href="#home">Home</a> › <a href="#flowcharts">Flowcharts</a> › ${esc(m.title)}</div><div class="lh"><h1>${esc(m.title)}</h1><div class="meta"><span>${m.flows.length} charts</span><span>Draws on: ${[...m.lecs].filter(x=>BY[x]).map(x=>`<a href="#${x}">${esc(BY[x].title)}</a>`).join(', ')}</span></div></div>
  <p class="lead">${esc(m.blurb)}</p>${FHELP}<nav class="toc card"><b>Charts in this concept</b><ol>${m.flows.map((f,k)=>`<li><a href="#" data-fk="${k}">${esc(f.t)}</a></li>`).join('')}</ol></nav>
  ${m.flows.map((f,k)=>`<div id="mf${k}">${flowCard(f,k,null)}</div>`).join('')}
  <div class="pn">${prev?`<a class="btn" href="#map-${prev.id}">← ${esc(prev.title)}</a>`:'<span></span>'}${next?`<a class="btn" href="#map-${next.id}">${esc(next.title)} →</a>`:''}</div>`;
- glossify(main,'.fn .ft, .fn .fd, .fhow, .fhowh, .lead');fitTrees(main);
+ glossify(main,'.bx, .slhd span, .lead');fitTrees(main);
  main.querySelectorAll('[data-fk]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById('mf'+a.dataset.fk).scrollIntoView({behavior:'smooth'});});
 }
 /* ---------- glossary ---------- */
@@ -363,7 +379,7 @@ function viewGlossary(){
 }
 function route(){
  const id=(location.hash||'#home').slice(1);
- keyH=null;closeSide();stopAllViz();
+ keyH=null;closeSide();stopAllViz();main.classList.remove('wide');
  if(BY[id]){main.dataset.wk=BY[id].week.n;viewLecture(BY[id]);drawSide(id);
   if(pendingSec>-1){const s=document.getElementById(id+'-s'+pendingSec);pendingSec=-1;if(s){if(getComputedStyle(s).display==='none')setHY(false);const s2=document.getElementById(s.id);s2.open=true;setTimeout(()=>{s2.scrollIntoView({block:'start'});s2.classList.add('flash');},30);return;}}
  }
