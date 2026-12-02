@@ -272,15 +272,16 @@ function parseFlows(src){
  const out=[];let cur=null;const stack=[];
  src.split('\n').forEach(line=>{
   if(!line.trim())return;
-  if(line.startsWith('@')){let L=line.slice(1);let src='';const sm=L.match(/\s*\{([\w-]+)\}\s*$/);if(sm){src=sm[1];L=L.slice(0,sm.index);}const [t,d]=L.split('|');cur={t:t.trim(),d:(d||'').trim(),src,root:null};out.push(cur);stack.length=0;return;}
+  if(line.startsWith('@')){let L=line.slice(1);let src='';const sm=L.match(/\s*\{([\w-]+)\}\s*$/);if(sm){src=sm[1];L=L.slice(0,sm.index);}const [m0,how]=L.split('||');const [t,d]=m0.split('|');cur={t:t.trim(),d:(d||'').trim(),how:(how||'').trim(),src,root:null};out.push(cur);stack.length=0;return;}
   if(!cur)return;
   const ind=line.match(/^ */)[0].length/2;let s=line.trim();
   let k=false;if(/\s\*$/.test(s)||s==='*'){k=true;s=s.replace(/\s*\*$/,'');}
   let lab='';const m=s.match(/^\[([^\]]*)\]\s*/);if(m){lab=m[1];s=s.slice(m[0].length);}
   let src='';const sm=s.match(/\s*\{([\w-]+)\}\s*$/);if(sm){src=sm[1];s=s.slice(0,sm.index);}
+  let how='';const hi=s.indexOf(' || ');if(hi>-1){how=s.slice(hi+4).trim();s=s.slice(0,hi);}
   let [t,d]=s.split(' | ');t=(t||'').trim();d=(d||'').trim();
   if(!t){t=lab;lab='';}
-  const n={t,d,lab,k,src,kids:[]};
+  const n={t,d,how,lab,k,src,kids:[]};
   if(ind===0||!stack.length){cur.root=n;stack.length=0;stack.push(n);return;}
   stack.length=Math.min(stack.length,ind);const par=stack[stack.length-1]||cur.root;par.kids.push(n);stack.push(n);
  });
@@ -288,17 +289,18 @@ function parseFlows(src){
 }
 function flowNode(n,here){
  const sl=n.src&&BY[n.src]?`<a class="fsrc" href="#${n.src}" title="From: ${esc(BY[n.src].title)}">${esc(BY[n.src].short||BY[n.src].title)}</a>`:'';
- const box=`<div class="fn${n.k?' fk':''}${n.kids.length?'':' fleaf'}${here&&n.src===here?' fhere':''}">${n.lab?`<span class="fel">${esc(n.lab)}</span>`:''}<span class="ft">${esc(n.t)}</span>${n.d?`<span class="fd">${esc(n.d)}</span>`:''}<span class="fmeta">${n.k?'<span class="fstar" title="Tested on past exams">★ tested</span>':''}${sl}</span></div>`;
- return `<li>${box}${n.kids.length?`<ul>${n.kids.map(c=>flowNode(c,here)).join('')}</ul>`:''}</li>`;
+ const box=`<div class="fn${n.k?' fk':''}${n.kids.length?'':' fleaf'}${here&&n.src===here?' fhere':''}">${n.lab?`<span class="fel">${esc(n.lab)}</span>`:''}<span class="ft">${esc(n.t)}</span>${n.d?`<span class="fd">${esc(n.d)}</span>`:''}${n.how?`<span class="fhow"><b>How to decide</b>${esc(n.how)}</span>`:''}<span class="fmeta">${n.k?'<span class="fstar" title="Tested on past exams">★ tested</span>':''}${sl}</span></div>`;
+ return `<li>${box}${n.kids.length?`<ul${n.kids.length>3?' class="wrap"':''}>${n.kids.map(c=>flowNode(c,here)).join('')}</ul>`:''}</li>`;
 }
-const FHELP=`<p class="small fhelp">Read each chart left → right (top → down on phones). Grey tags are the question you ask at each step. <span class="fstar">★ tested</span> = has come up on past exams. Small coloured tags show which lecture a step comes from (tap to go there). Dotted words = tap for a definition.</p>`;
-function flowCard(f,i,here){return `<section class="flow card"><header><h2>${esc(f.t)}</h2>${f.d?`<p>${esc(f.d)}</p>`:''}</header><div class="ftree"><ul>${flowNode(f.root,here)}</ul></div></section>`;}
+const FHELP=`<p class="small fhelp">Read each chart from the top down. Grey tags on a box are the finding that sends you down that branch. Blue <b>How to decide</b> notes tell you what to look at to choose a branch. <span class="fstar">★ tested</span> = has come up on past exams. Small coloured tags show which lecture a step comes from (tap to go there). Dotted words = tap for a definition.</p>`;
+function flowCard(f,i,here){return `<section class="flow card"><header><h2>${esc(f.t)}</h2>${f.d?`<p class="fq">${esc(f.d)}</p>`:''}${f.how?`<div class="fhowh"><b>How to answer this question</b>${esc(f.how)}</div>`:''}</header><div class="ftree"><ul>${flowNode(f.root,here)}</ul></div></section>`;}
+function fitTrees(root){requestAnimationFrame(()=>root.querySelectorAll('.ftree').forEach(t=>{if(t.scrollWidth>t.clientWidth+4){t.scrollLeft=(t.scrollWidth-t.clientWidth)/2;if(!t.previousElementSibling||!t.previousElementSibling.classList.contains('fscroll')){const h=document.createElement('p');h.className='fscroll';h.textContent='↔ Wide chart: scroll sideways to see every branch.';t.before(h);}}}));}
 function flows(p,l){
  if(!l.maps.length){p.innerHTML='<p class="note">This lecture isn\'t part of a concept flowchart yet.</p>';return;}
  p.innerHTML=`<p class="lead">Flowcharts here are organised by <b>concept</b>, not by lecture, so you can see how this lecture connects to the rest of the block. Steps from <b>this lecture</b> are outlined in colour.</p>`+FHELP+
   l.maps.map(m=>{const fs=m.flows.filter(f=>f.lecs.has(l.id));return `<div class="mapgrp"><div class="maph"><div><span class="kick">Concept</span><h2>${esc(m.title)}</h2><p>${esc(m.blurb)}</p></div><a class="btn" href="#map-${m.id}">Open the whole concept (${m.flows.length} charts) →</a></div>${fs.map((f,i)=>flowCard(f,i,l.id)).join('')}</div>`;}).join('')+
   `<div class="endbox"><b>Can you redraw these from memory?</b><span>Cover a chart, sketch it on paper, then compare. That's the fastest way to organise this in your head.</span><div class="row"><a class="btn" href="#flowcharts">All concept flowcharts</a><button class="btn saf" data-jump="quiz">Quiz yourself →</button></div></div>`;
- glossify(p,'.fn .ft, .fn .fd, .maph p');
+ glossify(p,'.fn .ft, .fn .fd, .fhow, .fhowh, .maph p');fitTrees(p);
  p.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>{curTab=b.dataset.jump;main.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x.dataset.t===curTab));pane(l);$('.tabs').scrollIntoView({behavior:'smooth'});});
 }
 function viewMaps(){
@@ -312,7 +314,7 @@ function viewMap(m){
  <p class="lead">${esc(m.blurb)}</p>${FHELP}<nav class="toc card"><b>Charts in this concept</b><ol>${m.flows.map((f,k)=>`<li><a href="#" data-fk="${k}">${esc(f.t)}</a></li>`).join('')}</ol></nav>
  ${m.flows.map((f,k)=>`<div id="mf${k}">${flowCard(f,k,null)}</div>`).join('')}
  <div class="pn">${prev?`<a class="btn" href="#map-${prev.id}">← ${esc(prev.title)}</a>`:'<span></span>'}${next?`<a class="btn" href="#map-${next.id}">${esc(next.title)} →</a>`:''}</div>`;
- glossify(main,'.fn .ft, .fn .fd, .lead');
+ glossify(main,'.fn .ft, .fn .fd, .fhow, .fhowh, .lead');fitTrees(main);
  main.querySelectorAll('[data-fk]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById('mf'+a.dataset.fk).scrollIntoView({behavior:'smooth'});});
 }
 /* ---------- glossary ---------- */
