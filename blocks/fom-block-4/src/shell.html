@@ -699,6 +699,21 @@ main.wide{max-width:min(1500px,100%)}
 .slc .rowtag{display:none}
 @media(max-width:760px){.slc .rowtag{display:block;font:800 10.5px "Inter Tight";letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin:0 0 4px 2px}.r-tell .rowtag{color:var(--sky)}.r-do .rowtag{color:var(--ok)}.r-avoid .rowtag{color:var(--bad)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.lfigs{display:grid;gap:12px;margin:14px 0 4px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.lfigs.n1{grid-template-columns:minmax(0,560px)}
+.lfhd{grid-column:1/-1;font:700 12px "Inter Tight";letter-spacing:.04em;text-transform:uppercase;color:var(--vio)}
+.lfhd::before{content:"🖼 "}
+.lfig{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:light-dark(#fff,#151b24)}
+.lfbtn{display:block;width:100%;padding:0;border:0;background:light-dark(#f4f5f7,#0d1117);cursor:zoom-in}
+.lfbtn img{display:block;width:100%;max-height:300px;object-fit:contain}
+.lfig figcaption{padding:8px 11px 10px;font-size:13.5px;line-height:1.45;color:var(--ink)}
+.lfig figcaption span{display:block;margin-top:3px;font-size:11.5px;color:var(--mute)}
+.lbox{position:fixed;inset:0;z-index:999;background:rgba(5,8,12,.88);display:flex;align-items:center;justify-content:center;padding:18px;cursor:zoom-out}
+.lbox figure{margin:0;max-width:min(1200px,96vw);text-align:center}
+.lbox img{max-width:100%;max-height:82vh;border-radius:8px;background:#fff;cursor:default}
+.lbox figcaption{color:#e8ecf1;font-size:14px;margin-top:8px}.lbox figcaption span{display:block;color:#9aa6b4;font-size:12px}
+.lbx{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:#fff2;color:#fff;font-size:18px;cursor:pointer}
 </style>
 </head>
 <body>

@@ -161,7 +161,7 @@ function learn(p,l){
  G.forEach(g=>{
   h+=`<section class="obj ${done[g.i]?'done':''}" id="${l.id}-o${g.i}"><header class="objh"><span class="onum">${g.i+1}</span><h2>${esc(g.o)}</h2><label class="mast"><input type="checkbox" data-i="${g.i}" ${done[g.i]?'checked':''}><span>I can explain this</span></label></header>`;
   if(!g.secs.length){const k=l.secs.findIndex(s=>s.lo.includes(g.i+1));const pg=k>-1?l.secs[k].lo[0]:1;h+=`<p class="note">Covered in the notes under objective ${pg}.</p>`;}
-  h+=g.secs.map(([s,k])=>{const vz=(vm[s.t]||[]).map(v=>`<div data-v="${v}"></div>`).join('');return `<details class="sec y${s.y}" id="${l.id}-s${k}" data-lo="${s.lo.join(',')}" ${s.y!=='L'?'open':''}><summary><h3>${esc(s.t)}</h3><span class="yl y${s.y}">${YL[s.y]}</span></summary><div class="sb">${s.w?`<p class="why">${esc(s.w)}</p>`:''}${vz}${s.h}</div></details>`;}).join('');
+  h+=g.secs.map(([s,k])=>{const vz=(vm[s.t]||[]).map(v=>`<div data-v="${v}"></div>`).join('');return `<details class="sec y${s.y}" id="${l.id}-s${k}" data-lo="${s.lo.join(',')}" ${s.y!=='L'?'open':''}><summary><h3>${esc(s.t)}</h3><span class="yl y${s.y}">${YL[s.y]}</span></summary><div class="sb">${s.w?`<p class="why">${esc(s.w)}</p>`:''}${vz}${s.h}${figHTML(l.id,s.t)}</div></details>`;}).join('');
   h+='</section>';
  });
  h+=`<div class="endbox"><b>Finished reading?</b><span>Lock it in with the 60-second review, then test yourself.</span><div class="row"><button class="btn saf" data-jump="rr">Rapid review →</button><button class="btn" data-jump="cards">Flashcards</button><button class="btn" data-jump="quiz">Quiz</button></div></div>`;
@@ -344,7 +344,7 @@ const GRE_S=new RegExp('(?<![\\w-])('+GLT.filter(isAcr).map(reEsc).join('|')+')(
 function glossify(root,sel){
  root.querySelectorAll(sel).forEach(box=>{
   const seen=new Set();
-  const w=document.createTreeWalker(box,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('a,button,.gl,h3,summary,.fstar,.yl,script,style,svg')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const w=document.createTreeWalker(box,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('a,button,.gl,h3,summary,.fstar,.yl,script,style,svg,.lfigs')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
   const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
   nodes.forEach(tn=>{
    const txt=tn.nodeValue;const hits=[];
@@ -399,4 +399,9 @@ const hdr=$('.top');const setTH=()=>document.documentElement.style.setProperty('
 const hro=new ResizeObserver(setTH);hro.observe(hdr);setTH();
 setHY(S.set.hy);setRC(S.set.rc);
 route();
+function figHTML(lid,t){const fs=(B4.figs&&B4.figs[lid]&&B4.figs[lid][t])||[];if(!fs.length)return '';
+return `<div class="lfigs n${Math.min(fs.length,3)}"><div class="lfhd">From the lecture</div>${fs.map(g=>`<figure class="lfig"><button class="lfbtn" data-full="${g.f}" aria-label="Enlarge: ${esc(g.c)}"><img loading="lazy" src="${g.f}" alt="${esc(g.c)}"></button><figcaption>${esc(g.c)}<span>${esc(g.s)}</span></figcaption></figure>`).join('')}</div>`;}
+document.addEventListener('click',e=>{const b=e.target.closest('.lfbtn');if(b){const f=b.closest('.lfig');const d=document.createElement('div');d.className='lbox';d.innerHTML=`<figure><img src="${b.dataset.full}" alt=""><figcaption>${f.querySelector('figcaption').innerHTML}</figcaption></figure><button class="lbx" aria-label="Close">✕</button>`;document.body.appendChild(d);document.body.style.overflow='hidden';return;}
+const lb=e.target.closest('.lbox');if(lb&&!e.target.closest('.lbox img')){lb.remove();document.body.style.overflow='';}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const lb=document.querySelector('.lbox');if(lb){lb.remove();document.body.style.overflow='';}}});
 }
