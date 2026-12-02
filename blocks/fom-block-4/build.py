@@ -5,7 +5,7 @@ src = here / 'src'
 
 def build(out_dir: pathlib.Path):
     shell = (src/'shell.html').read_text()
-    data = '\n'.join((src/f).read_text() for f in ['w13.js','w14.js','w15.js','exam.js'])
+    data = '\n'.join((src/f).read_text() for f in ['w13.js','w14.js','w15.js','exam.js','story.js','flow.js','gloss.js'])
     app = (src/'app.js').read_text()
     viz = '\n'.join((src/f).read_text() for f in ['viz13.js','viz14.js','viz15.js'])
     for part in (data, app, viz):

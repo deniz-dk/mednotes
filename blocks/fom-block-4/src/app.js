@@ -2,13 +2,15 @@
 /* ---------- index ---------- */
 const LEC=[];const BY={};
 B4.weeks.forEach(w=>w.groups.forEach(g=>g.lectures.forEach(l=>{l.week=w;l.group=g;LEC.push(l);BY[l.id]=l;})));
+const MAPS=(B4.maps||[]).map(m=>{const flows=parseFlows(m.f);const lecs=new Set();const walk=n=>{if(n.src)lecs.add(n.src);n.kids.forEach(walk);};flows.forEach(x=>walk(x.root));flows.forEach(x=>{x.lecs=new Set();const w=n=>{if(n.src)x.lecs.add(n.src);n.kids.forEach(w);};w(x.root);});return {...m,flows,lecs};});
+LEC.forEach(l=>{l.story=(B4.story||{})[l.id]||'';l.maps=MAPS.filter(m=>m.lecs.has(l.id));});
 LEC.forEach(l=>{const c=(B4.cal||{})[l.id];if(!c)return;l.exam=c.exam;l.secs.forEach(s=>{if(c.tier&&c.tier[s.t])s.y=c.tier[s.t];if(c.why&&c.why[s.t])s.w=c.why[s.t];});if(c.q&&c.q.length)l.quiz=c.q.concat(l.quiz);});
 const WK={};B4.weeks.forEach(w=>WK['w'+w.n]=w);
 const $=s=>document.querySelector(s);
 const main=$('#main'),side=$('#side');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const strip=h=>h.replace(/<[^>]+>/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
-const YL={H:'Must know',M:'Good to know',L:'Skim'};
+const YL={H:'Must know · often tested',M:'Good to know · sometimes tested',L:'Background · rarely tested'};
 const stars=n=>'★'.repeat(n)+'<span style="opacity:.3">'+'★'.repeat(3-n)+'</span>';
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 
@@ -49,7 +51,7 @@ const wc=n=>`var(--w${n})`;
 
 /* ---------- sidebar ---------- */
 function drawSide(cur){
- let h=`<a class="nback" href="../../../">‹ All courses</a><a class="nhome ${cur==='home'?'on':''}" href="#home">⌂ Home & how to study</a>`;
+ let h=`<a class="nback" href="../../../">‹ All courses</a><a class="nhome ${cur==='home'?'on':''}" href="#home">⌂ Home & how to study</a><a class="nhome ${cur==='glossary'?'on':''}" href="#glossary">Aa Glossary</a><a class="nhome ${cur==='flowcharts'?'on':''}" href="#flowcharts">⇄ Concept flowcharts</a>`;
  B4.weeks.forEach(w=>{
   const id='w'+w.n;
   h+=`<div class="nweek" data-wk="${w.n}"><a class="nwk ${cur===id?'on':''}" href="#${id}"><span class="tab" style="background:${wc(w.n)}"></span>Week ${w.n}<span class="bar"><i style="width:${wkPct(w)}%;background:${wc(w.n)}"></i></span></a>`;
@@ -95,8 +97,8 @@ function plate(){
 }
 function viewHome(){
  const nL=LEC.length,nC=LEC.reduce((s,l)=>s+l.cards.length,0),nQ=LEC.reduce((s,l)=>s+l.quiz.length,0);
- let h=`<section class="hero"><div><div class="crumb"><a href="../../../">Courses</a> › <a href="../">Foundations of Medicine</a> · Weeks 13–15</div><h1>Block 4: Immunity &amp; Infection</h1><p>${nL} lectures rebuilt around their learning objectives, with notes grouped under each objective and every section labelled Must know, Good to know or Skim. ${nC} flashcards and ${nQ} exam-style questions, many taken from the lecturers' own slide questions.</p>
- <div class="row" style="margin-top:16px"><a class="btn pri" href="#w13">Start Week 13</a><button class="btn" data-mix="all">Mixed block quiz (25 Q)</button></div></div>${plate()}</section>`;
+ let h=`<section class="hero"><div><div class="crumb"><a href="../../../">Courses</a> › <a href="../">Foundations of Medicine</a> · Weeks 13–15</div><h1>Block 4: Immunity &amp; Infection</h1><p>${nL} lectures rebuilt around their learning objectives, with notes grouped under each objective. Every lecture starts with a plain-English <b>Learn it first</b> walkthrough, jargon is tap-to-define, and <b>concept flowcharts</b> tie the lectures together. ${nC} flashcards and ${nQ} exam-style questions, many taken from the lecturers' own slide questions.</p>
+ <div class="row" style="margin-top:16px"><a class="btn pri" href="#w13">Start Week 13</a><a class="btn" href="#flowcharts">Concept flowcharts</a><a class="btn" href="#glossary">Glossary</a><button class="btn" data-mix="all">Mixed block quiz (25 Q)</button></div></div>${plate()}</section>`;
  h+=`<div class="wks">`+B4.weeks.map(w=>{const n=w.groups.reduce((s,g)=>s+g.lectures.length,0);return `<a class="card wk" href="#w${w.n}" style="--c:${wc(w.n)}"><span class="crumb" style="margin:0">Week ${w.n} · ${n} lectures</span><h3>${esc(w.title)}</h3><p>${esc(w.blurb)}</p><div class="pbar"><i style="width:${wkPct(w)}%"></i></div></a>`;}).join('')+`</div>`;
  h+=`<h2 class="h2">How to use this in the least time</h2><div class="how">
  <div class="card"><h4>1 · Learn by objective</h4><p>Each lecture opens with its learning objectives. Notes are grouped under each objective. Start with the <b>Must know</b> sections; “Skim” ones start collapsed. Tick an objective when you can explain it without looking.</p></div>
@@ -129,7 +131,7 @@ function viewLecture(l,tab){
  const i=LEC.indexOf(l),prev=LEC[i-1],next=LEC[i+1];
  main.innerHTML=`<div class="crumb"><a href="#home">Home</a> › <a href="#w${l.week.n}">Week ${l.week.n}</a> › ${esc(l.group.name)}</div>
  <div class="lh"><h1>${esc(l.title)}</h1><div class="meta"><span>${esc(l.who)}</span><span>~${l.mins} min read</span><span>Exam priority: <b class="pri${l.y}">${['','low','medium','high'][l.y]}</b></span>${S.quiz[l.id]!=null?`<span>Best quiz score: ${S.quiz[l.id]}%</span>`:''}</div></div>
- <div class="tabs" role="tablist">${[['learn','Notes'],['rr','Rapid review'],['cards',`Flashcards (${l.cards.length})`],['quiz',`Quiz (${l.quiz.length})`]].map(([k,t])=>`<button role="tab" data-t="${k}" class="${k===curTab?'on':''}">${t}</button>`).join('')}</div>
+ <div class="tabs" role="tablist">${[['learn','Learn'],['flow',`Flowcharts (${l.maps.length})`],['rr','Rapid review'],['cards',`Flashcards (${l.cards.length})`],['quiz',`Quiz (${l.quiz.length})`]].map(([k,t])=>`<button role="tab" data-t="${k}" class="${k===curTab?'on':''}">${t}</button>`).join('')}</div>
  <div id="pane"></div>
  <div class="pn">${prev?`<a class="btn" href="#${prev.id}">← ${esc(prev.title)}</a>`:'<span></span>'}${next?`<a class="btn" href="#${next.id}">${esc(next.title)} →</a>`:''}</div>`;
  main.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{curTab=b.dataset.t;main.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));pane(l);});
@@ -138,6 +140,7 @@ function viewLecture(l,tab){
 function pane(l){
  stopAllViz();const p=$('#pane');
  if(curTab==='learn')learn(p,l);
+ else if(curTab==='flow')flows(p,l);
  else if(curTab==='rr')rapid(p,l);
  else if(curTab==='cards')cards(p,l.cards.map(c=>({q:c[0],a:c[1]})),l);
  else quiz(p,l.quiz.map(q=>({q:q[0],o:q[1],a:q[2],e:q[3]})),l,null);
@@ -149,6 +152,8 @@ function learn(p,l){
  const nd=done.filter(Boolean).length;
  const hidden=l.secs.filter(s=>s.y!=='H').length;
  let h=`<div class="big"><span>The big idea</span>${esc(l.big)}</div>
+ ${l.story?`<details class="story card" open><summary><b>Learn it first</b><span class="small">A plain-English walkthrough · ~2 min · read this before the details</span></summary><div class="stb">${l.story}</div>${l.maps.length?`<button class="btn" data-jump="flow">See how this fits the big picture (${l.maps.length} concept flowchart${l.maps.length>1?'s':''}) →</button>`:''}</details>`:''}
+ <div class="legend"><span><span class="kd">Highlighted ★</span> = has been on past exams</span><span><span class="gl-demo">Dotted underline</span> = tap for a plain-English definition</span><span><span class="yl yH">Must know</span> <span class="yl yM">Good to know</span> <span class="yl yL">Background</span> = how often it's tested</span></div>
  ${l.exam?(()=>{const e=l.exam,li=x=>(x||[]).filter(t=>t&&t!=='—').map(t=>`<li>${esc(t)}</li>`).join('');return `<section class="exam card"><div class="exh"><b>How this shows up on the exam</b><span class="small">From the QBank and last year's exam</span></div><p class="exa">${esc(e.ask)}</p><div class="exg"><div class="exk"><h5>Know cold</h5><ul>${li(e.know)}</ul></div>${li(e.recog)?`<div class="exr"><h5>Recognise if you see it</h5><ul>${li(e.recog)}</ul></div>`:''}</div>${e.skip&&e.skip!=='—'?`<p class="exs"><b>Don't spend time on:</b> ${esc(e.skip)}</p>`:''}${e.note?`<p class="exn"><b>Heads-up:</b> ${esc(e.note)}</p>`:''}<p class="exl"><span class="kd">Highlighted</span> text in the notes = tested on past exams. Turn on Recall mode to hide it and quiz yourself.</p></section>`;})():''}
  <nav class="toc card"><div class="toch"><b>What you need to be able to do</b><span>${nd} of ${l.los.length} ticked</span></div><ol>${G.map(g=>`<li class="${done[g.i]?'done':''}"><a href="#" data-go="${g.i}">${esc(g.o)}</a></li>`).join('')}</ol>
  <div class="tocf"><span>Each objective below has its notes underneath. Tick it when you can explain it without looking.</span><span><button class="lnk" data-ex="1">Expand all</button> · <button class="lnk" data-ex="0">Collapse all</button></span></div></nav>`;
@@ -164,6 +169,7 @@ function learn(p,l){
  p.querySelectorAll('.sb b').forEach(b=>{if(b.closest('th,h5,.k,.exam'))return;let f=b.parentElement.firstChild;while(f&&f.nodeType===3&&!f.textContent.trim())f=f.nextSibling;if(f===b)return;b.replaceWith(...b.childNodes);});
  p.querySelectorAll('table.tbl').forEach(t=>{if(!t.parentElement.classList.contains('tw')){const d=document.createElement('div');d.className='tw';t.replaceWith(d);d.appendChild(t);}});
  stopAllViz();mountViz(p);
+ glossify(p,'.sb, .stb, .exam');
  p.querySelectorAll('[data-ex]').forEach(x=>x.onclick=()=>p.querySelectorAll('.sec').forEach(d=>d.open=x.dataset.ex==='1'));
  p.querySelectorAll('.mast input').forEach(c=>c.onchange=()=>{const a=S.los[l.id]||Array(l.los.length).fill(false);a[+c.dataset.i]=c.checked;S.los[l.id]=a;save();c.closest('.obj').classList.toggle('done',c.checked);const li=p.querySelectorAll('.toc li')[+c.dataset.i];li&&li.classList.toggle('done',c.checked);p.querySelector('.toch span').textContent=`${a.filter(Boolean).length} of ${l.los.length} ticked`;drawSide(l.id);});
  p.querySelectorAll('[data-go]').forEach(b=>b.onclick=e=>{e.preventDefault();const o=document.getElementById(`${l.id}-o${b.dataset.go}`);if(o)o.scrollIntoView({behavior:'smooth',block:'start'});});
@@ -260,6 +266,99 @@ document.addEventListener('click',e=>{const k=e.target.closest('.k');if(k&&docum
 document.addEventListener('keydown',e=>{if(keyH)keyH(e);});
 
 /* ---------- router ---------- */
+
+/* ---------- flowcharts ---------- */
+function parseFlows(src){
+ const out=[];let cur=null;const stack=[];
+ src.split('\n').forEach(line=>{
+  if(!line.trim())return;
+  if(line.startsWith('@')){let L=line.slice(1);let src='';const sm=L.match(/\s*\{([\w-]+)\}\s*$/);if(sm){src=sm[1];L=L.slice(0,sm.index);}const [t,d]=L.split('|');cur={t:t.trim(),d:(d||'').trim(),src,root:null};out.push(cur);stack.length=0;return;}
+  if(!cur)return;
+  const ind=line.match(/^ */)[0].length/2;let s=line.trim();
+  let k=false;if(/\s\*$/.test(s)||s==='*'){k=true;s=s.replace(/\s*\*$/,'');}
+  let lab='';const m=s.match(/^\[([^\]]*)\]\s*/);if(m){lab=m[1];s=s.slice(m[0].length);}
+  let src='';const sm=s.match(/\s*\{([\w-]+)\}\s*$/);if(sm){src=sm[1];s=s.slice(0,sm.index);}
+  let [t,d]=s.split(' | ');t=(t||'').trim();d=(d||'').trim();
+  if(!t){t=lab;lab='';}
+  const n={t,d,lab,k,src,kids:[]};
+  if(ind===0||!stack.length){cur.root=n;stack.length=0;stack.push(n);return;}
+  stack.length=Math.min(stack.length,ind);const par=stack[stack.length-1]||cur.root;par.kids.push(n);stack.push(n);
+ });
+ return out.filter(f=>f.root);
+}
+function flowNode(n,here){
+ const sl=n.src&&BY[n.src]?`<a class="fsrc" href="#${n.src}" title="From: ${esc(BY[n.src].title)}">${esc(BY[n.src].short||BY[n.src].title)}</a>`:'';
+ const box=`<div class="fn${n.k?' fk':''}${n.kids.length?'':' fleaf'}${here&&n.src===here?' fhere':''}">${n.lab?`<span class="fel">${esc(n.lab)}</span>`:''}<span class="ft">${esc(n.t)}</span>${n.d?`<span class="fd">${esc(n.d)}</span>`:''}<span class="fmeta">${n.k?'<span class="fstar" title="Tested on past exams">★ tested</span>':''}${sl}</span></div>`;
+ return `<li>${box}${n.kids.length?`<ul>${n.kids.map(c=>flowNode(c,here)).join('')}</ul>`:''}</li>`;
+}
+const FHELP=`<p class="small fhelp">Read each chart left → right (top → down on phones). Grey tags are the question you ask at each step. <span class="fstar">★ tested</span> = has come up on past exams. Small coloured tags show which lecture a step comes from (tap to go there). Dotted words = tap for a definition.</p>`;
+function flowCard(f,i,here){return `<section class="flow card"><header><h2>${esc(f.t)}</h2>${f.d?`<p>${esc(f.d)}</p>`:''}</header><div class="ftree"><ul>${flowNode(f.root,here)}</ul></div></section>`;}
+function flows(p,l){
+ if(!l.maps.length){p.innerHTML='<p class="note">This lecture isn\'t part of a concept flowchart yet.</p>';return;}
+ p.innerHTML=`<p class="lead">Flowcharts here are organised by <b>concept</b>, not by lecture, so you can see how this lecture connects to the rest of the block. Steps from <b>this lecture</b> are outlined in colour.</p>`+FHELP+
+  l.maps.map(m=>{const fs=m.flows.filter(f=>f.lecs.has(l.id));return `<div class="mapgrp"><div class="maph"><div><span class="kick">Concept</span><h2>${esc(m.title)}</h2><p>${esc(m.blurb)}</p></div><a class="btn" href="#map-${m.id}">Open the whole concept (${m.flows.length} charts) →</a></div>${fs.map((f,i)=>flowCard(f,i,l.id)).join('')}</div>`;}).join('')+
+  `<div class="endbox"><b>Can you redraw these from memory?</b><span>Cover a chart, sketch it on paper, then compare. That's the fastest way to organise this in your head.</span><div class="row"><a class="btn" href="#flowcharts">All concept flowcharts</a><button class="btn saf" data-jump="quiz">Quiz yourself →</button></div></div>`;
+ glossify(p,'.fn .ft, .fn .fd, .maph p');
+ p.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>{curTab=b.dataset.jump;main.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x.dataset.t===curTab));pane(l);$('.tabs').scrollIntoView({behavior:'smooth'});});
+}
+function viewMaps(){
+ main.innerHTML=`<div class="crumb"><a href="#home">Home</a> › Flowcharts</div><div class="lh"><h1>Concept flowcharts</h1><div class="meta"><span>${MAPS.length} concepts · ${MAPS.reduce((a,m)=>a+m.flows.length,0)} charts</span><span>Organised by how you'd think about a patient, not by lecture</span></div></div>
+ <p class="lead">Use these to organise the whole block in your head. Each concept pulls steps from several lectures; the tags on each step show where it came from.</p>
+ <div class="mapgrid">${MAPS.map(m=>`<a class="card mapc" href="#map-${m.id}"><span class="kick">${m.flows.length} charts · ${m.lecs.size} lectures</span><h3>${esc(m.title)}</h3><p>${esc(m.blurb)}</p></a>`).join('')}</div>`;
+}
+function viewMap(m){
+ const i=MAPS.indexOf(m),prev=MAPS[i-1],next=MAPS[i+1];
+ main.innerHTML=`<div class="crumb"><a href="#home">Home</a> › <a href="#flowcharts">Flowcharts</a> › ${esc(m.title)}</div><div class="lh"><h1>${esc(m.title)}</h1><div class="meta"><span>${m.flows.length} charts</span><span>Draws on: ${[...m.lecs].filter(x=>BY[x]).map(x=>`<a href="#${x}">${esc(BY[x].title)}</a>`).join(', ')}</span></div></div>
+ <p class="lead">${esc(m.blurb)}</p>${FHELP}<nav class="toc card"><b>Charts in this concept</b><ol>${m.flows.map((f,k)=>`<li><a href="#" data-fk="${k}">${esc(f.t)}</a></li>`).join('')}</ol></nav>
+ ${m.flows.map((f,k)=>`<div id="mf${k}">${flowCard(f,k,null)}</div>`).join('')}
+ <div class="pn">${prev?`<a class="btn" href="#map-${prev.id}">← ${esc(prev.title)}</a>`:'<span></span>'}${next?`<a class="btn" href="#map-${next.id}">${esc(next.title)} →</a>`:''}</div>`;
+ glossify(main,'.fn .ft, .fn .fd, .lead');
+ main.querySelectorAll('[data-fk]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById('mf'+a.dataset.fk).scrollIntoView({behavior:'smooth'});});
+}
+/* ---------- glossary ---------- */
+const GL=new Map();const GLT=[];
+(B4.gloss||[]).forEach(([t,d,al])=>{const e={t,d};[t,...(al||[])].forEach(x=>{GL.set(x.toLowerCase(),e);GLT.push(x);});});
+GLT.sort((a,b)=>b.length-a.length);
+const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const isAcr=x=>/^[A-Z0-9₂+\-−()]+$/.test(x)&&x.length<=6;
+const GRE_I=new RegExp('(?<![\\w-])('+GLT.filter(x=>!isAcr(x)).map(reEsc).join('|')+')(?![\\w-])','gi');
+const GRE_S=new RegExp('(?<![\\w-])('+GLT.filter(isAcr).map(reEsc).join('|')+')(?![\\w-])','g');
+function glossify(root,sel){
+ root.querySelectorAll(sel).forEach(box=>{
+  const seen=new Set();
+  const w=document.createTreeWalker(box,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('a,button,.gl,h3,summary,.fstar,.yl,script,style,svg')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  nodes.forEach(tn=>{
+   const txt=tn.nodeValue;const hits=[];
+   for(const re of [GRE_I,GRE_S]){re.lastIndex=0;let m;while((m=re.exec(txt))){hits.push([m.index,m[0]]);}}
+   if(!hits.length)return;
+   hits.sort((a,b)=>a[0]-b[0]||b[1].length-a[1].length);
+   const frag=document.createDocumentFragment();let pos=0,used=false;
+   hits.forEach(([i,w])=>{
+    if(i<pos)return;const e=GL.get(w.toLowerCase());if(!e||seen.has(e.t))return;seen.add(e.t);
+    frag.append(txt.slice(pos,i));const b=document.createElement('button');b.className='gl';b.type='button';b.dataset.g=e.t;b.textContent=w;frag.append(b);pos=i+w.length;used=true;
+   });
+   if(!used)return;frag.append(txt.slice(pos));tn.replaceWith(frag);
+  });
+ });
+}
+const pop=document.createElement('div');pop.className='glpop';pop.setAttribute('role','tooltip');document.body.appendChild(pop);
+function showGl(b){const e=GL.get(b.dataset.g.toLowerCase());if(!e)return;pop.innerHTML=`<b>${esc(e.t)}</b><span>${esc(e.d)}</span><a href="#glossary">Open glossary →</a>`;pop.classList.add('on');
+ const r=b.getBoundingClientRect(),pw=Math.min(340,innerWidth-24);pop.style.width=pw+'px';let x=r.left+r.width/2-pw/2;x=Math.max(12,Math.min(x,innerWidth-pw-12));
+ const below=r.bottom+8+pop.offsetHeight<innerHeight;pop.style.left=x+'px';pop.style.top=(below?r.bottom+8:r.top-8-pop.offsetHeight)+'px';}
+document.addEventListener('click',e=>{const b=e.target.closest('.gl');if(b){e.preventDefault();showGl(b);return;}if(!e.target.closest('.glpop'))pop.classList.remove('on');});
+document.addEventListener('mouseover',e=>{const b=e.target.closest('.gl');if(b&&matchMedia('(hover:hover)').matches)showGl(b);});
+document.addEventListener('mouseout',e=>{const b=e.target.closest('.gl');if(b&&matchMedia('(hover:hover)').matches&&!e.relatedTarget?.closest?.('.glpop'))pop.classList.remove('on');});
+addEventListener('scroll',()=>pop.classList.remove('on'),{passive:true});
+function viewGlossary(){
+ const items=[...new Map((B4.gloss||[]).map(g=>[g[0],g])).values()].sort((a,b)=>a[0].localeCompare(b[0],undefined,{sensitivity:'base'}));
+ const L=[...new Set(items.map(g=>g[0][0].toUpperCase().replace(/[^A-Z]/,'#')))];
+ main.innerHTML=`<div class="crumb"><a href="#home">Home</a> › Glossary</div><div class="lh"><h1>Glossary</h1><div class="meta"><span>${items.length} terms in plain English</span></div></div>
+ <input class="glf" id="glf" placeholder="Filter terms…" aria-label="Filter glossary"><nav class="gll">${L.map(c=>`<a href="#" data-l="${c}">${c}</a>`).join('')}</nav>
+ <dl class="gld">${items.map(([t,d,al])=>`<div data-k="${esc((t+' '+(al||[]).join(' ')+' '+d).toLowerCase())}" data-l="${t[0].toUpperCase().replace(/[^A-Z]/,'#')}"><dt>${esc(t)}${al&&al.length?` <span class="small">(${esc(al.slice(0,3).join(', '))})</span>`:''}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>`;
+ $('#glf').oninput=e=>{const v=e.target.value.toLowerCase();main.querySelectorAll('.gld>div').forEach(x=>x.hidden=v&&!x.dataset.k.includes(v));};
+ main.querySelectorAll('[data-l]').forEach(a=>{if(a.tagName==='A')a.onclick=ev=>{ev.preventDefault();const t=main.querySelector(`.gld>div[data-l="${a.dataset.l}"]`);t&&t.scrollIntoView({behavior:'smooth'});};});
+}
 function route(){
  const id=(location.hash||'#home').slice(1);
  keyH=null;closeSide();stopAllViz();
@@ -267,6 +366,9 @@ function route(){
   if(pendingSec>-1){const s=document.getElementById(id+'-s'+pendingSec);pendingSec=-1;if(s){if(getComputedStyle(s).display==='none')setHY(false);const s2=document.getElementById(s.id);s2.open=true;setTimeout(()=>{s2.scrollIntoView({block:'start'});s2.classList.add('flash');},30);return;}}
  }
  else if(WK[id]){main.dataset.wk=WK[id].n;viewWeek(WK[id]);drawSide(id);}
+ else if(id==='glossary'){delete main.dataset.wk;viewGlossary();drawSide('glossary');}
+ else if(id==='flowcharts'){delete main.dataset.wk;viewMaps();drawSide('flowcharts');}
+ else if(id.startsWith('map-')&&MAPS.find(m=>'map-'+m.id===id)){delete main.dataset.wk;viewMap(MAPS.find(m=>'map-'+m.id===id));drawSide('flowcharts');}
  else{delete main.dataset.wk;viewHome();drawSide('home');}
  scrollTo(0,0);
 }

@@ -547,6 +547,71 @@ h1{color:var(--ink)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .thm .sun{display:block}:root:not([data-theme=light]) .thm .moon{display:none}}
 @media(max-width:600px){.top .brand{display:none}.menu{margin-right:auto}.top{gap:8px}.tog{padding:0 9px;gap:6px;font-size:13.5px}.tog .sw{width:26px}.thm{width:40px;height:40px}}
 .nback{display:block;margin:0 0 6px;padding:8px 12px;font-size:14px;color:var(--mute);text-decoration:none;border-radius:10px}.nback:hover{background:var(--soft);color:var(--ink)}
+
+/* ===== LEARNING LAYER ===== */
+.k::after{content:"★";font-size:.62em;vertical-align:super;margin-left:1px;color:var(--saf)}
+.recall .k::after{content:""}
+.story{margin:0 0 16px;padding:0;border-left:4px solid var(--vio)}
+.story>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:14px 18px}
+.story>summary::-webkit-details-marker{display:none}
+.story>summary b{font:800 18px "Inter Tight";color:var(--vio)}
+.stb{padding:0 18px 4px;font-size:16.5px;line-height:1.7;max-width:76ch}
+.stb p{margin:0 0 12px}.stb ul,.stb ol{margin:0 0 12px;padding-left:22px}.stb li{margin:4px 0}
+.story .btn{margin:2px 18px 16px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 16px;padding:10px 14px;border:1px dashed var(--line);border-radius:12px;font-size:13.5px;color:var(--mute)}
+.legend .yl{font-size:11px}
+.gl-demo{border-bottom:2px dotted var(--sky);color:var(--ink)}
+.gl{all:unset;cursor:help;border-bottom:2px dotted color-mix(in srgb,var(--sky) 70%,transparent);text-decoration:none}
+.gl:hover,.gl:focus-visible{background:var(--sky-bg);border-bottom-color:var(--sky);border-radius:3px}
+.glpop{position:fixed;z-index:100;display:none;padding:12px 14px;border-radius:14px;background:var(--panel);border:1px solid var(--line);box-shadow:0 12px 34px rgb(0 0 0/.22);font-size:14.5px;line-height:1.5}
+.glpop.on{display:grid;gap:4px}
+.glpop b{font:800 15px "Inter Tight";color:var(--sky)}
+.glpop a{font-size:12.5px;color:var(--mute)}
+.lead{font-size:16.5px;max-width:78ch;margin:0 0 10px}
+.fhelp{margin:0 0 16px}
+.mapgrp{margin:0 0 26px}
+.maph{display:flex;justify-content:space-between;gap:14px;align-items:flex-end;flex-wrap:wrap;margin:0 0 10px}
+.maph h2{font-size:22px;margin:2px 0}.maph p{margin:0;color:var(--mute);max-width:70ch}
+.kick{font:700 12px "Inter Tight";letter-spacing:.05em;text-transform:uppercase;color:var(--vio)}
+.mapgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.mapc{display:flex;flex-direction:column;gap:6px;padding:18px;text-decoration:none;border-top:5px solid var(--vio)}
+.mapc:nth-child(4n+2){border-top-color:var(--w14)}.mapc:nth-child(4n+3){border-top-color:var(--w13)}.mapc:nth-child(4n+4){border-top-color:var(--rose)}
+.mapc h3{font-size:19px}.mapc p{margin:0;color:var(--mute);font-size:14.5px}
+.flow{margin:0 0 18px;padding:16px 16px 10px}
+.flow header h2{font-size:19px}.flow header p{margin:4px 0 10px;color:var(--mute);font-size:14.5px}
+.ftree{overflow-x:auto;padding:6px 2px 10px}
+.ftree ul{list-style:none;margin:0;padding:0 0 0 18px;position:relative;display:flex;flex-direction:column;justify-content:center}
+.ftree>ul{padding-left:0}
+.ftree li{display:flex;align-items:center;position:relative;padding:5px 0 5px 20px}
+.ftree>ul>li{padding-left:0}
+.ftree li::before{content:"";position:absolute;left:0;top:50%;width:20px;border-top:2px solid var(--hide)}
+.ftree li::after{content:"";position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--hide)}
+.ftree li:first-child::after{top:50%}.ftree li:last-child::after{bottom:50%}.ftree li:only-child::after{display:none}
+.ftree>ul>li::before,.ftree>ul>li::after{display:none}
+.ftree ul ul::before{content:"";position:absolute;left:0;top:50%;width:18px;border-top:2px solid var(--hide)}
+.fn{flex:none;width:250px;display:flex;flex-direction:column;gap:3px;padding:9px 11px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);font-size:14px;line-height:1.4}
+.ftree>ul>li>.fn{background:var(--vio-bg);border-color:var(--vio);font-weight:700}
+.fn.fleaf{background:color-mix(in srgb,var(--vio-bg) 40%,var(--panel))}
+.fn.fk{border-color:var(--saf);box-shadow:0 0 0 1px var(--saf) inset}
+.fn.fhere{outline:3px solid var(--vio);outline-offset:2px}
+.fel{align-self:flex-start;font:700 11.5px "Inter Tight";padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--mute)}
+.ft{font-weight:650}.fd{font-size:12.5px;color:var(--mute)}
+.fmeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}.fmeta:empty{display:none}
+.fstar{font:700 11px "Inter Tight";color:var(--saf)}
+.fsrc{font:700 11px "Inter Tight";padding:1px 7px;border-radius:999px;background:var(--sky-bg);color:var(--sky);text-decoration:none}
+.fsrc:hover{text-decoration:underline}
+@media(max-width:700px){
+ .ftree ul{display:block;padding-left:12px}.ftree>ul{padding-left:0}
+ .ftree li{display:block;padding:4px 0 4px 16px}
+ .ftree li::before{top:22px;width:14px}.ftree li::after{top:0;bottom:auto;height:100%}
+ .ftree li:first-child::after{top:0}.ftree li:last-child::after{bottom:auto;height:22px}
+ .ftree ul ul::before{display:none}.ftree ul ul{margin-top:4px}
+ .fn{width:auto;max-width:100%}
+}
+.glf{width:100%;max-width:420px;font:inherit;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);margin:6px 0 10px}
+.gll{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 14px}.gll a{padding:4px 9px;border-radius:8px;background:var(--soft);text-decoration:none;font:700 13px "Inter Tight"}
+.gld{display:grid;gap:8px;margin:0}.gld>div{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.gld dt{font:800 16px "Inter Tight"}.gld dd{margin:4px 0 0;line-height:1.55}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -2634,6 +2699,874 @@ B4.cal={
   skip:"Statistics."},
  q:[]}
 };
+
+/* ============ LEARN IT FIRST ============
+   A plain-English walkthrough of each lecture, read before the detailed notes.
+   It explains the logic so the details have somewhere to hang.            */
+B4.story={
+"w13-class":`<p>Every infection question starts with "what kind of microbe is this?", because the answer tells you how to find it and how to kill it. There are four kinds: <b>bacteria</b>, <b>viruses</b>, <b>fungi</b> and <b>parasites</b>.</p>
+<p><b>Bacteria</b> are sorted mainly by their cell wall. A thick wall soaks up purple dye on a Gram stain (Gram-positive); a thin wall with an extra outer membrane looks pink (Gram-negative). Add the shape (round cocci or rod-shaped bacilli) and the arrangement (clusters vs chains) and you have narrowed thousands of species to a handful. This matters at the bedside: the lab can phone you a Gram stain within hours, long before the culture grows, and you choose your antibiotic from it.</p>
+<p>A few bacteria don't show up on a Gram stain at all. Mycoplasma has no wall, so wall-attacking drugs like penicillin can't work. Mycobacteria (TB) have a waxy wall and need a special acid-fast stain.</p>
+<p><b>Viruses</b> are just genetic material in a protein coat and can only multiply inside our cells. Some wear a fatty envelope stolen from our cells; it dries out easily, so alcohol kills them. "Naked" viruses like norovirus are tougher and spread through hospitals.</p>
+<p><b>Fungi</b> have ergosterol instead of cholesterol in their membranes. That difference is exactly what antifungal drugs exploit. They grow as single cells (yeasts, like Candida) or threads (moulds, like Aspergillus).</p>
+<p><b>Parasites</b> can't be grown in the lab, so you find them by looking (blood smears for malaria, stool for eggs).</p>`,
+"w13-microbiome":`<p>Your body is covered in microbes, and most of them are helping you. The question this lecture teaches you to answer is: <b>when is a microbe a problem?</b></p>
+<p>A microbe in its normal home that isn't causing harm is a <b>commensal</b>. One living somewhere unusual but still causing no damage is a <b>coloniser</b>; you leave it alone. It's an <b>infection</b> only when the microbe is causing symptoms or tissue damage. That happens when normal flora gets somewhere it shouldn't (gut bacteria spilling into the abdomen, mouth bacteria landing on a heart valve) or when an outside pathogen invades. <b>Dysbiosis</b> is when the whole community shifts, as when antibiotics wipe out gut flora and C. difficile takes over.</p>
+<p>The practical payoff: knowing who normally lives where lets you predict the bug when a barrier breaks, and stops you treating harmless growth. The classic example is bacteria in the urine of an elderly woman with no symptoms. That's colonisation, and it isn't treated.</p>`,
+"w13-transmission":`<p>For an infection to spread, six things all have to happen in a row: there's a <b>bug</b>, it lives somewhere (a <b>reservoir</b>), it gets out (<b>portal of exit</b>), it travels (<b>mode of transmission</b>), it gets in (<b>portal of entry</b>), and it lands in someone who can catch it (<b>susceptible host</b>). This is the chain of infection. Break any single link and spread stops, which is why infection control works.</p>
+<p>The link we break most often is how the bug travels. That's why <b>hand hygiene</b> is the single most important measure. The other big lever is making the host non-susceptible with <b>vaccination</b>.</p>
+<p>How a bug travels decides the protection you need. Large respiratory droplets fall within about 2 metres, so a mask and eye protection are enough. Tiny airborne particles hang in the air and drift (TB, measles, chickenpox), so you need an N95 and a sealed negative-pressure room.</p>`,
+"w13-ipac":`<p>Hospitals make people sick: about 1 in 31 patients has an infection they caught in hospital. This lecture is about the practical routine that prevents that.</p>
+<p>Start with <b>routine practices</b> for every patient: clean your hands and ask yourself what you might touch or be splashed by, then wear the matching PPE. On top of that, if the patient has a known or suspected infection, add <b>precautions</b> matched to how it spreads: contact (gloves and gown), droplet (mask and eyes) or airborne (N95 and special room).</p>
+<p>Two traps come up again and again. First, alcohol rub doesn't kill C. difficile spores or norovirus, so wash with <b>soap and water</b> for those. Second, take PPE off in an order that keeps your own hands and face clean: <b>gloves off first</b> (dirtiest) and the mask off last.</p>`,
+"w13-outbreak":`<p>Public health asks one question: <b>are there more cases than we'd expect?</b> If the level is always the same, the disease is endemic. Above expected, it's an outbreak or epidemic. Spread across continents, it's a pandemic.</p>
+<p>When an outbreak is suspected, the team confirms it and agrees on who counts as a case (the <b>case definition</b>). They list every case in a running table (the <b>line list</b>) and plot the cases by date (the <b>epi curve</b>). The curve's shape tells the story. A single sharp spike means everyone was exposed at once to one source, such as a contaminated buffet. Rising waves spaced one incubation period apart mean person-to-person spread.</p>
+<p>Control relies on separating people. <b>Isolation</b> is for people who are sick. <b>Quarantine</b> is for people who were exposed but are still well.</p>`,
+"w13-lab":`<p>Ordering a microbiology test is a chain too: the right specimen, collected the right way, sent to the right test. Most lab errors happen <b>before</b> the sample ever reaches the bench, from a wrong label, a poor sample or a sample taken after antibiotics.</p>
+<p>A good specimen comes from where the infection actually is (tissue or fluid, not a surface swab that just picks up colonisers). It is collected before antibiotics and labelled with two identifiers.</p>
+<p>Then choose the test by the question you need answered:</p>
+<ul><li>"What is it, and what kills it?" → <b>culture</b>. It's slow, but it's the only test that gives you the organism to test antibiotics against.</li>
+<li>"Is it there, fast?" → <b>PCR</b>.</li>
+<li>"Has this person met it?" → <b>serology</b> (antibodies). IgM rises first (recent infection); IgG comes later and stays (past infection or immunity).</li></ul>`,
+"w13-interp":`<p>Getting a result back isn't the end. The skill is deciding whether it <b>means infection</b>. Ask two questions every time: was it a good specimen, and does this organism belong at this site?</p>
+<p>Three classic decisions:</p>
+<ul><li>A skin bacterium in one blood culture bottle out of several is almost always a <b>contaminant</b>. S. aureus in blood is never ignored.</li>
+<li>Bacteria in urine without symptoms is <b>asymptomatic bacteriuria</b>. Leave it, except in pregnancy and before urologic procedures.</li>
+<li>Most diarrhea needs only fluids. Test for C. diff when it follows antibiotics.</li></ul>
+<p>The CSF pattern tells bacterial from viral meningitis. Bacterial meningitis gives lots of neutrophils, low glucose (bacteria eat it) and high protein. The patient's age then tells you which bacteria to cover.</p>`,
+"w13-abx":`<p>Antibiotic questions are clinical puzzles. To pick a drug you need to know four things: <b>is this bacterial, which bugs are likely, how sick is the patient, and which drug covers those bugs as narrowly as possible?</b></p>
+<p>Timing depends on how sick the patient is. In septic shock or meningitis, treat immediately. In a stable but deep infection like osteomyelitis, get cultures first, because you'll be treating for weeks and need to know the bug. You start with a best guess (<b>empiric</b>), then narrow once cultures come back.</p>
+<p>Learn antibiotics by their gaps, because exams ask "which drug does NOT cover…?":</p>
+<ul><li>Penicillin doesn't cover S. aureus.</li><li>Ceftriaxone doesn't cover Pseudomonas or Enterococcus.</li><li>Ceftriaxone and vancomycin don't cover gut anaerobes, so intra-abdominal infections need metronidazole added (or a drug that covers anaerobes, like pip-tazo).</li><li>MRSA needs vancomycin.</li></ul>
+<p>Bacteria fight back by changing the drug's target (MRSA), destroying the drug (ESBL), or keeping it out and pumping it away (Pseudomonas).</p>`,
+"w13-afav":`<p>Fungi and viruses are harder to kill than bacteria because they're more like our own cells. The drugs work by hitting the few things that are different.</p>
+<p><b>Antifungals:</b> fungi use ergosterol instead of cholesterol, and have a β-glucan wall. Azoles and terbinafine block ergosterol production, amphotericin punches holes where ergosterol sits, and echinocandins block the wall. Each has one fact you need: azoles raise other drug levels (warfarin), amphotericin hurts the kidneys, and echinocandins can't reach the eye or brain.</p>
+<p><b>Antivirals</b> target virus-only enzymes. Acyclovir is a fake DNA building block that jams the herpes DNA polymerase; its "val-" version (valacyclovir) is the same drug, just absorbed better by mouth. Oseltamivir blocks the influenza neuraminidase, the enzyme that cuts new viruses loose from the cell, so they get stuck.</p>`,
+"w14-acute":`<p>Inflammation is the body's rapid response to injury or infection: get blood, fluid and white cells to the problem fast. Every sign you see comes from what happens to the small blood vessels.</p>
+<p>They <b>widen</b>, bringing more blood: red and hot. They <b>leak</b>, letting fluid into tissue: swelling. Chemical messengers like prostaglandins irritate nerves: pain. Together these cause loss of function. Neutrophils arrive first and eat bacteria; when they die in large numbers they form pus.</p>
+<p>Pathologists name acute inflammation by what leaks out: pus (purulent), fibrin (fibrinous), watery fluid (serous), or a hole (ulcer). The practical rule is that an <b>abscess</b> (walled-off pus) has no blood flow in its centre. Antibiotics can't get in, so it must be drained.</p>`,
+"w14-chronic":`<p>When the body can't clear a problem quickly, inflammation becomes chronic. That means weeks to months of ongoing damage and repair at the same time. The cells change too: instead of neutrophils you see <b>macrophages</b>, lymphocytes and plasma cells.</p>
+<p>The signature structure is the <b>granuloma</b>, the body's way of walling off something it can't destroy. Activated macrophages cluster into a ball (sometimes fusing into giant cells) with a ring of T cells around it. A granuloma with a dead, cheesy centre (caseating) means TB until proven otherwise.</p>
+<p>Because TNF helps hold granulomas together, blocking TNF with immunosuppressive drugs can release dormant TB. So you <b>always rule out TB first</b>. Eosinophils in chronic inflammation point to allergy or parasites, as in nasal polyps.</p>`,
+"w14-thermo":`<p>Your hypothalamus works like a thermostat set to about 37 °C. Sensors in the skin and core report the temperature; if it's too low you shiver and narrow skin vessels to keep heat in, and if it's too high you sweat and widen skin vessels to lose it.</p>
+<p>This lecture is mainly the background for the next one. In <b>fever</b> the thermostat itself is turned up, so at 37 °C you feel cold and shiver until you reach the new setting.</p>`,
+"w14-fever":`<p>A high temperature can mean two very different things.</p>
+<p>In <b>fever</b>, infection or inflammation releases cytokines. These trigger a prostaglandin (PGE₂) in the brain that turns the thermostat up. Because the thermostat moved, drugs that block prostaglandins (acetaminophen, ibuprofen) bring the temperature back down.</p>
+<p>In <b>hyperthermia</b> (heat stroke, some drugs) the thermostat is normal; the body just can't get rid of heat fast enough. Antipyretics do nothing, so you have to cool the patient.</p>
+<p>Approaching a febrile adult is a sequence:</p>
+<ol><li>Protect yourself (PPE).</li><li>Check the patient is stable, using qSOFA to screen for sepsis.</li><li>Hunt for the source with history and exam.</li><li>Send two sets of blood cultures before antibiotics.</li></ol>
+<p>Keep four fever-with-rash emergencies in mind (meningococcemia, necrotising fasciitis, toxic shock, endocarditis). Remember that older patients may barely mount a fever.</p>`,
+"w14-peds":`<p>Children aren't small adults when it comes to fever. The younger the child, the less they can show you where an infection is, and the faster a serious one can spread. So <b>age drives the work-up</b>.</p>
+<p>A young febrile infant usually gets a <b>full septic work-up</b> (blood, urine and spinal fluid) and antibiotics covering the three newborn killers: Listeria, E. coli and Group B strep. Older children who look well need a careful search for a source. In a child under 3 with no obvious source, check the urine, because a febrile UTI is a kidney infection.</p>
+<p>Fever lasting <b>five days or more</b> should make you think of Kawasaki disease, which can damage the coronary arteries.</p>
+<p>Fever-reducing medicine is for comfort; it doesn't prevent febrile seizures.</p>`,
+"w14-older":`<p>Older adults are more likely to get infections (weaker barriers, weaker immune responses). They are also less likely to show the usual signs. Their baseline temperature is lower and their fever response is blunted, so a serious infection may show up only as <b>new confusion, a fall, or "just not coping"</b>.</p>
+<p>Don't be falsely reassured by a normal temperature. Don't blame everything on a positive urine culture either, because many older people carry bacteria in their urine without infection.</p>`,
+"w14-immcomp":`<p>The key idea: <b>each part of the immune system defends against particular organisms</b>. If you know which part is broken, you can predict the infection.</p>
+<p>Chemotherapy wipes out neutrophils, which normally guard against bacteria (especially Gram-negatives like Pseudomonas) and later fungi. Fever in that situation (<b>febrile neutropenia</b>) is an emergency. Patients can look fine and crash within hours, so you take cultures and give an IV antibiotic that covers Pseudomonas within the hour.</p>
+<p>The other patterns:</p>
+<ul><li>No spleen → encapsulated bacteria, so these patients are vaccinated against them.</li><li>Weak T cells (HIV, transplant drugs) → viruses and opportunists like PJP and Cryptococcus.</li></ul>`,
+"w14-sepsis":`<p>Sepsis isn't simply "infection in the blood". It's the <b>body's own overreaction</b> to an infection, which ends up damaging organs. The small blood vessels widen and leak, so blood pressure falls and tissues starve of oxygen. The result is confusion, low urine output, low oxygen and rising lactate. If fluids don't fix the blood pressure and drugs are needed to squeeze the vessels, that's <b>septic shock</b>.</p>
+<p>Survival depends on four steps done fast, the <b>chain of survival</b>:</p>
+<ol><li><b>Recognise</b> it: use qSOFA, and listen when family say "this isn't like them".</li>
+<li><b>Give the right antibiotics early</b>. Every hour of delay in shock raises mortality.</li>
+<li>Get <b>source control</b>: drain the pus, remove the infected line.</li>
+<li><b>Support</b> failing organs with fluids, vasopressors and ventilation.</li></ol>`,
+"w14-immdef":`<p>Everyone gets infections. An immunodeficiency is suspected when they're too <b>frequent, severe, unusual or hard to treat</b>. The "10 warning signs" give you thresholds; two or more means investigate.</p>
+<p>Then use the pattern to find the broken part:</p>
+<ul><li><b>Antibody (B-cell) problems</b> show up after 6 months of age, when the mother's antibodies run out. They cause repeated sinus, ear and chest infections with encapsulated bacteria.</li>
+<li><b>T-cell problems</b> show up early in infancy with thrush, failure to thrive and odd opportunistic infections. SCID is the extreme form, now caught on newborn screening.</li>
+<li><b>Phagocyte problems</b> cause abscesses.</li>
+<li><b>Complement problems</b> cause recurrent Neisseria.</li></ul>
+<p>Most immunodeficiency is actually <b>secondary</b>: caused by drugs, HIV or other illness. In HIV, the CD4 count tells you which infections to fear.</p>`,
+"w14-rash":`<p>This lecture teaches a skill: describing a rash so precisely that someone else can picture it. A good description often gives you the diagnosis.</p>
+<p>Build it like a sentence:</p>
+<ol><li><b>What is the basic lesion?</b> Is it flat, raised or fluid-filled, and small or large? Touch it.</li>
+<li>Describe its colour and surface.</li>
+<li>Describe how lesions are <b>arranged</b> (rings, clusters, a band).</li>
+<li>Say <b>where</b> they are.</li></ol>
+<p>Location carries a lot of weight. Extensor surfaces suggest psoriasis; skin folds suggest eczema; one band on one side suggests shingles. Always check the mouth, eyes, palms and soles. A rash plus sore mouth and eyes after a new drug suggests SJS/TEN, a dermatologic emergency.</p>`,
+"w15-allergy":`<p>Allergy is the immune system overreacting to something harmless. The four "types" of hypersensitivity describe <b>which part of the immune system does the damage</b>:</p>
+<ul><li>Type I: IgE on mast cells, within minutes (anaphylaxis, hay fever).</li>
+<li>Type II: antibodies attacking cells (a drug causing hemolytic anemia).</li>
+<li>Type III: antibody-antigen clumps lodging in vessels (serum sickness).</li>
+<li>Type IV: T cells, days later (SJS, contact dermatitis).</li></ul>
+<p><b>Anaphylaxis</b> is type I across several body systems at once. The only first-line drug is <b>IM epinephrine in the thigh, given immediately</b>. Antihistamines don't stop airway swelling or shock.</p>
+<p>For <b>food allergy</b>, the current understanding is that babies get sensitised through inflamed skin (eczema) and become tolerant by eating the food early. That's why peanut and egg are now introduced at 4–6 months.</p>
+<p>For <b>stings</b>, the size and spread of the reaction decides whether venom immunotherapy is worth it.</p>
+<p><b>Drug allergy labels</b> are often wrong. Most people labelled penicillin-allergic aren't.</p>`,
+"w15-testing":`<p>Allergy tests answer a narrow question: <b>does this person have IgE against this thing?</b> Having IgE (sensitisation) is not the same as reacting to it (allergy). Plenty of people with a positive test eat the food without any trouble.</p>
+<p>So the <b>history comes first</b>: what happened, how fast, and how bad. Tests are used to confirm or rule out what the history suggests. How much a result changes your mind depends on how likely the allergy was to begin with (pre-test probability). When the history and the test disagree, the answer comes from a supervised <b>oral challenge</b>.</p>`,
+"w15-lenses":`<p>The same allergy looks different depending on who sees it.</p>
+<ul><li>A pharmacist manages mild symptoms and recommends non-sedating antihistamines.</li>
+<li>A family doctor makes a working diagnosis, prescribes epinephrine and refers.</li>
+<li>An allergist tests, challenges and offers immunotherapy.</li></ul>
+<p>The cases show common pitfalls. Sedating antihistamines (Benadryl) cause brain fog. An itchy mouth from raw fruit in pollen season is usually harmless oral allergy syndrome, not a dangerous food allergy.</p>`,
+"w15-autoimm":`<p>Your immune system has to learn not to attack you. That's <b>tolerance</b>, and it happens in two places:</p>
+<ul><li><b>Centrally</b>, in the thymus, T cells that react strongly to self are deleted.</li>
+<li><b>Peripherally</b>, any that escape are kept quiet. A T cell needs two signals to switch on: recognising its target (signal 1) plus a "go" signal from CD28 (signal 2). Without signal 2 it switches off (anergy). Regulatory T cells also actively suppress others.</li></ul>
+<p>Autoimmunity happens when these safeguards fail. Deletion can fail. A microbe that looks like self can trigger a cross-reaction (molecular mimicry). Hidden self-proteins can be exposed by injury. Self-proteins can be chemically changed so they look foreign (citrullination in RA).</p>
+<p>Rheumatoid arthritis ties it together. People with certain genes (the HLA "shared epitope") who smoke or have gum disease make citrullinated proteins, form antibodies against them (ACPA) and develop joint destruction.</p>`,
+"w15-autoapproach":`<p>Autoimmune diseases are common (over 80 types, more often in women) and show up in every specialty. Suspect one when the pattern doesn't fit infection or wear-and-tear, autoantibodies are present, and the course is chronic.</p>
+<p>Treatment follows the damage. If an organ has stopped working, <b>replace</b> what it made (thyroid hormone, insulin). If the immune attack is ongoing, <b>suppress</b> it (DMARDs, biologics like rituximab).</p>`,
+"w15-aefi":`<p>An AEFI is anything that happens after a vaccine. "After" doesn't mean "caused by"; you report events without needing proof.</p>
+<p>The urgent skill is telling a <b>faint</b> from <b>anaphylaxis</b> when someone collapses in the clinic:</p>
+<ul><li>A faint (vasovagal) slows the heart. The patient is pale and recovers quickly when lying flat.</li>
+<li>Anaphylaxis speeds the heart and drops the blood pressure, often with hives or wheeze, and it doesn't settle on its own.</li></ul>
+<p>If you're unsure, give IM epinephrine; it's far more dangerous to withhold it.</p>`,
+"w15-hesitancy":`<p>Vaccine hesitancy is a spectrum, and most hesitant people aren't refusers. They're worried and want to be heard.</p>
+<p>The approach that works is to <b>listen first</b>, find out what they already know, then answer honestly, including real side effects. Hiding risks destroys trust. Check understanding with teach-back.</p>`
+};
+
+/* ============ CONCEPT FLOWCHARTS ============
+   Organised by clinical concept, not by lecture. Each concept pulls from several lectures.
+   Format inside "f":
+   @Chart title | what it helps you decide
+   Node text | small explanation {lecture-id}     (indent 2 spaces per level)
+     [edge label] child | explanation {lecture-id} *
+   {lecture-id} links the step to the lecture it comes from. A trailing " *" = tested on past exams. */
+B4.maps=[
+{id:"fever",title:"A patient has a fever",
+ blurb:"The front door of the whole block. Is it really fever, how sick are they, who is the patient, and where is the source?",
+ f:`
+@Step 1: Fever or hyperthermia? | Has the thermostat moved? {w14-fever}
+High temperature
+  [Cytokines → PGE₂ raise the set point] Fever | Infection, inflammation, cancer, drugs {w14-thermo} *
+    [Treat] Antipyretics work; for comfort, while you find the cause {w14-fever} *
+  [Set point normal, body can't shed heat] Hyperthermia | Heat stroke, drugs {w14-fever} *
+    [Treat] Antipyretics DON'T work → cool the patient {w14-fever} *
+@Step 2: How sick are they? | Stability decides speed {w14-sepsis}
+Febrile patient
+  [Protect yourself] PPE for the likely pathogen {w13-ipac}
+  [Screen] qSOFA: RR >22 · SBP <100 · altered mentation {w14-sepsis} *
+    [≥2, or family says "not themselves"] Treat as sepsis {w14-sepsis} *
+      [Then] Cultures → antibiotics within the hour → source control → support {w14-sepsis} *
+      [Hypotension despite fluids] Septic shock → vasopressors {w14-sepsis} *
+    [<2 and well] Work up the source calmly {w14-fever}
+@Step 3: Who is the patient? | The host changes the work-up {w14-peds}
+Who has the fever?
+  [Young infant] Can't localise infection → full septic work-up (blood, urine, CSF) → cover LEG {w14-peds} *
+  [Child] Find the source; antipyretics only if uncomfortable {w14-peds} *
+    [Under 3, no source] Check urine: febrile UTI = pyelonephritis {w14-peds} *
+    [Fever ≥5 days] Think Kawasaki (CRASH) {w14-peds} *
+  [Older adult] Blunted fever; may present as confusion, falls, decline {w14-older} *
+  [Neutropenic (chemo)] Emergency: cultures + antipseudomonal β-lactam within 1 h {w14-immcomp} *
+  [No spleen] Encapsulated bacteria: treat fast {w14-immcomp}
+  [HIV, low CD4] Opportunistic infections by CD4 count {w14-immdef} *
+  [Recent travel] Malaria first {w14-fever}
+@Step 4: Where is the source? | Localise, then send the right specimen {w13-lab}
+Search by system
+  [Headache, neck stiffness, jolt sign, confusion] Meningitis → LP + blood cultures {w14-fever} *
+  [Cough, crackles, consolidation] Pneumonia → CXR, sputum {w13-interp}
+  [Dysuria, flank pain] UTI / pyelonephritis → urine culture {w13-interp}
+  [Red, hot, tender skin] Cellulitis / abscess → clinical; drain pus {w14-acute}
+  [Murmur] Endocarditis → ≥2 sets of blood cultures {w13-interp}
+  [Diarrhea] Recent antibiotics → C. diff test; mild → fluids {w13-interp} *
+  [Always] 2 sets of blood cultures before antibiotics {w14-fever} *
+@Fever + rash: emergency or not? | Four you must not miss {w14-fever}
+Fever with rash
+  [Petechiae/purpura, unwell] Meningococcemia {w14-fever} *
+  [Pain out of proportion, spreading] Necrotising fasciitis (GAS) → surgery {w14-sepsis} *
+  [Sunburn-like rash + shock] Toxic shock syndrome {w14-fever} *
+  [New murmur] Endocarditis {w14-fever} *
+  [Rash + mouth/eyes after a new drug] SJS/TEN {w14-rash} *
+  [Child, fever ≥5 days, red eyes, strawberry tongue] Kawasaki {w14-peds} *
+`},
+{id:"bug",title:"Identify the organism",
+ blurb:"From the patient's story and the lab result to the likely bug. Combines microbe classification, the micro lab and interpreting results.",
+ f:`
+@What kind of microbe could it be? | Let the patient's story widen or narrow the list {w13-class}
+Patient with an infection
+  [Everyone] Common bacteria (GP + GN) and viruses {w13-class}
+  [Immunocompromised] + fungi, mycobacteria, opportunists {w14-immcomp}
+  [Travel / immigration] + parasites (malaria), TB {w13-class}
+  [Lobar consolidation] Typical bacteria → S. pneumoniae {w13-class} *
+@Which test do I send? | The question you're asking picks the test {w13-lab}
+What do you need?
+  [The bug + what kills it] Culture: slow, but the only test with susceptibilities {w13-lab} *
+  [Fast / hard to grow / already on antibiotics] PCR (no susceptibilities) {w13-lab}
+  [TB] Acid-fast (AFB) stain + mycobacterial culture {w13-class} *
+  [Malaria] Thick + thin smear, rapid antigen; parasites can't be cultured {w13-lab} *
+  [Has the person met it?] Serology {w13-lab} *
+    [IgM +] Acute / recent {w13-lab} *
+    [IgG +, IgM −] Past infection or vaccine = immune {w13-interp} *
+    [Only IgG] Paired sera: fourfold rise = recent {w13-lab} *
+@The lab calls with a Gram stain | Shape + colour → bug → next move {w13-class}
+Gram stain result
+  [Purple cocci, clusters] Staph (catalase +) {w13-class} *
+    [Coagulase +] S. aureus: always real in blood {w13-class} *
+    [Coagulase −] CoNS: 1 of several bottles = contaminant {w13-interp} *
+  [Purple cocci, chains/pairs] Strep / Enterococcus (catalase −) {w13-class} *
+    [Throat, skin, nec fasc] GAS: always penicillin-sensitive {w13-class} *
+    [Newborn / pregnancy] GBS {w13-class} *
+    [Lobar pneumonia, meningitis] S. pneumoniae {w13-class} *
+    [Endocarditis after dental work] Viridans strep {w13-microbiome} *
+    [UTI, abdomen] Enterococcus: cephalosporins miss it {w13-class}
+  [Purple rods] Clostridium (spores, toxins) or Listeria {w13-class}
+    [After antibiotics + diarrhea] C. difficile {w13-ipac} *
+    [Spastic / flaccid paralysis] C. tetani / C. botulinum {w13-class} *
+  [Pink cocci in pairs] Neisseria {w13-class}
+  [Pink rods] E. coli, Klebsiella (lactose +); Pseudomonas (non-fermenter, blue-green, resistant) {w13-class} *
+  [Nothing seen] Mycoplasma (no wall), Chlamydia, mycobacteria, fungi {w13-class} *
+    [Hyphae] Mould: Aspergillus {w13-class} *
+@Meningitis: put it all together | Organism by age, then the CSF pattern {w13-interp}
+Suspected meningitis
+  [Newborn] GBS, E. coli, Listeria {w13-interp} *
+  [Child / adult] S. pneumoniae, N. meningitidis {w13-interp} *
+  [>50 / immunocompromised] + Listeria; HIV → Cryptococcus (CSF CrAg) {w14-immdef} *
+  [CSF] Neutrophils + low glucose + high protein = bacterial; lymphocytes + normal glucose = viral {w13-interp} *
+`},
+{id:"real",title:"Is it really an infection?",
+ blurb:"A positive result isn't always a disease. Separating colonisers, contaminants and true infection decides whether you treat.",
+ f:`
+@You found a microbe | Colonised, contaminated or infected? {w13-microbiome}
+Organism in a sample
+  [Normal home, no harm] Commensal → leave it {w13-microbiome}
+  [Unusual place, no symptoms or damage] Coloniser → don't treat {w13-microbiome} *
+  [Came from skin during collection] Contaminant → don't treat {w13-interp} *
+  [Symptoms / tissue damage] Infection → treat {w13-microbiome} *
+  [Whole community shifted] Dysbiosis (C. diff, bacterial vaginosis) {w13-microbiome}
+@Blood culture positive | Contaminant or bacteremia? {w13-interp}
+Organism in blood
+  [S. aureus, GN rods, S. pneumoniae, Candida] Always real {w13-interp} *
+  [Skin flora (CoNS, diphtheroids)] {w13-interp}
+    [1 of several sets, patient well] Contaminant {w13-interp} *
+    [Repeated sets, line, valve or prosthesis] Real {w13-interp}
+@Urine culture positive | Symptoms decide {w13-interp}
+Bacteria in urine
+  [Symptoms] UTI → treat {w13-interp} *
+  [No symptoms] Asymptomatic bacteriuria {w13-microbiome} *
+    [Pregnant / before urology procedure] Treat {w13-interp} *
+    [Everyone else, incl. elderly] Don't treat; look for another cause of confusion {w14-older} *
+@Is the specimen any good? | A bad specimen gives a misleading answer {w13-lab}
+Specimen
+  [Superficial wound swab] Grows colonisers → send tissue {w13-lab} *
+  [Lots of squamous cells in sputum] Saliva → rejected {w13-interp}
+  [<2 identifiers / leaking] Rejected {w13-lab} *
+  [Taken after antibiotics] May be falsely negative {w13-lab} *
+`},
+{id:"treat",title:"Choose the treatment",
+ blurb:"From the likely bug to the right drug, at the right time, and what to do when it's resistant. Combines antibiotics, antifungals, antivirals and the clinical lectures.",
+ f:`
+@Start now or wait? | How sick + how deep {w13-abx}
+Suspected bacterial infection
+  [Viral picture] No antibiotics {w13-abx}
+  [Septic shock, meningitis, febrile neutropenia] Treat immediately (cultures at the same time) {w13-abx} *
+  [Stable but deep (osteomyelitis, endocarditis)] Culture / biopsy first {w13-abx} *
+  [Abscess] Drain it: antibiotics can't reach the centre {w14-acute} *
+@Pick the empiric antibiotic | Infection → likely bugs → drug {w13-abx}
+Infection
+  [Cellulitis, no MRSA risk] Cephalexin PO / cefazolin IV {w13-abx} *
+  [Skin, MRSA risk (PWID)] TMP-SMX / doxy PO; vancomycin IV {w13-abx} *
+  [Cystitis] Nitrofurantoin, TMP-SMX, amoxicillin (not metronidazole) {w13-abx} *
+  [Intra-abdominal] Ceftriaxone + metronidazole (anaerobes!) {w13-abx} *
+  [Admitted CAP] Ceftriaxone + azithromycin {w13-abx} *
+  [C. difficile] Oral vancomycin {w13-abx} *
+  [Febrile neutropenia] Pip-tazo / cefepime / meropenem {w14-immcomp} *
+  [Necrotising fasciitis] Surgery + vanco + pip-tazo + clindamycin {w14-sepsis}
+  [Newborn sepsis/meningitis] Cover LEG {w14-peds} *
+@It's resistant: why, and what now? | Mechanism → what still works {w13-abx}
+Resistant organism
+  [MRSA] mecA → PBP2a → vancomycin {w13-abx} *
+  [ESBL E. coli / Klebsiella] β-lactamase kills ceftriaxone → carbapenem {w13-abx} *
+  [VRE] D-Ala-D-Lac → vancomycin can't bind {w13-abx} *
+  [Pseudomonas] Porins + efflux → antipseudomonal drugs {w13-abx} *
+@Not a bacterium | Fungi and viruses {w13-afav}
+Organism
+  [HSV / VZV] Acyclovir (IV: hydrate, kidneys); valacyclovir = oral prodrug {w13-afav} *
+  [CMV] Ganciclovir / valganciclovir {w13-afav} *
+  [Influenza] Oseltamivir (blocks neuraminidase) or baloxavir {w13-afav} *
+  [Candida, mild] Fluconazole: watch warfarin (CYP450) {w13-afav} *
+  [Candidemia] Echinocandin: can't reach eye, brain, urine {w13-afav} *
+  [Cryptococcus / severe] Amphotericin B: kidneys {w13-afav} *
+  [Nails / tinea] Terbinafine {w13-afav} *
+@Before you prescribe: check the allergy label | Most labels are wrong {w15-allergy}
+"Penicillin allergy"
+  [Immediate type I (hives, wheeze, low BP)] Avoid; skin test / desensitise {w15-allergy}
+  [Mild delayed rash] Usually re-challenge {w15-allergy}
+  [Severe delayed (SJS, cytopenia, serum sickness)] Never re-challenge {w15-allergy} *
+  [Vague / GI only / long ago] Direct oral challenge {w15-allergy}
+`},
+{id:"spread",title:"Stop the spread",
+ blurb:"Transmission, infection control and outbreak management are one story: how bugs move, how you block them, and what to do when they've already spread.",
+ f:`
+@How does it spread? | The route decides everything after {w13-transmission}
+Chain of infection (6 links)
+  [Agent → reservoir → exit] Where it lives and how it leaves {w13-transmission}
+  [Mode of transmission] Break with hand hygiene, PPE, isolation {w13-transmission} *
+  [Entry → susceptible host] Break with aseptic technique, vaccination, herd immunity {w13-transmission} *
+@Which precautions? | Route → PPE {w13-ipac}
+Patient's infection
+  [All patients] Routine practices + hand hygiene {w13-ipac} *
+  [C. diff, MRSA, norovirus] Contact: gloves + gown; soap and water for C. diff / noro {w13-ipac} *
+  [Mumps, pertussis, flu, meningococcus] Droplet (≥5 µm, <2 m): mask + eyes {w13-ipac} *
+  [TB, measles, varicella] Airborne (<5 µm): N95 + negative-pressure room {w13-transmission} *
+  [Intubation / CPR] AGMP → N95 even for droplet bugs {w13-transmission}
+@More cases than expected? | Outbreak logic {w13-outbreak}
+Cases rising
+  [Usual level] Endemic {w13-outbreak} *
+  [Above expected] Outbreak / epidemic → define cases, line list, epi curve {w13-outbreak} *
+    [Single sharp peak] Point common source {w13-outbreak} *
+    [Rising waves] Propagated person-to-person {w13-outbreak} *
+  [Separate people] Sick → isolation; exposed but well → quarantine {w13-outbreak} *
+  [Ward GI outbreak] ≥3 cases in 4 days → contact precautions, call IPAC {w13-ipac}
+`},
+{id:"inflammation",title:"Inflammation: acute → chronic → granuloma",
+ blurb:"How the body responds to injury, what you see at each stage, and how it links to fever and sepsis.",
+ f:`
+@What's the tissue doing? | Time course + cells tell the story {w14-acute}
+Injury or infection
+  [Minutes–days] Acute: vessels widen and leak, neutrophils arrive {w14-acute} *
+    [Signs] Red, hot, swollen, painful, loss of function {w14-acute} *
+    [Pus] Purulent → abscess → drain {w14-acute} *
+    [Fibrin on a surface] Fibrinous (pericarditis after MI) {w14-acute} *
+    [Watery fluid] Serous (blister, effusion) {w14-acute}
+    [Systemic spill-over] Cytokines → fever; runaway response → sepsis {w14-sepsis}
+  [Can't clear it: weeks–months] Chronic: macrophages, lymphocytes, plasma cells {w14-chronic} *
+    [Walled off] Granuloma: epithelioid macrophages + giant cells + T-cell rim {w14-chronic} *
+      [Caseating] TB → rule out before immunosuppression {w14-chronic} *
+      [Non-caseating] Sarcoid, Crohn's, foreign body {w14-chronic}
+    [Eosinophils] Allergy (nasal polyps) or parasites {w14-chronic} *
+`},
+{id:"recurrent",title:"Recurrent or unusual infections: what's broken?",
+ blurb:"Each part of the immune system guards against particular bugs. Name the bug pattern and you can name the defect. Combines immunocompromised fever and immunodeficiency.",
+ f:`
+@Is this too many infections? | Warning signs first {w14-immdef}
+Recurrent infections
+  [≥2 warning signs] Investigate {w14-immdef} *
+    [Adult ≥2 ear infections/yr · child ≥4] Counts {w14-immdef} *
+  [Most common cause overall] Secondary: drugs, HIV, cancer, diabetes {w14-immdef}
+@Bug pattern → broken part | Predict the defect {w14-immdef}
+What kind of infections?
+  [Infant <6 mo: thrush, PJP, failure to thrive] T cells → SCID (low TRECs) → stem cell transplant {w14-immdef} *
+  [>6 mo / adult: sinus, ear, chest; encapsulated bacteria] Antibodies {w14-immdef} *
+    [No IgA only] Selective IgA deficiency: usually no symptoms {w14-immdef} *
+    [Low IgG, poor vaccine response] CVID → IgG replacement {w14-immdef}
+  [Abscesses, catalase + bugs] Phagocytes → CGD (NADPH oxidase) {w14-immdef}
+  [Recurrent Neisseria] Terminal complement C5–C9 {w14-immdef}
+  [Neutropenia after chemo] GN rods incl. Pseudomonas, S. aureus, fungi {w14-immcomp} *
+  [No spleen] Encapsulated bacteria → vaccinate {w14-immcomp} *
+@HIV: which infection at which CD4? | Opportunists by count {w14-immdef}
+CD4 count
+  [Any] TB {w14-immdef} *
+  [<200] PJP → TMP-SMX prophylaxis {w14-immdef} *
+  [<100] Toxoplasma, Cryptococcus → HIV test + CSF CrAg {w14-immdef} *
+  [<50] MAC, CMV {w14-immdef} *
+`},
+{id:"immune",title:"When the immune system misfires",
+ blurb:"Too little (immunodeficiency), too much against harmless things (allergy), or aimed at self (autoimmunity). One map to keep them apart.",
+ f:`
+@Which kind of immune problem? | Too weak, overreacting, or attacking self? {w15-allergy}
+Immune system problem
+  [Too weak] Immunodeficiency → recurrent / unusual infections {w14-immdef}
+  [Overreacting to harmless antigens] Hypersensitivity {w15-allergy} *
+    [Minutes, IgE] Type I: anaphylaxis, hives, rhinitis, food allergy {w15-allergy} *
+    [Antibodies vs cells] Type II: hemolytic anemia {w15-allergy} *
+    [Immune complexes, 1–2 wk] Type III: serum sickness {w15-allergy} *
+    [T cells, days] Type IV: SJS/TEN, contact dermatitis {w15-allergy} *
+  [Attacking self] Autoimmunity = tolerance failed {w15-autoimm} *
+    [Antibody-mediated] Myasthenia (AChR), Graves' (TSH-R), SLE (dsDNA) {w15-autoimm}
+    [T-cell-mediated] Type 1 diabetes, MS {w15-autoimm}
+    [Mixed] RA {w15-autoimm} *
+@How tolerance normally works, and how it breaks | Exams mix these lists {w15-autoimm}
+Self-tolerance
+  [Keeps it] Thymic deletion (AIRE), anergy (no signal 2), Tregs {w15-autoimm} *
+  [Breaks it] {w15-autoimm} *
+    [Fas defect] Defective deletion {w15-autoimm} *
+    [Eye trauma] Sequestered antigen {w15-autoimm} *
+    [Smoking, gum disease → citrullination] Modified self → RA {w15-autoimm} *
+    [Microbe looks like self] Molecular mimicry (NOT a tolerance mechanism) {w15-autoimm} *
+  [Drug that restores the brake] Abatacept = CTLA-4-Ig blocks signal 2 {w15-autoimm} *
+`},
+{id:"allergy",title:"Allergy from symptom to plan",
+ blurb:"Recognise it, treat the emergency, confirm it properly, then prevent the next one. Combines the approach, testing and the provider lenses.",
+ f:`
+@Acute reaction in front of you | Faint, anaphylaxis or something else? {w15-aefi}
+Sudden reaction
+  [Slow pulse, pale, recovers lying flat] Vasovagal faint {w15-aefi} *
+  [≥2 systems or low BP, within minutes–1 h] Anaphylaxis {w15-allergy} *
+    [1] Remove trigger {w15-allergy} *
+    [2] IM epinephrine 0.01 mg/kg, max 0.5 mg, outer thigh {w15-allergy} *
+    [3] Lie flat, O₂, fluids; repeat epi every 5–15 min {w15-allergy} *
+    [Antihistamines] Add-on only {w15-allergy} *
+@Is it really allergy? | History first, then test, then challenge {w15-testing}
+Suspected IgE allergy
+  [History not suggestive] Don't test {w15-testing} *
+  [Suggestive] Skin prick (≥3 mm) or specific IgE {w15-testing} *
+    [Positive but eats it fine] Sensitisation only → keep eating {w15-testing} *
+    [Disagreement] Oral challenge = gold standard {w15-testing} *
+  [Itchy mouth with raw fruit only] Oral allergy syndrome → no epinephrine {w15-lenses}
+@What kind of allergy, and the long-term plan | By trigger {w15-allergy}
+Trigger
+  [Year-round, indoors] Dust mite → avoid, 2nd-gen antihistamine, nasal steroid, immunotherapy {w15-allergy} *
+  [Food] Avoid + epinephrine auto-injector; milk/egg often outgrown {w15-allergy} *
+    [Prevention] Introduce peanut/egg at 4–6 mo; no honey <1 yr {w15-allergy} *
+  [Sting] {w15-allergy} *
+    [>10 cm, continuous with sting] Large local → no testing, no VIT {w15-allergy} *
+    [Wheeze / low BP] Systemic → epinephrine + VIT {w15-allergy} *
+  [Drug] Check timing and severity before re-challenging {w15-allergy} *
+`},
+{id:"rash",title:"Describe and decode a rash",
+ blurb:"Describe the lesion, use location, then spot the dangerous ones. Pulls in rashes from fever, allergy and drug reactions.",
+ f:`
+@Describe it | Lesion → arrangement → distribution {w14-rash}
+Look and touch
+  [Flat] Macule / patch {w14-rash}
+  [Raised solid] Papule / plaque / nodule {w14-rash}
+  [Fluid] Vesicle / bulla / pustule {w14-rash}
+  [Itchy welt, <24 h each] Wheal = urticaria → type I allergy {w15-allergy} *
+@Location gives it away | Where is it? {w14-rash}
+Distribution
+  [Extensor elbows/knees, scalp] Psoriasis {w14-rash}
+  [Skin folds] Atopic dermatitis {w14-rash}
+  [One dermatome] Shingles {w14-rash}
+  [Palms and soles] Secondary syphilis, HFM, erythema multiforme {w14-rash} *
+@Dangerous rashes | Act now {w14-fever}
+Red flags
+  [Mucosa involved after new drug] SJS/TEN (type IV) {w15-allergy} *
+  [Fever + petechiae] Meningococcemia {w14-fever} *
+  [Sunburn-like + shock] Toxic shock {w14-fever} *
+  [Child, fever ≥5 days] Kawasaki {w14-peds} *
+`},
+{id:"vaccines",title:"Vaccines: protection, reactions and conversations",
+ blurb:"Why vaccines work, who needs extra ones, what reactions to expect, and how to talk to a hesitant parent.",
+ f:`
+@Why and who | Vaccination breaks the last link of the chain {w13-transmission}
+Vaccination
+  [Population] Herd immunity protects the unvaccinated {w13-transmission} *
+  [No spleen] Pneumococcus, meningococcus, Hib {w14-immcomp} *
+  [SCID / immunocompromised] No live vaccines {w14-immdef}
+@After the vaccine | Expected, report, or emergency? {w15-aefi}
+Event after vaccination
+  [Sore arm, low fever 1–2 days] Expected → reassure {w15-aefi}
+  [MMR fever/rash ~7–10 days] Expected timing {w15-aefi}
+  [Collapse] Faint vs anaphylaxis → epinephrine if unsure {w15-aefi} *
+  [Serious or unexpected] Report; proof of causation NOT needed {w15-aefi} *
+@The hesitant parent | Listen first {w15-hesitancy}
+Parent unsure
+  [1] Listen to every concern {w15-hesitancy} *
+  [2] Ask what they know {w15-hesitancy}
+  [3] Answer honestly, including side effects {w15-hesitancy} *
+  [4] Teach-back {w15-hesitancy}
+`}
+];
+
+/* ============ GLOSSARY ============
+   Plain-English definitions. Terms are auto-linked in the notes, flowcharts and exam cards
+   (first time each appears in a section). Key = term as written; "a" = other spellings. */
+B4.gloss=[
+/* ---- microbes & lab ---- */
+["Gram stain","A quick lab stain that sorts bacteria by their cell wall. Thick wall holds purple dye (Gram-positive); thin wall + outer membrane loses it and looks pink (Gram-negative). Results in minutes, before culture grows.",["Gram-stain"]],
+["Gram-positive","Bacteria with a thick peptidoglycan wall that stain purple. No outer membrane, so many antibiotics get in easily. E.g. Staph, Strep, Enterococcus, Clostridium.",["Gram positive","GP"]],
+["Gram-negative","Bacteria with a thin wall plus an outer membrane (containing LPS) that stain pink. The outer membrane blocks some drugs. E.g. E. coli, Klebsiella, Pseudomonas, Neisseria.",["Gram negative","GN"]],
+["cocci","Round bacteria (singular: coccus).",["coccus"]],
+["bacilli","Rod-shaped bacteria (singular: bacillus). Also called rods.",["bacillus"]],
+["diplococci","Round bacteria that sit in pairs. Gram-negative diplococci = Neisseria; Gram-positive lancet-shaped pairs = S. pneumoniae."],
+["GPC","Gram-positive cocci: purple round bacteria. In clusters = Staph; in chains/pairs = Strep or Enterococcus."],
+["GNB","Gram-negative bacilli: pink rods, e.g. E. coli, Klebsiella, Pseudomonas."],
+["peptidoglycan","The mesh that forms the bacterial cell wall. β-lactams and vancomycin work by stopping bacteria from building it. Human cells have none, which is why these drugs are safe."],
+["LPS","Lipopolysaccharide, also called endotoxin: a molecule in the Gram-negative outer membrane. The immune system reacts strongly to it (via TLR4), which can trigger fever and septic shock.",["lipopolysaccharide","endotoxin"]],
+["lipoteichoic acid","A molecule in the Gram-positive wall that the immune system detects (via TLR2)."],
+["catalase","An enzyme that breaks down hydrogen peroxide. Lab test: Staph is catalase-positive (bubbles), Strep is catalase-negative."],
+["coagulase","An enzyme that clots plasma. Lab test that separates S. aureus (positive) from the other staph (coagulase-negative staph, CoNS)."],
+["CoNS","Coagulase-negative staphylococci, e.g. S. epidermidis. Normal skin bacteria: usually a contaminant in a blood culture, but can infect lines, prosthetic joints and valves. S. saprophyticus (also CoNS) causes UTIs in young women.",["coagulase-negative staph","coagulase-negative staphylococci"]],
+["hemolysis","How bacteria change blood agar. β = clear zone (complete destruction of red cells: GAS, GBS), α = green zone (partial: S. pneumoniae, viridans), γ = no change (Enterococcus).",["hemolytic","β-hemolytic","α-hemolytic"]],
+["GAS","Group A Streptococcus (S. pyogenes): strep throat, cellulitis, impetigo, necrotising fasciitis, toxic shock. Always penicillin-sensitive.",["Group A strep","S. pyogenes"]],
+["GBS","Group B Streptococcus (S. agalactiae): lives in the vagina/gut of some pregnant people and is the top cause of newborn sepsis and meningitis.",["Group B strep","S. agalactiae"]],
+["viridans strep","A group of streptococci that live in the mouth. Harmless there, but can stick to heart valves after dental work and cause endocarditis.",["viridans streptococci","viridans"]],
+["MRSA","Methicillin-resistant S. aureus: S. aureus that has gained the mecA gene, so cloxacillin, cefazolin and most β-lactams no longer work. Usual IV treatment: vancomycin."],
+["MSSA","Methicillin-sensitive S. aureus: ordinary S. aureus that β-lactams such as cefazolin and cloxacillin still kill."],
+["VRE","Vancomycin-resistant Enterococcus: Enterococcus that has changed its wall target (D-Ala-D-Lac) so vancomycin can't bind."],
+["ESBL","Extended-spectrum β-lactamase: an enzyme (often on a plasmid) that lets Gram-negatives like E. coli and Klebsiella destroy penicillins and cephalosporins, including ceftriaxone. Usually needs a carbapenem."],
+["CPE","Carbapenemase-producing Enterobacterales: Gram-negatives that destroy even carbapenems. Very few drugs left."],
+["lactose fermenter","A lab property: E. coli and Klebsiella ferment lactose (pink colonies on MacConkey agar). Pseudomonas does not.",["lactose-fermenting","lactose +","non-fermenter","non-lactose-fermenting"]],
+["anaerobes","Bacteria that grow without oxygen, e.g. Bacteroides in the gut and Clostridium. Found in abscesses and intra-abdominal infections. Covered by metronidazole.",["anaerobic","anaerobe"]],
+["aerobic","Grows with oxygen."],
+["spores","A dormant, tough form some bacteria (Clostridium, Bacillus) make to survive heat, drying and alcohol. That's why C. diff needs soap and water.",["spore","spore-forming","forms spores"]],
+["toxin","A protein a bacterium releases that damages cells. The toxin, not the bug itself, causes the disease in tetanus, botulism and C. diff colitis.",["toxins"]],
+["obligate intracellular","Can only survive and multiply inside host cells, e.g. all viruses, Chlamydia, Rickettsia. Won't grow on ordinary agar."],
+["atypicals","\"Atypical\" pneumonia bacteria that don't show on Gram stain and aren't killed by β-lactams: Mycoplasma, Chlamydia (pneumophila), Legionella. Treated with a macrolide (azithromycin) or doxycycline.",["atypical"]],
+["acid-fast","A staining property of mycobacteria (TB). A waxy mycolic-acid wall holds a red dye even after acid washing. Needs a special acid-fast (AFB) stain; invisible on Gram stain.",["AFB","acid-fast bacilli","Ziehl-Neelsen"]],
+["mycolic acid","A waxy fat in the mycobacterial wall. It makes them acid-fast, slow-growing and hard for drugs to penetrate."],
+["mycobacteria","Slow-growing, acid-fast bacilli. M. tuberculosis causes TB; non-tuberculous mycobacteria (NTM, e.g. MAC) infect damaged lungs and people with advanced HIV.",["mycobacterium"]],
+["MAC","Two meanings. In HIV/TB: Mycobacterium avium complex, an NTM that causes disseminated infection when CD4 <50. In complement: the membrane attack complex (C5–C9) that punches holes in microbes."],
+["NTM","Non-tuberculous mycobacteria: mycobacteria other than TB, found in soil and water."],
+["spirochetes","Spiral bacteria, e.g. Treponema pallidum (syphilis), Borrelia (Lyme).",["spirochete"]],
+["capsid","The protein shell that encloses a virus's genome."],
+["nucleocapsid","Capsid plus the genome inside it."],
+["envelope","A fatty membrane some viruses take from the host cell as they bud out. Easily destroyed by alcohol and drying, so enveloped viruses are easier to kill than naked ones.",["enveloped"]],
+["naked virus","A virus with no envelope, e.g. norovirus and rotavirus. Survives on surfaces and resists alcohol, so use soap and water.",["non-enveloped"]],
+["glycoproteins","Sugar-coated proteins on a virus surface that it uses to latch onto cells. They are what antibodies and vaccines target (e.g. influenza HA).",["glycoprotein"]],
+["Baltimore classification","A way of grouping viruses by genome type (DNA vs RNA, single vs double strand, + or − sense) and how they make mRNA."],
+["(+) strand","An RNA genome that reads like mRNA, so the cell can translate it straight away (e.g. SARS-CoV-2).",["(+) ssRNA","positive-sense"]],
+["(−) strand","An RNA genome that is the mirror image of mRNA, so the virus must bring its own polymerase to copy it first (e.g. influenza, measles, RSV).",["(−) ssRNA","negative-sense","(−)RNA"]],
+["retrovirus","An RNA virus that uses reverse transcriptase to copy its RNA into DNA and insert it into the host genome, e.g. HIV."],
+["reverse transcriptase","The enzyme a retrovirus uses to turn its RNA into DNA. A major HIV drug target."],
+["integrase","The HIV enzyme that splices viral DNA into the host's DNA. A drug target."],
+["neuraminidase","An influenza surface enzyme that cuts new viruses free from the infected cell. Oseltamivir blocks it, so new virus can't escape.",["NA"]],
+["sialic acid","A sugar on human airway cells that influenza attaches to."],
+["hemagglutinin","The influenza surface protein (HA) that attaches to sialic acid. Changes in HA are why flu vaccines are updated yearly.",["HA"]],
+["antigenic drift","Small, gradual mutations in influenza's surface proteins. The reason for yearly vaccine updates and seasonal epidemics.",["drift"]],
+["antigenic shift","A sudden swap of whole influenza gene segments between strains, producing a brand-new virus. Can cause pandemics.",["shift"]],
+["yeast","A single-celled fungus that reproduces by budding, e.g. Candida, Cryptococcus.",["yeasts"]],
+["mould","A fungus that grows as branching filaments (hyphae), e.g. Aspergillus.",["mold","moulds"]],
+["hyphae","The branching thread-like filaments of a mould. Seeing hyphae in tissue means a mould such as Aspergillus.",["hypha"]],
+["dimorphic","A fungus that is a mould in the environment (soil) but a yeast in the body at body temperature, e.g. Histoplasma, Blastomyces."],
+["dermatophytes","Fungi that infect skin, hair and nails (tinea/ringworm).",["dermatophyte"]],
+["ergosterol","The fungal version of cholesterol in the cell membrane. Azoles, terbinafine and amphotericin all target it, which is why they spare human cells."],
+["β-glucan","A sugar in the fungal cell wall. Echinocandins block its synthesis; it can also be measured in blood as a sign of invasive fungal infection.",["beta-glucan","1-3 β-D-glucan"]],
+["protozoa","Single-celled parasites, e.g. Plasmodium (malaria), Giardia.",["protozoan"]],
+["helminths","Parasitic worms.",["helminth"]],
+["ectoparasites","Parasites that live on the skin, e.g. scabies mites, lice."],
+["prions","Misfolded proteins that make normal proteins misfold too, causing fatal brain disease (CJD). Not alive; not killed by normal sterilisation.",["prion"]],
+["culture","Growing the organism on plates in the lab. Slower (1–2 days for most bacteria), but the only test that lets you check which antibiotics work.",["cultures"]],
+["susceptibility","Whether an organism is killed or stopped by a given antibiotic, reported as S (susceptible), I (intermediate) or R (resistant).",["susceptibilities","sensitivities"]],
+["MIC","Minimum inhibitory concentration: the lowest drug concentration that stops the organism growing in the lab. Lower MIC = more susceptible."],
+["breakpoint","The MIC (or disk-zone) cut-off that decides whether a result is called S, I or R.",["breakpoints"]],
+["disk diffusion","A susceptibility test: an antibiotic disk on a plate. A bigger clear zone around it means the bug is more susceptible."],
+["MALDI-TOF","A lab machine that identifies a grown organism in minutes from its protein fingerprint."],
+["PCR","Polymerase chain reaction: detects a specific gene sequence of a microbe. Fast and sensitive, but it only finds what it's designed to look for and gives no live organism for susceptibility testing."],
+["serology","Blood tests for the patient's antibodies against a microbe. Tells you about exposure/immunity rather than finding the bug itself."],
+["IgM","The first antibody made in a new infection. Positive IgM suggests acute or recent infection."],
+["IgG","The later, long-lasting antibody. IgG alone (IgM negative) means past infection or vaccination, i.e. immunity."],
+["IgA","The antibody in mucus, tears and breast milk; protects mucosal surfaces."],
+["IgE","The antibody behind allergy (type I hypersensitivity). It sits on mast cells and triggers them when the allergen binds."],
+["convalescent","The recovery phase. Convalescent serum is taken 2–4 weeks after acute serum; a fourfold rise in antibody means recent infection.",["convalescent sera"]],
+["fourfold rise","A 4× or greater increase in antibody level between acute and convalescent blood samples, showing a recent infection."],
+["ELISA","Enzyme-linked immunosorbent assay: a lab test that detects antibodies or antigens using a colour-changing enzyme reaction."],
+["antigen","Any molecule the immune system can recognise, usually a piece of a microbe or an allergen. Antigen tests detect parts of the microbe directly.",["antigens"]],
+["contaminant","An organism in a sample that came from the skin or collection process, not from the infection. Classic: CoNS in one of several blood culture bottles.",["contamination"]],
+["specimen","The sample sent to the lab (blood, urine, CSF, tissue…).",["specimens"]],
+["sterile site","A body site that normally has no microbes: blood, CSF, bladder, lower airways. Any growth there is usually significant.",["sterile sites"]],
+["CSF","Cerebrospinal fluid, the fluid around the brain and spinal cord, collected by lumbar puncture (LP) to diagnose meningitis."],
+["LP","Lumbar puncture: a needle between the lower vertebrae to collect CSF.",["lumbar puncture"]],
+["BAL","Bronchoalveolar lavage: rinsing a lung segment through a bronchoscope to collect a deep respiratory sample."],
+["midstream","Urine collected after the first part of the stream has passed, to reduce contamination from the urethra."],
+["squamous epithelial cells","Flat cells from the mouth or skin surface. Many in a sputum sample means it's mostly saliva, so the lab rejects it.",["squamous cells"]],
+["GDH","Glutamate dehydrogenase: an antigen made by all C. difficile strains. A screening test combined with a toxin test."],
+["thick and thin smears","Blood films for malaria. The thick smear screens many cells for parasites; the thin smear shows which species and how many cells are infected.",["thick and thin blood smears"]],
+["ova and parasites","A stool microscopy test that looks for parasite eggs and cysts (e.g. Giardia).",["O&P"]],
+/* ---- microbiome & transmission ---- */
+["commensal","A microbe that normally lives on or in us without causing disease.",["commensals"]],
+["coloniser","A microbe living somewhere without causing disease or tissue damage. It is present, but not infecting.",["colonisation","colonization","colonised"]],
+["dysbiosis","An unhealthy shift in the overall make-up of a microbial community (e.g. after antibiotics), linked with disease."],
+["microbiome","The community of microbes (and their genes) living in a body site.",["microbiota"]],
+["asymptomatic bacteriuria","Bacteria in the urine with no urinary symptoms. It's colonisation and is NOT treated, except in pregnancy and before urologic procedures."],
+["FMT","Fecal microbiota transplant: putting stool from a healthy donor into a patient's gut to restore normal flora. Proven for recurrent C. diff.",["fecal microbiota transplant"]],
+["reservoir","Where a pathogen normally lives and multiplies: people, animals, water, soil, equipment."],
+["portal of exit","The route by which a pathogen leaves its reservoir (cough, feces, blood, skin)."],
+["portal of entry","The route by which a pathogen enters a new host (airway, broken skin, lines, catheters)."],
+["susceptible host","A person who can get infected because they lack immunity or have weakened defences."],
+["droplet","Large respiratory particles (≥5 µm) that fall within about 2 m. Droplet precautions = surgical mask + eye protection.",["droplets"]],
+["airborne","Tiny particles (<5 µm) that stay suspended and travel on air currents (TB, measles, varicella). Airborne precautions = N95 + negative-pressure room."],
+["N95","A fitted respirator mask that filters very small airborne particles."],
+["negative-pressure room","An isolation room whose air flows in, not out, and is vented safely. Used for airborne diseases.",["negative pressure room","airborne isolation room"]],
+["AGMP","Aerosol-generating medical procedure (e.g. intubation, CPR, bronchoscopy, nebulisers). Turns droplets into aerosols, so staff need an N95.",["AGMPs"]],
+["common vehicle","One contaminated source (food, water, IV fluid) that infects many people."],
+["vector","A living carrier, usually an insect or tick, that transmits a pathogen (mosquito → malaria)."],
+["fomite","An object or surface that carries infectious organisms.",["fomites"]],
+["inoculum","The dose: number of organisms a person is exposed to."],
+["pathogenicity","Whether a microbe is able to cause disease at all."],
+["virulence","How severe the disease a microbe causes is."],
+["invasiveness","A microbe's ability to enter and spread through tissues."],
+["virulence factor","A feature that helps a microbe cause disease, e.g. a capsule, a toxin, or proteins that block the immune system.",["virulence factors"]],
+["herd immunity","When enough of a population is immune that the pathogen can't keep spreading, protecting those who aren't immune."],
+["incubation period","Time from exposure to first symptoms."],
+["period of communicability","The time an infected person can spread the infection.",["infectious period"]],
+["isolation","Separating a person who is sick (or confirmed infected) from others."],
+["quarantine","Restricting the movement of a person who was exposed but is well, until the incubation period has passed."],
+["routine practices","Basic infection-control steps used for every patient (hand hygiene, risk assessment, PPE when needed). Previously called universal precautions."],
+["additional precautions","Extra measures on top of routine practices for specific diseases: contact, droplet or airborne."],
+["PPE","Personal protective equipment: gloves, gowns, masks, respirators, eye protection."],
+["donning","Putting PPE on."],
+["doffing","Taking PPE off, in a set order to avoid contaminating yourself."],
+["HAI","Healthcare-associated infection: an infection caught in a hospital or care setting.",["HAIs","hospital-acquired infection","nosocomial"]],
+["CLABSI","Central line–associated bloodstream infection."],
+["CAUTI","Catheter-associated urinary tract infection."],
+["IPAC","Infection prevention and control: the hospital team and programme that prevents spread of infection."],
+["sporadic","Disease that occurs only occasionally and irregularly."],
+["endemic","Disease that is constantly present in a population at its usual (expected) level."],
+["epidemic","More cases than expected in a population. An outbreak is the same idea in a smaller area."],
+["outbreak","More cases than expected in a limited place or group (a ward, a school)."],
+["pandemic","An epidemic spread across countries or continents."],
+["case definition","The agreed criteria (symptoms, lab results, time, place) that decide who counts as a case in an outbreak."],
+["line list","A running table of every case in an outbreak (one row per person), used to track spread."],
+["epi curve","Epidemic curve: a bar chart of cases by date of onset. Its shape tells you how the outbreak is spreading.",["epidemic curve","epidemic curves"]],
+["point source","An outbreak where everyone was exposed to one source at one time, giving a single sharp peak on the epi curve.",["point common source","common point source"]],
+["propagated","An outbreak spread person to person, giving rising waves on the epi curve one incubation period apart."],
+["reportable disease","A disease clinicians and labs are legally required to report to public health.",["reportable diseases"]],
+["Medical Officer of Health","The public-health physician with legal authority to act on disease threats in a region.",["MOH"]],
+["fecal-oral","Spread when stool contamination reaches the mouth (hands, food, water)."],
+/* ---- antimicrobials ---- */
+["empiric","Treatment started on your best guess of the likely organisms, before culture results are back.",["empirical"]],
+["de-escalate","Switching to a narrower antibiotic once culture results show what the bug is and what kills it.",["de-escalation"]],
+["spectrum","The range of bacteria a drug covers. Broad spectrum = many types; narrow = few."],
+["bactericidal","Kills bacteria."],
+["bacteriostatic","Stops bacteria from growing; the immune system has to finish them off."],
+["β-lactams","The penicillin family (penicillins, cephalosporins, carbapenems, monobactams). They share a β-lactam ring and kill bacteria by blocking wall building.",["β-lactam","beta-lactam","beta-lactams"]],
+["PBP","Penicillin-binding proteins: the bacterial enzymes that cross-link the cell wall. β-lactams bind them; MRSA's altered PBP2a doesn't let them.",["PBPs","PBP2a","PBP2x"]],
+["β-lactamase","A bacterial enzyme that destroys β-lactam antibiotics.",["β-lactamases","penicillinase","beta-lactamase"]],
+["β-lactamase inhibitor","A drug added to a β-lactam to protect it from β-lactamases (clavulanate, tazobactam).",["clavulanate","tazobactam"]],
+["cephalosporins","A large β-lactam family grouped into generations: cefazolin/cephalexin (Staph/Strep), ceftriaxone (broader Gram-negative), ceftazidime (adds Pseudomonas).",["cephalosporin"]],
+["carbapenems","The broadest β-lactams (meropenem, ertapenem). Reserved for serious or resistant infections.",["carbapenem"]],
+["aminoglycosides","Antibiotics (gentamicin, tobramycin) that block the 30S ribosome. Kill Gram-negatives; toxic to kidneys and ears.",["aminoglycoside"]],
+["fluoroquinolones","Antibiotics (ciprofloxacin, levofloxacin) that block DNA gyrase. Side effects include tendon rupture, QT prolongation and C. diff.",["fluoroquinolone","FQ","FQs"]],
+["macrolides","Antibiotics (azithromycin, clarithromycin) that block the 50S ribosome. Cover atypicals.",["macrolide"]],
+["tetracyclines","Antibiotics (doxycycline) that block the 30S ribosome. Cover atypicals, MRSA skin infections and Lyme.",["tetracycline"]],
+["DNA gyrase","A bacterial enzyme that unwinds DNA for copying. Fluoroquinolones block it."],
+["ribosome","The protein factory of the cell. Bacterial ribosomes (30S + 50S subunits) differ from ours, so drugs can target them selectively.",["30S","50S"]],
+["folate","A vitamin bacteria must make themselves to build DNA. TMP-SMX blocks two steps of folate synthesis.",["folate synthesis"]],
+["TMP-SMX","Trimethoprim-sulfamethoxazole (Septra): blocks folate synthesis. Used for UTIs, MRSA skin infections and PJP prophylaxis.",["Septra","co-trimoxazole"]],
+["pip-tazo","Piperacillin-tazobactam: a broad β-lactam + β-lactamase inhibitor. Covers Pseudomonas and anaerobes, but not MRSA.",["piperacillin-tazobactam"]],
+["mecA","The gene that makes S. aureus methicillin-resistant (MRSA) by coding for PBP2a."],
+["D-Ala-D-Lac","The changed cell-wall building block in VRE. Vancomycin normally binds D-Ala-D-Ala; after the swap it can't."],
+["porin","A channel in the Gram-negative outer membrane that lets drugs in. Losing porins is one way Pseudomonas resists antibiotics.",["porins","porin loss"]],
+["efflux pump","A bacterial protein pump that pushes antibiotics back out of the cell.",["efflux pumps","efflux"]],
+["plasmid","A small, separate circle of DNA that bacteria can pass to each other, often carrying resistance genes."],
+["nephrotoxicity","Kidney damage caused by a drug.",["nephrotoxic"]],
+["ototoxicity","Hearing or balance damage caused by a drug.",["ototoxic"]],
+["QT prolongation","A drug effect on the heart's electrical cycle seen on ECG that can trigger dangerous arrhythmias."],
+["prodrug","An inactive drug that the body converts into the active form. Valacyclovir → acyclovir; valganciclovir → ganciclovir."],
+["bioavailability","The fraction of an oral dose that reaches the bloodstream."],
+["guanosine analogue","A fake DNA building block. Acyclovir mimics guanosine, gets built into viral DNA and stops viral DNA polymerase."],
+["CYP450","A family of liver enzymes that break down many drugs. Azoles block them, so levels of drugs like warfarin rise.",["CYP"]],
+["azoles","Antifungals (fluconazole, voriconazole) that block ergosterol synthesis. Interact with many drugs via CYP450.",["azole"]],
+["echinocandins","Antifungals (micafungin, caspofungin) that block β-glucan in the fungal wall. Poor penetration into the brain, eye and urine.",["echinocandin"]],
+["RIPE","The 4-drug TB regimen: Rifampin, Isoniazid, Pyrazinamide, Ethambutol."],
+["source control","Physically removing or draining the source of infection: draining an abscess, removing an infected line, surgery."],
+/* ---- inflammation, fever, sepsis ---- */
+["acute inflammation","Fast (minutes–days) response with vessel leak and neutrophils. Causes the cardinal signs."],
+["chronic inflammation","Long-lasting (weeks–months) inflammation with macrophages, lymphocytes and plasma cells, where tissue damage and repair happen together."],
+["cardinal signs","The 5 classic signs of inflammation: redness, heat, swelling, pain, loss of function."],
+["edema","Swelling caused by fluid leaking out of vessels into tissue.",["oedema"]],
+["exudate","Protein- and cell-rich fluid that leaks out of inflamed vessels."],
+["neutrophils","White cells that arrive first in acute inflammation and swallow bacteria. Pus is mostly dead neutrophils. Multilobed nucleus.",["neutrophil"]],
+["macrophages","Large white cells that engulf debris and microbes; the main cell of chronic inflammation and granulomas.",["macrophage","histiocytes"]],
+["lymphocytes","White cells of adaptive immunity: T cells and B cells.",["lymphocyte"]],
+["plasma cells","Mature B cells that make antibodies. Recognised by an off-centre \"clock-face\" nucleus.",["plasma cell"]],
+["eosinophils","White cells with red granules that fight parasites and drive allergic inflammation.",["eosinophil"]],
+["margination","Neutrophils moving to the edge of the blood vessel wall before squeezing out into tissue."],
+["extravasation","White cells leaving the bloodstream through the vessel wall to reach tissue."],
+["pyogenic","Pus-forming (e.g. S. aureus)."],
+["purulent","Containing pus.",["suppurative"]],
+["abscess","A walled-off collection of pus. The centre has no blood supply, so it needs draining."],
+["fibrinous","Inflammation where a lot of fibrin (clotting protein) leaks out and coats a surface, e.g. pericarditis after MI."],
+["serous","Watery, low-protein fluid with few cells (e.g. a blister, effusion)."],
+["effusion","Fluid collecting in a body cavity (pleural, pericardial, joint)."],
+["ascites","Fluid in the abdominal cavity."],
+["bulla","A large blister (>1 cm). Small blister = vesicle.",["bullae"]],
+["ulcer","A defect that goes through the skin or mucosa into the tissue below."],
+["granuloma","A compact ball of activated macrophages (often with giant cells) ringed by T cells, built to wall off something the body can't clear, such as TB.",["granulomas","granulomatous"]],
+["epithelioid histiocytes","Activated macrophages that look like epithelial cells; the core of a granuloma.",["epithelioid"]],
+["Langhans giant cells","Several macrophages fused into one large cell with nuclei arranged in a horseshoe; seen in granulomas.",["giant cells"]],
+["caseating","\"Cheese-like\" dead centre in a granuloma, classic for TB.",["caseous"]],
+["sarcoidosis","A disease of unknown cause with non-caseating granulomas, often in the lungs and lymph nodes."],
+["set point","The temperature the hypothalamus aims to maintain. Fever raises it; hyperthermia doesn't."],
+["hypothalamus","The brain region that acts as the body's thermostat."],
+["thermoreceptors","Nerve sensors in skin and core that detect temperature."],
+["pyrogens","Substances that cause fever. Exogenous = from microbes (LPS); endogenous = our cytokines (IL-1, IL-6, TNF).",["pyrogen"]],
+["cytokines","Signalling proteins between immune cells (e.g. IL-1, IL-6, TNF). They cause fever and inflammation.",["cytokine","IL-1","IL-6","TNF"]],
+["PGE₂","Prostaglandin E2: the final messenger that raises the hypothalamic set point. Acetaminophen and NSAIDs reduce it.",["PGE2","prostaglandin"]],
+["COX","Cyclooxygenase: the enzyme that makes prostaglandins. NSAIDs block it.",["COX-2"]],
+["antipyretics","Fever-lowering drugs (acetaminophen, ibuprofen).",["antipyretic"]],
+["hyperthermia","High body temperature with a normal set point: heat gain overwhelms heat loss (heat stroke, drugs). Antipyretics don't work."],
+["FUO","Fever of unknown origin: fever that stays unexplained after a proper work-up."],
+["qSOFA","Quick bedside sepsis screen; 1 point each for fast breathing, low systolic BP and altered mentation. ≥2 = high risk."],
+["SOFA","Sequential Organ Failure Assessment: a score of how badly each organ system is failing."],
+["SIRS","Systemic inflammatory response syndrome: older sepsis criteria (fever/low temp, fast HR, fast RR, abnormal WBC)."],
+["sepsis","Life-threatening organ dysfunction caused by the body's own runaway response to infection."],
+["septic shock","Sepsis with hypotension that doesn't fix with fluids, so vasopressors are needed."],
+["MODS","Multiple organ dysfunction syndrome: several organs failing at once."],
+["microcirculation","The smallest blood vessels (capillaries) where oxygen reaches tissue. In sepsis this is where things fail."],
+["distributive shock","Shock from blood vessels dilating and leaking, so pressure falls even with a normal blood volume (sepsis, anaphylaxis)."],
+["vasopressors","Drugs that squeeze blood vessels to raise blood pressure (e.g. norepinephrine).",["vasopressor","pressors"]],
+["lactate","A blood marker of tissue not getting enough oxygen. High lactate in sepsis = poor perfusion."],
+["perfusion","Blood flow delivering oxygen to tissues."],
+["DIC","Disseminated intravascular coagulation: widespread clotting that uses up platelets and clotting factors, causing bleeding."],
+["ARDS","Acute respiratory distress syndrome: leaky, flooded lungs causing severe low oxygen."],
+["AKI","Acute kidney injury: a sudden drop in kidney function."],
+["neutropenia","Low neutrophil count. ANC <0.5 = severe; high risk of fast-moving bacterial and fungal infection.",["neutropenic"]],
+["ANC","Absolute neutrophil count."],
+["febrile neutropenia","Fever in someone with neutropenia. A medical emergency: cultures and IV antipseudomonal antibiotics within the hour.",["neutropenic fever"]],
+["antipseudomonal","An antibiotic that covers Pseudomonas (pip-tazo, cefepime, ceftazidime, meropenem, ciprofloxacin)."],
+["asplenia","No spleen (removed, or not working, as in sickle cell). High risk from encapsulated bacteria."],
+["encapsulated bacteria","Bacteria wrapped in a slippery sugar capsule that resists being swallowed by white cells. Cleared mainly by antibodies and the spleen. E.g. S. pneumoniae, N. meningitidis, H. influenzae type b.",["encapsulated"]],
+["opportunistic infection","An infection by an organism that only causes disease when immunity is weak (PJP, CMV, Cryptococcus).",["opportunists","opportunistic infections","opportunistic"]],
+["PJP","Pneumocystis jirovecii pneumonia: a fungal pneumonia in people with low CD4 (<200). Prevented with TMP-SMX.",["PCP","Pneumocystis"]],
+["CMV","Cytomegalovirus: a herpesvirus that is harmless in healthy people but causes eye, gut and lung disease in transplant patients and advanced HIV."],
+["Cryptococcus","An encapsulated yeast that causes meningitis in people with advanced HIV. Detected by cryptococcal antigen (CrAg).",["cryptococcal","CrAg"]],
+["immunosuppression","Medicines or conditions that weaken the immune system.",["immunosuppressed","immunocompromised","immunocompromise"]],
+["meningism","Signs of irritated meninges: neck stiffness, headache, light sensitivity, positive jolt sign.",["meningismus","meningeal signs"]],
+["jolt sign","Headache gets worse when the patient turns their head side to side quickly. A sensitive sign of meningitis.",["jolt accentuation"]],
+["petechiae","Tiny pinpoint red-purple spots that don't fade when pressed, from bleeding under the skin. With fever, think meningococcemia.",["petechial"]],
+["purpura","Larger non-blanching purple patches from bleeding under the skin. Palpable purpura suggests vasculitis."],
+["meningococcemia","Bloodstream infection with Neisseria meningitidis. Rapid fever, petechial/purpuric rash and shock."],
+["necrotising fasciitis","A fast-spreading infection along the fascia under the skin (often GAS), causing pain out of proportion to how the skin looks. Surgical emergency.",["necrotizing fasciitis","nec fasc"]],
+["toxic shock syndrome","Shock, fever and a sunburn-like rash caused by toxins from S. aureus or GAS.",["TSS"]],
+["endocarditis","Infection of a heart valve. Fever + new murmur; blood cultures grow S. aureus or viridans strep."],
+["full septic work-up","In a young febrile infant: blood culture, urine culture and CSF (LP), ± chest X-ray.",["septic work-up"]],
+["LEG","The 3 big neonatal bacteria: Listeria, E. coli, Group B strep."],
+["pyelonephritis","A kidney infection (upper UTI). Fever plus UTI in a child = pyelonephritis.",["pyelo"]],
+["cystitis","A bladder infection (lower UTI)."],
+["chorioamnionitis","Infection of the membranes and amniotic fluid around the baby; raises newborn GBS sepsis risk."],
+["Kawasaki disease","A childhood vasculitis: fever ≥5 days plus conjunctivitis, rash, neck lymph nodes, strawberry tongue/cracked lips and red swollen hands/feet. Risk: coronary aneurysms.",["Kawasaki"]],
+["MIS-C","Multisystem inflammatory syndrome in children: a post-COVID inflammatory illness that can look like Kawasaki disease or shock."],
+["delirium","Acute confusion that fluctuates. In older adults it may be the only sign of infection."],
+["immunosenescence","The gradual weakening of the immune system with age."],
+/* ---- immunodeficiency ---- */
+["primary immunodeficiency","An inherited (genetic) defect of the immune system.",["primary ID","PID"]],
+["secondary immunodeficiency","Weakened immunity caused by something else: drugs, HIV, cancer, diabetes, malnutrition."],
+["humoral","Relating to antibodies (made by B cells).",["humoral immunity"]],
+["SCID","Severe combined immunodeficiency: no working T cells (and so no useful B cells). Fatal infections in infancy without a stem cell transplant."],
+["TRECs","T-cell receptor excision circles: DNA by-products of new T-cell production. Low on the newborn blood spot = possible SCID.",["TREC"]],
+["CVID","Common variable immunodeficiency: low antibodies with poor vaccine responses. Recurrent sinus and chest infections; treated with IgG replacement."],
+["selective IgA deficiency","No IgA but other antibodies normal. The most common immunodeficiency, and usually causes no symptoms."],
+["CGD","Chronic granulomatous disease: phagocytes can't make the oxidative burst (NADPH oxidase defect), so they can't kill catalase-positive organisms."],
+["NADPH oxidase","The phagocyte enzyme that makes the \"oxidative burst\" used to kill swallowed microbes."],
+["DHR assay","Dihydrorhodamine test: a flow cytometry test of the oxidative burst; abnormal in CGD."],
+["complement","A cascade of blood proteins that tag microbes and punch holes in them. The final membrane attack complex (C5–C9) is key against Neisseria."],
+["membrane attack complex","Complement C5–C9 assembling into a pore that punches a hole in the microbe's membrane. Missing it → recurrent Neisseria."],
+["phagocytes","Cells that engulf and kill microbes (neutrophils, macrophages).",["phagocyte","phagocytosis"]],
+["IgG replacement","Regular infusions of donor antibodies (IVIG or subcutaneous) for antibody deficiencies.",["IVIG"]],
+["stem cell transplant","Replacing a patient's blood-forming stem cells with a donor's. Cures SCID.",["bone marrow transplant"]],
+["CD4","A marker on helper T cells. HIV destroys CD4 cells, so the CD4 count measures how weak immunity is.",["CD4 T cells","CD4 count"]],
+["ART","Antiretroviral therapy: a combination of HIV drugs taken for life.",["cART"]],
+["AIDS","The late stage of HIV infection: CD4 <200 or an AIDS-defining illness."],
+["Kaposi sarcoma","A cancer caused by HHV-8 that produces purple skin lesions in advanced HIV."],
+["rituximab","A monoclonal antibody against CD20 that wipes out B cells. Used in lymphoma and autoimmune disease."],
+["anti-TNF","Drugs that block TNF (e.g. infliximab). TNF holds granulomas together, so latent TB can reactivate.",["infliximab"]],
+["calcineurin inhibitors","Transplant drugs (tacrolimus, cyclosporine) that block T-cell activation.",["tacrolimus"]],
+["DMARDs","Disease-modifying antirheumatic drugs, e.g. methotrexate. Slow joint damage in RA.",["DMARD"]],
+["biologics","Engineered protein drugs (antibodies, fusion proteins) that block a specific immune target.",["biologic"]],
+/* ---- rash ---- */
+["macule","A flat colour change <1 cm. You can see it but not feel it.",["macules"]],
+["papule","A small raised solid bump <1 cm.",["papules"]],
+["plaque","A raised, flat-topped solid area >1 cm.",["plaques"]],
+["nodule","A deeper, solid lump felt under the skin.",["nodules"]],
+["vesicle","A small fluid-filled blister <1 cm.",["vesicles"]],
+["pustule","A small blister filled with pus.",["pustules"]],
+["wheal","A raised, itchy, swollen welt (hive) that comes and goes, each lasting <24 h.",["wheals","hives","urticaria"]],
+["crust","Dried serum, blood or pus on the skin (e.g. honey-coloured crust in impetigo).",["crusting"]],
+["erosion","A loss of the top skin layer only; heals without a scar."],
+["excoriation","A scratch mark."],
+["lichenification","Thickened, leathery skin with exaggerated lines from chronic rubbing."],
+["annular","Ring-shaped."],
+["dermatomal","Following the band of skin supplied by one spinal nerve (shingles).",["zosteriform"]],
+["target lesion","A ring-within-ring \"bull's-eye\" lesion typical of erythema multiforme.",["target"]],
+["Koebner","New lesions appearing along a line of skin trauma (psoriasis, lichen planus).",["Koebner phenomenon"]],
+["Nikolsky sign","The top skin layer slides off with gentle pressure. Seen in TEN and pemphigus.",["Nikolsky"]],
+["blanching","Fading when pressed. Non-blanching spots mean blood outside vessels (petechiae, purpura).",["non-blanching"]],
+["exanthem","A widespread rash, often from a viral infection."],
+["morbilliform","A measles-like rash of small pink macules and papules; the commonest drug rash."],
+["impetigo","Superficial skin infection (S. aureus or GAS) with honey-coloured crusts."],
+["erysipelas","A superficial cellulitis with a sharp raised border, usually GAS."],
+["cellulitis","Infection of the deeper skin and fat under it: red, warm, swollen, tender."],
+["folliculitis","Infection or inflammation of hair follicles."],
+["psoriasis","A chronic immune skin disease with well-defined red plaques and silvery scale on extensor surfaces."],
+["atopic dermatitis","Eczema: itchy, dry, inflamed skin, often in the skin folds.",["eczema","eczematous"]],
+["herpes zoster","Shingles: reactivated chickenpox virus causing a painful blistering rash in one dermatome.",["shingles","zoster"]],
+["erythema multiforme","A target-lesion rash, often triggered by HSV."],
+["SJS","Stevens-Johnson syndrome: a severe delayed (type IV) drug reaction with skin detaching and mucosal involvement (mouth, eyes, genitals). TEN is the most extensive form.",["Stevens-Johnson syndrome","TEN","SJS/TEN","toxic epidermal necrolysis"]],
+["pemphigus","An autoimmune blistering disease that affects skin and mouth."],
+["secondary syphilis","The stage of syphilis with a rash that classically involves the palms and soles."],
+["mucosae","The moist linings of mouth, eyes, nose and genitals.",["mucosa","mucosal"]],
+/* ---- allergy ---- */
+["hypersensitivity","An immune response that harms the body. Gell & Coombs classify it into types I–IV.",["hypersensitivity reaction"]],
+["Gell & Coombs","The classification of hypersensitivity: I IgE, II antibody vs cells, III immune complexes, IV T cells.",["Gell and Coombs","Gell-Coombs"]],
+["mast cells","Tissue cells loaded with histamine granules. IgE on their surface triggers release when allergen binds.",["mast cell"]],
+["degranulate","Release the contents of granules (histamine etc.).",["degranulation"]],
+["histamine","A chemical released by mast cells that causes itch, hives, swelling and airway narrowing."],
+["immune complexes","Clumps of antibody bound to antigen that lodge in vessels and kidneys and trigger inflammation (type III).",["immune complex"]],
+["serum sickness","A type III reaction 1–2 weeks after a drug or antiserum: fever, rash, joint pain."],
+["anaphylaxis","A severe, rapid, multi-system allergic reaction (skin, breathing, blood pressure, gut). Treat with IM epinephrine."],
+["epinephrine","Adrenaline. The first-line treatment for anaphylaxis, given IM into the outer thigh.",["adrenaline","IM epinephrine"]],
+["IM","Intramuscular: injected into a muscle."],
+["anterolateral thigh","The outer middle part of the thigh: the injection site for IM epinephrine."],
+["auto-injector","A spring-loaded pen that injects a preset dose (EpiPen 0.3 mg, EpiPen Jr 0.15 mg).",["EpiPen","EpiPen Jr"]],
+["angioedema","Deep swelling of the skin or mucosa (lips, tongue, throat)."],
+["Th1","Helper T cells that drive defence against viruses and intracellular bacteria; thought to counterbalance allergy."],
+["Th2","Helper T cells that drive IgE and eosinophils, and so allergy."],
+["hygiene hypothesis","The idea that fewer early-childhood infections leave the immune system biased toward allergy (Th2)."],
+["rhinitis","Inflammation of the nasal lining: runny or blocked nose, sneezing."],
+["rhinoconjunctivitis","Allergic rhinitis plus itchy, watery eyes."],
+["perennial","Year-round (perennial allergic rhinitis = dust mite, pets, mould)."],
+["second-generation antihistamine","Non-sedating antihistamines (cetirizine, loratadine, fexofenadine). Preferred over sedating first-generation ones like diphenhydramine (Benadryl).",["2nd-generation antihistamine","second-generation antihistamines","2nd-generation antihistamines"]],
+["intranasal steroid","A steroid nasal spray (e.g. fluticasone) used daily for allergic rhinitis.",["nasal steroid"]],
+["rebound congestion","Worse stuffiness after a few days of decongestant nasal spray use (rhinitis medicamentosa)."],
+["immunotherapy","Gradually increasing doses of an allergen to retrain the immune system to tolerate it (subcutaneous shots or under the tongue).",["allergen immunotherapy","SCIT","SLIT"]],
+["VIT","Venom immunotherapy: allergy shots for insect-sting allergy. Cuts the risk of a future systemic reaction to <5%."],
+["OIT","Oral immunotherapy: eating tiny, increasing amounts of a food allergen daily to raise the reaction threshold."],
+["sensitisation","Having made IgE to an allergen (a positive test) without necessarily reacting to it clinically.",["sensitization","sensitised"]],
+["tolerance","The immune system learning not to react to something (a food, or self)."],
+["dual-antigen hypothesis","The idea that allergy develops when a food first meets the immune system through inflamed skin, and tolerance develops when it's eaten early.",["dual allergen exposure hypothesis"]],
+["food intolerance","A non-immune reaction to food (e.g. lactose intolerance: missing enzyme).",["intolerance"]],
+["oral allergy syndrome","Itchy mouth from raw fruits/vegetables in people with pollen allergy, because the proteins look alike. Cooking destroys them; anaphylaxis risk is very low.",["pollen-food syndrome","food–pollen syndrome"]],
+["cross-reactivity","When IgE made against one allergen also recognises a similar protein in another."],
+["skin prick test","A drop of allergen pricked into the skin. A wheal ≥3 mm bigger than the saline control is positive. Shows IgE sensitisation.",["SPT","skin prick testing"]],
+["intradermal","Injected into the skin layer. Intradermal testing is more sensitive; used for drugs and venom."],
+["specific IgE","A blood test measuring IgE against a particular allergen.",["RAST","ImmunoCAP","serum-specific IgE"]],
+["component testing","Specific IgE to single proteins within an allergen. For peanut, Ara h 2 predicts true allergy.",["Ara h 2"]],
+["oral food challenge","Feeding increasing amounts of a food under supervision; the gold-standard test for food allergy.",["oral challenge"]],
+["double-blind placebo-controlled","A challenge where neither patient nor doctor knows whether the food or a placebo is given; the research gold standard.",["DBPCFC"]],
+["graded challenge","Giving a drug in steps (e.g. 10% then 90% of the dose) to confirm it's tolerated."],
+["desensitisation","Temporarily inducing tolerance to a needed drug by giving it in rapidly increasing doses.",["desensitization","desensitise"]],
+["likelihood ratio","How much a test result changes the odds of disease. +LR >10 or −LR <0.1 make a big difference.",["+LR","−LR","likelihood ratios"]],
+["pre-test probability","How likely the disease is before the test, based on history and exam."],
+["post-test probability","How likely the disease is after taking the test result into account."],
+["sensitivity","The proportion of people with the disease that the test correctly picks up.",["Sn"]],
+["specificity","The proportion of people without the disease that the test correctly clears.",["Sp"]],
+["NPV","Negative predictive value: the chance that a negative result is truly negative."],
+["ADR","Adverse drug reaction. Type A = predictable, dose-related; Type B = unpredictable (allergy, idiosyncrasy).",["adverse drug reaction","adverse drug reactions"]],
+["idiosyncrasy","An unpredictable non-allergic drug reaction tied to individual genetics (e.g. G6PD deficiency).",["idiosyncratic"]],
+["pseudoallergy","A reaction that looks allergic but doesn't involve IgE (e.g. morphine releasing histamine directly)."],
+["large local reaction","Swelling >10 cm continuous with a sting site, peaking over 1–2 days. Low future anaphylaxis risk; no venom testing needed."],
+["systemic reaction","A reaction away from the sting/exposure site (hives elsewhere, breathing trouble, low BP)."],
+/* ---- autoimmunity ---- */
+["autoimmunity","The immune system attacking the body's own tissues.",["autoimmune"]],
+["self-tolerance","The immune system's learned unresponsiveness to the body's own antigens."],
+["central tolerance","Deleting strongly self-reactive T cells in the thymus (and B cells in bone marrow) before they're released."],
+["peripheral tolerance","Controls that keep self-reactive cells quiet after they've left the thymus: anergy, deletion, Tregs."],
+["thymus","The organ in the chest where T cells mature and self-reactive ones are deleted."],
+["AIRE","A thymus gene that makes it display proteins from all over the body, so self-reactive T cells can be deleted."],
+["anergy","A switched-off state: a T cell that gets signal 1 without signal 2 becomes unresponsive."],
+["Tregs","Regulatory T cells: T cells that suppress other immune cells and prevent autoimmunity.",["regulatory T cells","Treg"]],
+["signal 1","A T cell's receptor recognising its antigen on MHC."],
+["signal 2","Costimulation: CD28 on the T cell binding B7 on the antigen-presenting cell. Needed for full activation.",["costimulation","costimulatory"]],
+["CD28","The costimulatory receptor on T cells that gives signal 2 by binding B7."],
+["B7","The costimulatory molecule (CD80/86) on antigen-presenting cells that binds CD28 or CTLA-4."],
+["CTLA-4","An inhibitory receptor on T cells that binds B7 more strongly than CD28 does, blocking signal 2."],
+["abatacept","CTLA-4-Ig: a fusion protein that mimics CTLA-4 to block signal 2. Used in RA."],
+["MHC","Major histocompatibility complex: molecules that show antigen fragments to T cells. In humans called HLA.",["HLA","MHC class II"]],
+["HLA-DRB1","An HLA gene; certain versions (the \"shared epitope\") raise RA risk."],
+["shared epitope","A shared amino-acid sequence in some HLA-DRB1 versions that presents citrullinated peptides well, raising RA risk."],
+["epitope","The exact part of an antigen an antibody or T cell recognises."],
+["molecular mimicry","A microbe antigen that looks like a self-protein, so the immune response to the microbe also attacks self (e.g. rheumatic fever after GAS)."],
+["superantigen","A toxin that switches on huge numbers of T cells at once, regardless of their target."],
+["polyclonal activation","Activation of many different lymphocyte clones at once, not just those specific to one antigen."],
+["sequestered antigen","A self-protein normally hidden from the immune system (e.g. inside the eye) that triggers autoimmunity when trauma exposes it."],
+["citrullination","A chemical change to arginine in proteins (enhanced by smoking and gum disease) that can make them look foreign; key in RA.",["citrullinated"]],
+["ACPA","Anti-citrullinated protein antibodies (anti-CCP): very specific for rheumatoid arthritis.",["anti-CCP"]],
+["Fas","A \"death receptor\" on lymphocytes. Fas–Fas ligand triggers apoptosis; defects let self-reactive cells survive.",["Fas ligand","Fas/Fas ligand"]],
+["apoptosis","Programmed, tidy cell death."],
+["uveitis","Inflammation of the middle layer of the eye."],
+["myasthenia gravis","Autoimmune disease where antibodies block acetylcholine receptors, causing fatigable weakness."],
+["Graves' disease","Autoimmune hyperthyroidism: antibodies stimulate the TSH receptor."],
+["SLE","Systemic lupus erythematosus: a systemic autoimmune disease with anti-dsDNA antibodies.",["lupus"]],
+["Rheumatoid factor: an autoantibody seen in RA (less specific than ACPA).",["rheumatoid factor"]],
+["RA","Rheumatoid arthritis: a systemic autoimmune joint disease.",["rheumatoid arthritis"]],
+["organ-specific","Autoimmune disease limited to one organ (type 1 diabetes, Graves', MS)."],
+/* ---- vaccines ---- */
+["AEFI","Adverse event following immunisation: any medical event after a vaccine, whether or not the vaccine caused it.",["AEFIs"]],
+["vasovagal syncope","Fainting from a reflex that slows the heart and drops blood pressure (pain, needles, standing). Pale, slow pulse, recovers lying down.",["vasovagal","syncope"]],
+["myocarditis","Inflammation of the heart muscle. A rare effect of mRNA COVID vaccines, mostly in young males."],
+["intussusception","Bowel telescoping into itself: intermittent severe tummy pain, \"red currant jelly\" stool. Rare after rotavirus vaccine."],
+["febrile seizure","A seizure triggered by fever in a young child (6 months–5 years). Usually brief and harmless."],
+["lot number","The manufacturing batch number of a vaccine; recorded so problems can be traced."],
+["vaccine hesitancy","Delaying or refusing vaccines despite availability."],
+["teach-back","Asking the patient to explain the plan back in their own words to check understanding."],
+["presumptive approach","Stating the vaccine as the expected plan (\"Today he's due for…\") rather than asking open-endedly whether they want it."],
+["motivational interviewing","A counselling style that explores the person's own reasons for change rather than arguing."]
+];
 </script>
 <script>/* ================= VISUAL FRAMEWORK ================= */
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -3542,13 +4475,15 @@ V.hes=el=>{
 /* ---------- index ---------- */
 const LEC=[];const BY={};
 B4.weeks.forEach(w=>w.groups.forEach(g=>g.lectures.forEach(l=>{l.week=w;l.group=g;LEC.push(l);BY[l.id]=l;})));
+const MAPS=(B4.maps||[]).map(m=>{const flows=parseFlows(m.f);const lecs=new Set();const walk=n=>{if(n.src)lecs.add(n.src);n.kids.forEach(walk);};flows.forEach(x=>walk(x.root));flows.forEach(x=>{x.lecs=new Set();const w=n=>{if(n.src)x.lecs.add(n.src);n.kids.forEach(w);};w(x.root);});return {...m,flows,lecs};});
+LEC.forEach(l=>{l.story=(B4.story||{})[l.id]||'';l.maps=MAPS.filter(m=>m.lecs.has(l.id));});
 LEC.forEach(l=>{const c=(B4.cal||{})[l.id];if(!c)return;l.exam=c.exam;l.secs.forEach(s=>{if(c.tier&&c.tier[s.t])s.y=c.tier[s.t];if(c.why&&c.why[s.t])s.w=c.why[s.t];});if(c.q&&c.q.length)l.quiz=c.q.concat(l.quiz);});
 const WK={};B4.weeks.forEach(w=>WK['w'+w.n]=w);
 const $=s=>document.querySelector(s);
 const main=$('#main'),side=$('#side');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const strip=h=>h.replace(/<[^>]+>/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
-const YL={H:'Must know',M:'Good to know',L:'Skim'};
+const YL={H:'Must know · often tested',M:'Good to know · sometimes tested',L:'Background · rarely tested'};
 const stars=n=>'★'.repeat(n)+'<span style="opacity:.3">'+'★'.repeat(3-n)+'</span>';
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 
@@ -3589,7 +4524,7 @@ const wc=n=>`var(--w${n})`;
 
 /* ---------- sidebar ---------- */
 function drawSide(cur){
- let h=`<a class="nback" href="../../../">‹ All courses</a><a class="nhome ${cur==='home'?'on':''}" href="#home">⌂ Home & how to study</a>`;
+ let h=`<a class="nback" href="../../../">‹ All courses</a><a class="nhome ${cur==='home'?'on':''}" href="#home">⌂ Home & how to study</a><a class="nhome ${cur==='glossary'?'on':''}" href="#glossary">Aa Glossary</a><a class="nhome ${cur==='flowcharts'?'on':''}" href="#flowcharts">⇄ Concept flowcharts</a>`;
  B4.weeks.forEach(w=>{
   const id='w'+w.n;
   h+=`<div class="nweek" data-wk="${w.n}"><a class="nwk ${cur===id?'on':''}" href="#${id}"><span class="tab" style="background:${wc(w.n)}"></span>Week ${w.n}<span class="bar"><i style="width:${wkPct(w)}%;background:${wc(w.n)}"></i></span></a>`;
@@ -3635,8 +4570,8 @@ function plate(){
 }
 function viewHome(){
  const nL=LEC.length,nC=LEC.reduce((s,l)=>s+l.cards.length,0),nQ=LEC.reduce((s,l)=>s+l.quiz.length,0);
- let h=`<section class="hero"><div><div class="crumb"><a href="../../../">Courses</a> › <a href="../">Foundations of Medicine</a> · Weeks 13–15</div><h1>Block 4: Immunity &amp; Infection</h1><p>${nL} lectures rebuilt around their learning objectives, with notes grouped under each objective and every section labelled Must know, Good to know or Skim. ${nC} flashcards and ${nQ} exam-style questions, many taken from the lecturers' own slide questions.</p>
- <div class="row" style="margin-top:16px"><a class="btn pri" href="#w13">Start Week 13</a><button class="btn" data-mix="all">Mixed block quiz (25 Q)</button></div></div>${plate()}</section>`;
+ let h=`<section class="hero"><div><div class="crumb"><a href="../../../">Courses</a> › <a href="../">Foundations of Medicine</a> · Weeks 13–15</div><h1>Block 4: Immunity &amp; Infection</h1><p>${nL} lectures rebuilt around their learning objectives, with notes grouped under each objective. Every lecture starts with a plain-English <b>Learn it first</b> walkthrough, jargon is tap-to-define, and <b>concept flowcharts</b> tie the lectures together. ${nC} flashcards and ${nQ} exam-style questions, many taken from the lecturers' own slide questions.</p>
+ <div class="row" style="margin-top:16px"><a class="btn pri" href="#w13">Start Week 13</a><a class="btn" href="#flowcharts">Concept flowcharts</a><a class="btn" href="#glossary">Glossary</a><button class="btn" data-mix="all">Mixed block quiz (25 Q)</button></div></div>${plate()}</section>`;
  h+=`<div class="wks">`+B4.weeks.map(w=>{const n=w.groups.reduce((s,g)=>s+g.lectures.length,0);return `<a class="card wk" href="#w${w.n}" style="--c:${wc(w.n)}"><span class="crumb" style="margin:0">Week ${w.n} · ${n} lectures</span><h3>${esc(w.title)}</h3><p>${esc(w.blurb)}</p><div class="pbar"><i style="width:${wkPct(w)}%"></i></div></a>`;}).join('')+`</div>`;
  h+=`<h2 class="h2">How to use this in the least time</h2><div class="how">
  <div class="card"><h4>1 · Learn by objective</h4><p>Each lecture opens with its learning objectives. Notes are grouped under each objective. Start with the <b>Must know</b> sections; “Skim” ones start collapsed. Tick an objective when you can explain it without looking.</p></div>
@@ -3669,7 +4604,7 @@ function viewLecture(l,tab){
  const i=LEC.indexOf(l),prev=LEC[i-1],next=LEC[i+1];
  main.innerHTML=`<div class="crumb"><a href="#home">Home</a> › <a href="#w${l.week.n}">Week ${l.week.n}</a> › ${esc(l.group.name)}</div>
  <div class="lh"><h1>${esc(l.title)}</h1><div class="meta"><span>${esc(l.who)}</span><span>~${l.mins} min read</span><span>Exam priority: <b class="pri${l.y}">${['','low','medium','high'][l.y]}</b></span>${S.quiz[l.id]!=null?`<span>Best quiz score: ${S.quiz[l.id]}%</span>`:''}</div></div>
- <div class="tabs" role="tablist">${[['learn','Notes'],['rr','Rapid review'],['cards',`Flashcards (${l.cards.length})`],['quiz',`Quiz (${l.quiz.length})`]].map(([k,t])=>`<button role="tab" data-t="${k}" class="${k===curTab?'on':''}">${t}</button>`).join('')}</div>
+ <div class="tabs" role="tablist">${[['learn','Learn'],['flow',`Flowcharts (${l.maps.length})`],['rr','Rapid review'],['cards',`Flashcards (${l.cards.length})`],['quiz',`Quiz (${l.quiz.length})`]].map(([k,t])=>`<button role="tab" data-t="${k}" class="${k===curTab?'on':''}">${t}</button>`).join('')}</div>
  <div id="pane"></div>
  <div class="pn">${prev?`<a class="btn" href="#${prev.id}">← ${esc(prev.title)}</a>`:'<span></span>'}${next?`<a class="btn" href="#${next.id}">${esc(next.title)} →</a>`:''}</div>`;
  main.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{curTab=b.dataset.t;main.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));pane(l);});
@@ -3678,6 +4613,7 @@ function viewLecture(l,tab){
 function pane(l){
  stopAllViz();const p=$('#pane');
  if(curTab==='learn')learn(p,l);
+ else if(curTab==='flow')flows(p,l);
  else if(curTab==='rr')rapid(p,l);
  else if(curTab==='cards')cards(p,l.cards.map(c=>({q:c[0],a:c[1]})),l);
  else quiz(p,l.quiz.map(q=>({q:q[0],o:q[1],a:q[2],e:q[3]})),l,null);
@@ -3689,6 +4625,8 @@ function learn(p,l){
  const nd=done.filter(Boolean).length;
  const hidden=l.secs.filter(s=>s.y!=='H').length;
  let h=`<div class="big"><span>The big idea</span>${esc(l.big)}</div>
+ ${l.story?`<details class="story card" open><summary><b>Learn it first</b><span class="small">A plain-English walkthrough · ~2 min · read this before the details</span></summary><div class="stb">${l.story}</div>${l.maps.length?`<button class="btn" data-jump="flow">See how this fits the big picture (${l.maps.length} concept flowchart${l.maps.length>1?'s':''}) →</button>`:''}</details>`:''}
+ <div class="legend"><span><span class="kd">Highlighted ★</span> = has been on past exams</span><span><span class="gl-demo">Dotted underline</span> = tap for a plain-English definition</span><span><span class="yl yH">Must know</span> <span class="yl yM">Good to know</span> <span class="yl yL">Background</span> = how often it's tested</span></div>
  ${l.exam?(()=>{const e=l.exam,li=x=>(x||[]).filter(t=>t&&t!=='—').map(t=>`<li>${esc(t)}</li>`).join('');return `<section class="exam card"><div class="exh"><b>How this shows up on the exam</b><span class="small">From the QBank and last year's exam</span></div><p class="exa">${esc(e.ask)}</p><div class="exg"><div class="exk"><h5>Know cold</h5><ul>${li(e.know)}</ul></div>${li(e.recog)?`<div class="exr"><h5>Recognise if you see it</h5><ul>${li(e.recog)}</ul></div>`:''}</div>${e.skip&&e.skip!=='—'?`<p class="exs"><b>Don't spend time on:</b> ${esc(e.skip)}</p>`:''}${e.note?`<p class="exn"><b>Heads-up:</b> ${esc(e.note)}</p>`:''}<p class="exl"><span class="kd">Highlighted</span> text in the notes = tested on past exams. Turn on Recall mode to hide it and quiz yourself.</p></section>`;})():''}
  <nav class="toc card"><div class="toch"><b>What you need to be able to do</b><span>${nd} of ${l.los.length} ticked</span></div><ol>${G.map(g=>`<li class="${done[g.i]?'done':''}"><a href="#" data-go="${g.i}">${esc(g.o)}</a></li>`).join('')}</ol>
  <div class="tocf"><span>Each objective below has its notes underneath. Tick it when you can explain it without looking.</span><span><button class="lnk" data-ex="1">Expand all</button> · <button class="lnk" data-ex="0">Collapse all</button></span></div></nav>`;
@@ -3704,6 +4642,7 @@ function learn(p,l){
  p.querySelectorAll('.sb b').forEach(b=>{if(b.closest('th,h5,.k,.exam'))return;let f=b.parentElement.firstChild;while(f&&f.nodeType===3&&!f.textContent.trim())f=f.nextSibling;if(f===b)return;b.replaceWith(...b.childNodes);});
  p.querySelectorAll('table.tbl').forEach(t=>{if(!t.parentElement.classList.contains('tw')){const d=document.createElement('div');d.className='tw';t.replaceWith(d);d.appendChild(t);}});
  stopAllViz();mountViz(p);
+ glossify(p,'.sb, .stb, .exam');
  p.querySelectorAll('[data-ex]').forEach(x=>x.onclick=()=>p.querySelectorAll('.sec').forEach(d=>d.open=x.dataset.ex==='1'));
  p.querySelectorAll('.mast input').forEach(c=>c.onchange=()=>{const a=S.los[l.id]||Array(l.los.length).fill(false);a[+c.dataset.i]=c.checked;S.los[l.id]=a;save();c.closest('.obj').classList.toggle('done',c.checked);const li=p.querySelectorAll('.toc li')[+c.dataset.i];li&&li.classList.toggle('done',c.checked);p.querySelector('.toch span').textContent=`${a.filter(Boolean).length} of ${l.los.length} ticked`;drawSide(l.id);});
  p.querySelectorAll('[data-go]').forEach(b=>b.onclick=e=>{e.preventDefault();const o=document.getElementById(`${l.id}-o${b.dataset.go}`);if(o)o.scrollIntoView({behavior:'smooth',block:'start'});});
@@ -3800,6 +4739,99 @@ document.addEventListener('click',e=>{const k=e.target.closest('.k');if(k&&docum
 document.addEventListener('keydown',e=>{if(keyH)keyH(e);});
 
 /* ---------- router ---------- */
+
+/* ---------- flowcharts ---------- */
+function parseFlows(src){
+ const out=[];let cur=null;const stack=[];
+ src.split('\n').forEach(line=>{
+  if(!line.trim())return;
+  if(line.startsWith('@')){let L=line.slice(1);let src='';const sm=L.match(/\s*\{([\w-]+)\}\s*$/);if(sm){src=sm[1];L=L.slice(0,sm.index);}const [t,d]=L.split('|');cur={t:t.trim(),d:(d||'').trim(),src,root:null};out.push(cur);stack.length=0;return;}
+  if(!cur)return;
+  const ind=line.match(/^ */)[0].length/2;let s=line.trim();
+  let k=false;if(/\s\*$/.test(s)||s==='*'){k=true;s=s.replace(/\s*\*$/,'');}
+  let lab='';const m=s.match(/^\[([^\]]*)\]\s*/);if(m){lab=m[1];s=s.slice(m[0].length);}
+  let src='';const sm=s.match(/\s*\{([\w-]+)\}\s*$/);if(sm){src=sm[1];s=s.slice(0,sm.index);}
+  let [t,d]=s.split(' | ');t=(t||'').trim();d=(d||'').trim();
+  if(!t){t=lab;lab='';}
+  const n={t,d,lab,k,src,kids:[]};
+  if(ind===0||!stack.length){cur.root=n;stack.length=0;stack.push(n);return;}
+  stack.length=Math.min(stack.length,ind);const par=stack[stack.length-1]||cur.root;par.kids.push(n);stack.push(n);
+ });
+ return out.filter(f=>f.root);
+}
+function flowNode(n,here){
+ const sl=n.src&&BY[n.src]?`<a class="fsrc" href="#${n.src}" title="From: ${esc(BY[n.src].title)}">${esc(BY[n.src].short||BY[n.src].title)}</a>`:'';
+ const box=`<div class="fn${n.k?' fk':''}${n.kids.length?'':' fleaf'}${here&&n.src===here?' fhere':''}">${n.lab?`<span class="fel">${esc(n.lab)}</span>`:''}<span class="ft">${esc(n.t)}</span>${n.d?`<span class="fd">${esc(n.d)}</span>`:''}<span class="fmeta">${n.k?'<span class="fstar" title="Tested on past exams">★ tested</span>':''}${sl}</span></div>`;
+ return `<li>${box}${n.kids.length?`<ul>${n.kids.map(c=>flowNode(c,here)).join('')}</ul>`:''}</li>`;
+}
+const FHELP=`<p class="small fhelp">Read each chart left → right (top → down on phones). Grey tags are the question you ask at each step. <span class="fstar">★ tested</span> = has come up on past exams. Small coloured tags show which lecture a step comes from (tap to go there). Dotted words = tap for a definition.</p>`;
+function flowCard(f,i,here){return `<section class="flow card"><header><h2>${esc(f.t)}</h2>${f.d?`<p>${esc(f.d)}</p>`:''}</header><div class="ftree"><ul>${flowNode(f.root,here)}</ul></div></section>`;}
+function flows(p,l){
+ if(!l.maps.length){p.innerHTML='<p class="note">This lecture isn\'t part of a concept flowchart yet.</p>';return;}
+ p.innerHTML=`<p class="lead">Flowcharts here are organised by <b>concept</b>, not by lecture, so you can see how this lecture connects to the rest of the block. Steps from <b>this lecture</b> are outlined in colour.</p>`+FHELP+
+  l.maps.map(m=>{const fs=m.flows.filter(f=>f.lecs.has(l.id));return `<div class="mapgrp"><div class="maph"><div><span class="kick">Concept</span><h2>${esc(m.title)}</h2><p>${esc(m.blurb)}</p></div><a class="btn" href="#map-${m.id}">Open the whole concept (${m.flows.length} charts) →</a></div>${fs.map((f,i)=>flowCard(f,i,l.id)).join('')}</div>`;}).join('')+
+  `<div class="endbox"><b>Can you redraw these from memory?</b><span>Cover a chart, sketch it on paper, then compare. That's the fastest way to organise this in your head.</span><div class="row"><a class="btn" href="#flowcharts">All concept flowcharts</a><button class="btn saf" data-jump="quiz">Quiz yourself →</button></div></div>`;
+ glossify(p,'.fn .ft, .fn .fd, .maph p');
+ p.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>{curTab=b.dataset.jump;main.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x.dataset.t===curTab));pane(l);$('.tabs').scrollIntoView({behavior:'smooth'});});
+}
+function viewMaps(){
+ main.innerHTML=`<div class="crumb"><a href="#home">Home</a> › Flowcharts</div><div class="lh"><h1>Concept flowcharts</h1><div class="meta"><span>${MAPS.length} concepts · ${MAPS.reduce((a,m)=>a+m.flows.length,0)} charts</span><span>Organised by how you'd think about a patient, not by lecture</span></div></div>
+ <p class="lead">Use these to organise the whole block in your head. Each concept pulls steps from several lectures; the tags on each step show where it came from.</p>
+ <div class="mapgrid">${MAPS.map(m=>`<a class="card mapc" href="#map-${m.id}"><span class="kick">${m.flows.length} charts · ${m.lecs.size} lectures</span><h3>${esc(m.title)}</h3><p>${esc(m.blurb)}</p></a>`).join('')}</div>`;
+}
+function viewMap(m){
+ const i=MAPS.indexOf(m),prev=MAPS[i-1],next=MAPS[i+1];
+ main.innerHTML=`<div class="crumb"><a href="#home">Home</a> › <a href="#flowcharts">Flowcharts</a> › ${esc(m.title)}</div><div class="lh"><h1>${esc(m.title)}</h1><div class="meta"><span>${m.flows.length} charts</span><span>Draws on: ${[...m.lecs].filter(x=>BY[x]).map(x=>`<a href="#${x}">${esc(BY[x].title)}</a>`).join(', ')}</span></div></div>
+ <p class="lead">${esc(m.blurb)}</p>${FHELP}<nav class="toc card"><b>Charts in this concept</b><ol>${m.flows.map((f,k)=>`<li><a href="#" data-fk="${k}">${esc(f.t)}</a></li>`).join('')}</ol></nav>
+ ${m.flows.map((f,k)=>`<div id="mf${k}">${flowCard(f,k,null)}</div>`).join('')}
+ <div class="pn">${prev?`<a class="btn" href="#map-${prev.id}">← ${esc(prev.title)}</a>`:'<span></span>'}${next?`<a class="btn" href="#map-${next.id}">${esc(next.title)} →</a>`:''}</div>`;
+ glossify(main,'.fn .ft, .fn .fd, .lead');
+ main.querySelectorAll('[data-fk]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById('mf'+a.dataset.fk).scrollIntoView({behavior:'smooth'});});
+}
+/* ---------- glossary ---------- */
+const GL=new Map();const GLT=[];
+(B4.gloss||[]).forEach(([t,d,al])=>{const e={t,d};[t,...(al||[])].forEach(x=>{GL.set(x.toLowerCase(),e);GLT.push(x);});});
+GLT.sort((a,b)=>b.length-a.length);
+const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const isAcr=x=>/^[A-Z0-9₂+\-−()]+$/.test(x)&&x.length<=6;
+const GRE_I=new RegExp('(?<![\\w-])('+GLT.filter(x=>!isAcr(x)).map(reEsc).join('|')+')(?![\\w-])','gi');
+const GRE_S=new RegExp('(?<![\\w-])('+GLT.filter(isAcr).map(reEsc).join('|')+')(?![\\w-])','g');
+function glossify(root,sel){
+ root.querySelectorAll(sel).forEach(box=>{
+  const seen=new Set();
+  const w=document.createTreeWalker(box,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('a,button,.gl,h3,summary,.fstar,.yl,script,style,svg')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  nodes.forEach(tn=>{
+   const txt=tn.nodeValue;const hits=[];
+   for(const re of [GRE_I,GRE_S]){re.lastIndex=0;let m;while((m=re.exec(txt))){hits.push([m.index,m[0]]);}}
+   if(!hits.length)return;
+   hits.sort((a,b)=>a[0]-b[0]||b[1].length-a[1].length);
+   const frag=document.createDocumentFragment();let pos=0,used=false;
+   hits.forEach(([i,w])=>{
+    if(i<pos)return;const e=GL.get(w.toLowerCase());if(!e||seen.has(e.t))return;seen.add(e.t);
+    frag.append(txt.slice(pos,i));const b=document.createElement('button');b.className='gl';b.type='button';b.dataset.g=e.t;b.textContent=w;frag.append(b);pos=i+w.length;used=true;
+   });
+   if(!used)return;frag.append(txt.slice(pos));tn.replaceWith(frag);
+  });
+ });
+}
+const pop=document.createElement('div');pop.className='glpop';pop.setAttribute('role','tooltip');document.body.appendChild(pop);
+function showGl(b){const e=GL.get(b.dataset.g.toLowerCase());if(!e)return;pop.innerHTML=`<b>${esc(e.t)}</b><span>${esc(e.d)}</span><a href="#glossary">Open glossary →</a>`;pop.classList.add('on');
+ const r=b.getBoundingClientRect(),pw=Math.min(340,innerWidth-24);pop.style.width=pw+'px';let x=r.left+r.width/2-pw/2;x=Math.max(12,Math.min(x,innerWidth-pw-12));
+ const below=r.bottom+8+pop.offsetHeight<innerHeight;pop.style.left=x+'px';pop.style.top=(below?r.bottom+8:r.top-8-pop.offsetHeight)+'px';}
+document.addEventListener('click',e=>{const b=e.target.closest('.gl');if(b){e.preventDefault();showGl(b);return;}if(!e.target.closest('.glpop'))pop.classList.remove('on');});
+document.addEventListener('mouseover',e=>{const b=e.target.closest('.gl');if(b&&matchMedia('(hover:hover)').matches)showGl(b);});
+document.addEventListener('mouseout',e=>{const b=e.target.closest('.gl');if(b&&matchMedia('(hover:hover)').matches&&!e.relatedTarget?.closest?.('.glpop'))pop.classList.remove('on');});
+addEventListener('scroll',()=>pop.classList.remove('on'),{passive:true});
+function viewGlossary(){
+ const items=[...new Map((B4.gloss||[]).map(g=>[g[0],g])).values()].sort((a,b)=>a[0].localeCompare(b[0],undefined,{sensitivity:'base'}));
+ const L=[...new Set(items.map(g=>g[0][0].toUpperCase().replace(/[^A-Z]/,'#')))];
+ main.innerHTML=`<div class="crumb"><a href="#home">Home</a> › Glossary</div><div class="lh"><h1>Glossary</h1><div class="meta"><span>${items.length} terms in plain English</span></div></div>
+ <input class="glf" id="glf" placeholder="Filter terms…" aria-label="Filter glossary"><nav class="gll">${L.map(c=>`<a href="#" data-l="${c}">${c}</a>`).join('')}</nav>
+ <dl class="gld">${items.map(([t,d,al])=>`<div data-k="${esc((t+' '+(al||[]).join(' ')+' '+d).toLowerCase())}" data-l="${t[0].toUpperCase().replace(/[^A-Z]/,'#')}"><dt>${esc(t)}${al&&al.length?` <span class="small">(${esc(al.slice(0,3).join(', '))})</span>`:''}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>`;
+ $('#glf').oninput=e=>{const v=e.target.value.toLowerCase();main.querySelectorAll('.gld>div').forEach(x=>x.hidden=v&&!x.dataset.k.includes(v));};
+ main.querySelectorAll('[data-l]').forEach(a=>{if(a.tagName==='A')a.onclick=ev=>{ev.preventDefault();const t=main.querySelector(`.gld>div[data-l="${a.dataset.l}"]`);t&&t.scrollIntoView({behavior:'smooth'});};});
+}
 function route(){
  const id=(location.hash||'#home').slice(1);
  keyH=null;closeSide();stopAllViz();
@@ -3807,6 +4839,9 @@ function route(){
   if(pendingSec>-1){const s=document.getElementById(id+'-s'+pendingSec);pendingSec=-1;if(s){if(getComputedStyle(s).display==='none')setHY(false);const s2=document.getElementById(s.id);s2.open=true;setTimeout(()=>{s2.scrollIntoView({block:'start'});s2.classList.add('flash');},30);return;}}
  }
  else if(WK[id]){main.dataset.wk=WK[id].n;viewWeek(WK[id]);drawSide(id);}
+ else if(id==='glossary'){delete main.dataset.wk;viewGlossary();drawSide('glossary');}
+ else if(id==='flowcharts'){delete main.dataset.wk;viewMaps();drawSide('flowcharts');}
+ else if(id.startsWith('map-')&&MAPS.find(m=>'map-'+m.id===id)){delete main.dataset.wk;viewMap(MAPS.find(m=>'map-'+m.id===id));drawSide('flowcharts');}
  else{delete main.dataset.wk;viewHome();drawSide('home');}
  scrollTo(0,0);
 }
