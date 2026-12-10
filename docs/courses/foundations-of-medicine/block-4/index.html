@@ -716,6 +716,30 @@ main.wide{max-width:min(1500px,100%)}
  .br>summary::after{content:"›";grid-column:2;grid-row:1/span 2;font:800 20px "Inter Tight";color:var(--c);transition:.15s}
  .br[open]>summary::after{transform:rotate(90deg)}
 }
+
+/* ===== FORMAT PASS 2 ===== */
+.flow{margin:10px 0;padding:9px 14px;border-radius:10px;background:var(--soft);font-size:15px;line-height:1.75}
+.flow b:first-child{color:var(--vio)}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:8px 0}
+ol.steps>li{counter-increment:s;position:relative;padding:3px 0 3px 32px;margin:2px 0;border:0;font-size:15px;line-height:1.5}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:4px;width:22px;height:22px;border-radius:50%;background:var(--vio-bg);color:var(--vio);font:800 12px/22px "Inter Tight";text-align:center}
+.cmp>div{background:none;border:1px solid var(--line);border-top:3px solid var(--vio);padding:8px 14px 6px}
+.cmp>div:nth-child(2){border-top-color:var(--rose)}
+.cmp ul{margin:2px 0 0;padding-left:1.2em}.cmp li{margin:2px 0}
+.box,.sb .box{border:0;border-left:4px solid var(--vio);background:color-mix(in srgb,var(--vio-bg) 55%,transparent);border-radius:10px;padding:9px 14px}
+.box ol,.box ul{margin:4px 0 2px}
+@media(max-width:640px){
+ .cmp{grid-template-columns:minmax(0,1fr)}
+ .tbl.stk{display:block;font-size:14.5px}
+ .tbl.stk tbody{display:block}
+ .tbl.stk tr:first-child{display:none}
+ .tws{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+ .tbl.stk tr{display:block;padding:8px 12px;border-top:1px solid var(--line);background:var(--panel)!important}
+ .tbl.stk tr:nth-child(2){border-top:0}
+ .tbl.stk td{display:block;border:0;padding:2px 0;background:none!important}
+ .tbl.stk td:first-child{font-weight:700;font-family:"Inter Tight";font-size:15px;padding-bottom:3px}
+ .tbl.stk td[data-label]::before{content:attr(data-label) " · ";font:800 11px "Inter Tight";letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+}
 </style>
 </head>
 <body>
@@ -744,8 +768,7 @@ big:"Classify the bug (bacteria → Gram/shape/O₂; virus → genome; fungus �
 los:["Describe the classification and basic biology of bacteria; differentiate important Gram-positive vs Gram-negative bacteria","Describe virus structure, genome classification (Baltimore) and the replication cycle","Describe the classification and biology of fungi, mycobacteria, parasites (and prions)","Use microbe classification to build a differential, choose diagnostics and therapy"],
 secs:[
 {t:"Gram-positive vs Gram-negative", lo:[1], y:"H", h:`
-<p class="why">You won't recite a family tree. You'll get a lab result or a patient and name the bug and the next step.</p><div class="cmp"><div><h5>Gram-positive (purple)</h5><ul><li>Thick peptidoglycan wall holds the violet stain</li><li>No outer membrane, so most β-lactams and vancomycin get in</li></ul></div>
-<div><h5>Gram-negative (pink)</h5><ul><li>Thin peptidoglycan plus an <span class="k">outer membrane with LPS</span></li><li>The outer membrane keeps out penicillin G and vancomycin. LPS drives septic shock.</li></ul></div></div>
+<p class="why">You won't recite a family tree. You'll get a lab result or a patient and name the bug and the next step.</p><table class="tbl"><tr><th></th><th>Gram-positive (purple)</th><th>Gram-negative (pink)</th></tr><tr><td>Wall</td><td>Thick peptidoglycan holds the violet stain</td><td>Thin peptidoglycan + <span class="k">outer membrane with LPS</span></td></tr><tr><td>Why it matters</td><td>No outer membrane, so most β-lactams and vancomycin get in</td><td>Outer membrane keeps out penicillin G and vancomycin; LPS drives septic shock</td></tr></table>
 <p class="small">Some organisms don't show up on Gram stain at all: <i>Mycoplasma</i> (no cell wall), <i>Chlamydia</i> (lives inside cells), spirochetes like <i>Treponema</i>, and mycobacteria (need an acid-fast stain).</p>
 `},
 {t:"The lab calls with a Gram stain: what is it, and what do you do?", lo:[1,4], y:"H", h:`
@@ -811,7 +834,7 @@ secs:[
 `},
 {t:"Viral replication cycle (7 steps)", lo:[2], y:"M", h:`
 <p class="why">Learn the cycle so you can hang drug targets on it.</p>
-<ol class="steps"><li>Attachment</li><li>Entry</li><li>Uncoating</li><li>Protein synthesis</li><li>Genome replication</li><li>Assembly</li><li>Release</li></ol>
+<p class="flow">Attachment → entry → uncoating → protein synthesis → genome replication → assembly → release</p>
 <ul><li><b>Influenza</b> attaches to sialic acid and needs neuraminidase to get out → <b>oseltamivir</b> blocks release.</li>
 <li><b>HIV</b> attaches to CD4 + a co-receptor. Every step is a drug class: fusion, co-receptor, reverse transcriptase, integrase, protease inhibitors.</li></ul>
 `},
@@ -951,8 +974,7 @@ secs:[
 <p><b>4 moments:</b> before touching the patient, before a clean/aseptic procedure, after body-fluid exposure, after touching the patient or their surroundings.</p>
 `},
 {t:"Donning & doffing order", lo:[2], y:"H", h:`
-<div class="cmp"><div><h5>On</h5><ol><li>Hand hygiene</li><li>Gown</li><li>Mask/respirator</li><li>Eye protection</li><li>Gloves</li></ol></div>
-<div><h5>Off</h5><ol><li>Gloves</li><li>Gown</li><li>Hand hygiene</li><li>Eye protection</li><li>Mask/respirator</li><li>Hand hygiene</li></ol></div></div>
+<p class="flow"><b>On:</b> hand hygiene → gown → mask/respirator → eye protection → gloves</p><p class="flow"><b>Off:</b> gloves → gown → hand hygiene → eye protection → mask/respirator → hand hygiene</p>
 <div class="mn"><span class="k">Gloves on last, off first</span> (they're the dirtiest). The mask comes off last because it protects your airway.</div>
 `},
 {t:"Additional precautions by route", lo:[3], y:"H", h:`
@@ -995,7 +1017,7 @@ secs:[
 <tr><td><b>Pandemic</b></td><td>Epidemic across countries or continents</td><td>COVID-19</td></tr></table>
 `},
 {t:"Time words & separation words", lo:[1], y:"H", h:`
-<div class="cmp"><div><h5>Isolation</h5><p>Separates <b>sick</b> people.</p></div><div><h5>Quarantine</h5><p>Restricts <b>exposed but well</b> people until the incubation period passes.</p></div></div>
+<p><b>Isolation</b> separates people who are <b>sick</b>. <b>Quarantine</b> restricts people who were <b>exposed but are well</b>, until the incubation period passes.</p>
 <p><b>Incubation period</b> = exposure → symptoms. <b>Period of communicability</b> = the time someone can spread it (for COVID: 48 h before symptoms to 10 days after).</p>
 `},
 {t:"Epidemic curves", lo:[1,2], y:"H", h:`
@@ -1008,7 +1030,7 @@ secs:[
 `},
 {t:"10 steps of outbreak management", lo:[2], y:"M", h:`
 <p class="why">Know the order loosely, and know what a case definition and a line list are.</p>
-<ol class="steps"><li>Verify the outbreak</li><li>Confirm the diagnosis</li><li>Assemble the team</li><li>Define and find cases</li><li>Describe by person, place, time</li><li>Generate hypotheses</li><li>Test them</li><li>Control and prevent</li><li>Communicate</li><li>Debrief</li></ol>
+<p class="flow">Verify the outbreak → confirm the diagnosis → assemble the team → define and find cases → describe by person, place, time → generate hypotheses → test them → control and prevent → communicate → debrief</p>
 <ul><li><b>Case definition</b> = the clinical and lab criteria that make someone count as a case.</li>
 <li><b>Line list</b> = running table of cases, updated daily. It shows whether the outbreak is under control.</li></ul>
 `},
@@ -1310,8 +1332,7 @@ secs:[
 <li><b>Purpose:</b> to <b>wall off</b> something the body can't clear (TB, foreign material).</li>
 <li><b>Caseating</b> (cheesy necrotic centre) = <span class="k">classic for TB</span>.</li></ul>
 
-<div class="cmp"><div><h5>Infectious</h5><ul><li><b>TB</b></li><li>Fungal (histoplasmosis)</li><li>Cat-scratch disease</li></ul></div>
-<div><h5>Non-infectious</h5><ul><li><b>Sarcoidosis</b></li><li><b>Crohn's</b></li><li>Foreign body</li><li>Vasculitis</li></ul></div></div>
+<p><b>Differential.</b> Infectious: <b>TB</b>, fungal (histoplasmosis), cat-scratch disease. Non-infectious: <b>sarcoidosis</b>, <b>Crohn's</b>, foreign body, vasculitis.</p>
 <div class="warn"><span class="k">Rule out TB before starting immunosuppression</span> for a granulomatous disease (e.g. before anti-TNF therapy).</div>
 `},
 {t:"Case: nasal polyps (allergic chronic inflammation)", lo:[1,4], y:"M", h:`
@@ -1329,7 +1350,7 @@ los:["List the organs and tissues involved in thermal regulation","Explain the r
 secs:[
 {t:"The feedback loop", lo:[1,3], y:"M", h:`
 <p class="why">Mostly here as background: fever is this same loop with the set point moved up.</p>
-<ol class="chain"><li><b>Set point</b> ~37 °C</li><li><b>Sensors</b>: thermoreceptors (skin, spinal cord, viscera, brain)</li><li><b>Control centre</b>: hypothalamus</li><li><b>Effectors</b>: blood vessels, muscle (shivering), brown fat, sweat glands</li></ol>
+<p>A negative-feedback loop. <b>Thermoreceptors</b> (skin, spinal cord, viscera, brain) report the temperature to the <b>hypothalamus</b>, which compares it with the set point (~37 °C) and drives the <b>effectors</b> to correct it: blood vessels, muscle (shivering), brown fat and sweat glands.</p>
 <p class="small">Feed-forward (acting before the temperature changes) and behaviour (clothes, shade) also help.</p>
 
 <p>Core temperature ~<b>37 °C</b> (normal range 35.5–37.7). It varies between people and across the day.</p>
@@ -1356,7 +1377,7 @@ secs:[
 `},
 {t:"Why fever happens & how antipyretics work", lo:[2], y:"H", h:`
 <p class="why">PGE₂ is the direct mediator, which is why COX inhibitors bring fever down.</p>
-<ol class="chain"><li>Infection or inflammation</li><li>Cytokines <b>IL-1, IL-6, TNF</b></li><li>COX-2 → <span class="k">PGE₂</span> in the hypothalamus</li><li>Set point rises</li><li>Vasoconstriction + shivering → fever</li></ol>
+<p class="flow">Infection or inflammation → cytokines (<b>IL-1, IL-6, TNF</b>) → COX-2 makes <span class="k">PGE₂</span> in the hypothalamus → set point rises → vasoconstriction + shivering → fever</p>
 <div class="mn">PGE₂ is the <b>direct</b> mediator, which is why COX inhibitors bring fever down.</div>
 
 <table class="tbl"><tr><th>Drug</th><th>How</th><th>Main risk</th></tr>
@@ -1539,8 +1560,7 @@ big:"Too many infections for age? Use the 10 warning signs, then let the bug and
 los:["Review basic immunology relevant to immunodeficiency","Distinguish primary vs secondary immunodeficiency","Use history (10 warning signs) to screen for immunodeficiency","Link infection pattern and age of onset to innate vs adaptive defects","Describe HIV pathogenesis and secondary causes incl. immunosuppressive drugs"],
 secs:[
 {t:"Primary vs secondary", lo:[1,2], y:"M", h:`
-<div class="cmp"><div><h5>Primary</h5><p>Genetic. The most common primary type is <b>antibody (humoral)</b> deficiency.</p></div>
-<div><h5>Secondary</h5><p>Caused by something else: HIV, drugs (steroids, rituximab, chemo), cancer, diabetes, asplenia, malnutrition. <span class="k">The most common overall.</span></p></div></div>
+<p><b>Primary</b> = genetic; the most common primary type is <b>antibody (humoral)</b> deficiency. <b>Secondary</b> = caused by something else (HIV, drugs such as steroids, rituximab or chemo, cancer, diabetes, asplenia, malnutrition) and is <span class="k">the most common overall</span>.</p>
 `},
 {t:"10 warning signs (need ≥2)", lo:[3], y:"H", h:`
 <p class="why">Exams ask whether a history counts as a warning sign. The adult and child cut-offs differ. ≥2 signs → investigate.</p>
@@ -1596,7 +1616,7 @@ big:"Describe before you diagnose, in one sentence: NOUN (primary/secondary lesi
 los:["Look systematically: perform a structured visual assessment (Derm Lens); localised vs generalised, symmetric vs asymmetric","Say it clearly: describe by morphology, colour, configuration, distribution in one consistent sequence","Name what you see: primary lesions (macule → wheal) and secondary changes (scale → excoriation)","Think in patterns: mucosal/palm/sole involvement; build a morphology-based differential"],
 secs:[
 {t:"The one-sentence framework", lo:[2], y:"M", h:`
-<p class="why">Build the description in this order. A good sentence often gives you the diagnosis.</p><ol class="chain"><li><b>Lesion</b> (macule, papule, plaque, vesicle…)</li><li><b>Descriptors</b>: size, colour, border, surface (scale, crust)</li><li><b>Arrangement</b>: grouped, annular, linear, dermatomal</li><li><b>Distribution</b>: where, symmetric or not</li></ol>
+<p class="why">Build the description in this order. A good sentence often gives you the diagnosis.</p><ol><li><b>Lesion</b>: macule, papule, plaque, vesicle…</li><li><b>Descriptors</b>: size, colour, border, surface (scale, crust)</li><li><b>Arrangement</b>: grouped, annular, linear, dermatomal</li><li><b>Distribution</b>: where, and whether it's symmetric</li></ol>
 <div class="case">"Multiple pink, well-demarcated <b>plaques</b> with silvery scale, scattered on both extensor forearms" → psoriasis.</div>
 <p>Look at <b>all</b> the skin, including scalp, nails, mouth, palms and soles. <b>Touch</b> it: is it raised, warm, tender? Measure.</p>
 `},
@@ -1720,7 +1740,7 @@ secs:[
 <ul><li><span class="k">&gt;90% of people labelled penicillin-allergic aren't allergic.</span> The label leads to broader antibiotics, more <i>C. diff</i> and MRSA, and more surgical-site infections (no cefazolin).</li>
 <li><b>Skin testing</b> is reliable for <b>immediate</b> reactions only (NPV &gt;95%). Graded challenge = 10% then 90% of a dose.</li></ul>
 
-<div class="cmp"><div><h5>Type A: predictable, dose-related</h5><p>Toxicity, side effects, interactions (most ADRs).</p></div><div><h5>Type B: unpredictable</h5><p>Intolerance, idiosyncrasy (G6PD), <b>allergy</b>, pseudoallergy (morphine hives).</p></div></div>
+<p><b>Adverse drug reactions.</b> Type A are predictable and dose-related (toxicity, side effects, interactions) and make up most ADRs. Type B are unpredictable: intolerance, idiosyncrasy (G6PD), <b>allergy</b>, pseudoallergy (morphine hives).</p>
 <p><span class="k">Immediate allergy fades: 80% are no longer allergic after 10 years.</span> Delayed reactions last for life.</p>
 `},
 {t:"Venom (stinging insect) allergy", lo:[3,5], y:"H", h:`
@@ -1838,7 +1858,7 @@ secs:[
 `},
 {t:"Rheumatoid arthritis pathogenesis", lo:[5], y:"H", h:`
 <p class="why">RA risk-factor questions come up every year. The pathway explains each risk factor.</p>
-<ol class="chain"><li><b>Genes:</b> HLA-DRB1 <span class="k">"shared epitope"</span></li><li><b>Environment:</b> <span class="k">smoking</span> and <span class="k">periodontal disease</span> (<i>P. gingivalis</i>) → <b>citrullinated</b> proteins</li><li>The shared epitope presents citrullinated peptides to T cells</li><li>B cells make <span class="k">ACPA</span> (specific for RA)</li><li>Joint destruction</li></ol>
+<p><span class="k">Smoking</span> and <span class="k">periodontal disease</span> (<i>P. gingivalis</i>) turn self-proteins into <b>citrullinated</b> proteins. People who carry the HLA-DRB1 <span class="k">"shared epitope"</span> present these citrullinated peptides to T cells, so B cells start making <span class="k">ACPA</span> (antibodies specific for RA), and the joints are destroyed.</p>
 <p><b>Risk factors:</b> female (3:1), family history / shared epitope, smoking, periodontal disease.</p>
 `}
 ],
@@ -1855,8 +1875,7 @@ secs:[
 <li>To separate autoimmune from other causes (e.g. of joint pain), look at the <b>pattern</b>, <b>serology</b> (RF, autoantibodies), <b>duration</b> and <b>response to treatment</b>. If treatment fails, rethink the diagnosis.</li>
 <li><span class="k">Females &gt; males.</span></li></ul>
 
-<div class="cmp"><div><h5>Diagnose</h5><p>Clinical suspicion → autoantibodies → biopsy ± genetics.</p></div>
-<div><h5>Treat</h5><p><b>Replace</b> what's lost (thyroxine, insulin) or <b>suppress</b> the immune response: DMARDs, biologics such as <span class="k">rituximab (anti-CD20, B cells) for RA</span>.</p></div></div>
+<p><b>Diagnose:</b> clinical suspicion → autoantibodies → biopsy ± genetics.</p><p><b>Treat:</b> <b>replace</b> what's lost (thyroxine, insulin) or <b>suppress</b> the immune response: DMARDs, biologics such as <span class="k">rituximab (anti-CD20, B cells) for RA</span>.</p>
 `}
 ],
 rr:["Keep autoimmunity on the differential; use pattern, serology, duration, treatment response.","Females > males.","Diagnose: autoantibodies, biopsy, ± genetics.","Treat: replace (thyroxine, insulin) or suppress (DMARDs, biologics like rituximab anti-CD20)."],
@@ -4155,15 +4174,13 @@ const VMAP={
 'w14-acute':{'Cardinal signs & why they happen':['extrav']},
 'w14-chronic':{'Granulomas':['granuloma']},
 'w14-thermo':{'The feedback loop':['thermo']},
-'w14-fever':{'Fever vs hyperthermia':['fever']},
-'w14-sepsis':{'Definition & septic shock':['shock'],'Recognising sepsis':['qsofa'],'The 4 links in the chain of survival':['sepsisdelay']},
+'w14-sepsis':{'Definition & septic shock':['shock']},
 'w14-immdef':{'Bug pattern → broken arm of immunity':['igg'],'HIV':['hiv']},
 'w14-rash':{'Primary lesions':['morph'],'Arrangement & distribution':['config']},
-'w15-allergy':{'Gell & Coombs hypersensitivity':['gell'],'Anaphylaxis: treat it':['epi'],'Food reactions & food allergy pathogenesis':['dual']},
+'w15-allergy':{'Anaphylaxis: treat it':['epi'],'Food reactions & food allergy pathogenesis':['dual']},
 'w15-testing':{'Likelihood ratios (concept, not calculation)':['lr'],'Skin testing':['spt']},
 'w15-autoimm':{'Tolerance':['central','signal'],'Clinical autoimmunity: who gets it':['hla']},
-'w15-aefi':{'Vaccine-specific effects & timing':['aefi']},
-'w15-hesitancy':{'Definition & spectrum':['hes']}};
+'w15-aefi':{'Vaccine-specific effects & timing':['aefi']}};
 /* ---------- storage (best-effort) ---------- */
 const KEY='b4-study-v1';
 let S={los:{},cards:{},rr:{},set:{hy:false,rc:false}};
@@ -4297,6 +4314,9 @@ function pane(l){
  else if(curTab==='rr')rapid(p,l);
  else cards(p,l.cards.map(c=>({q:c[0],a:c[1]})),l);
 }
+function stackTable(t){const rows=[...t.rows];if(!rows.length)return;const hd=[...rows[0].cells];if(!hd.every(c=>c.tagName==='TH')||hd.length<3||!hd[0].textContent.trim())return;
+ t.classList.add('stk');t.parentElement.classList.add('tws');const lab=hd.map(c=>c.textContent.trim());
+ rows.slice(1).forEach(r=>[...r.cells].forEach((c,i)=>{if(i>0&&lab[i])c.dataset.label=lab[i];}));}
 function learn(p,l){
  const done=S.los[l.id]||[],vm=VMAP[l.id]||{},e=l.exam;
  const nd=done.filter(Boolean).length,hidden=l.secs.filter(s=>s.y!=='H').length;
@@ -4312,6 +4332,7 @@ function learn(p,l){
  p.innerHTML=h;
  p.querySelectorAll('.sb b').forEach(b=>{if(b.closest('th,h5,.k,.exam,li>b:first-child'))return;let f=b.parentElement.firstChild;while(f&&f.nodeType===3&&!f.textContent.trim())f=f.nextSibling;if(f===b)return;b.replaceWith(...b.childNodes);});
  p.querySelectorAll('table.tbl').forEach(t=>{if(!t.parentElement.classList.contains('tw')){const d=document.createElement('div');d.className='tw';t.replaceWith(d);d.appendChild(t);}});
+ p.querySelectorAll('table.tbl').forEach(stackTable);
  stopAllViz();mountViz(p);
  glossify(p,'.sb, .stb, .hw');
  p.querySelectorAll('[data-ex]').forEach(x=>x.onclick=()=>p.querySelectorAll('.sec').forEach(d=>d.open=x.dataset.ex==='1'));

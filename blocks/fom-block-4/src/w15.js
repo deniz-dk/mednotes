@@ -74,7 +74,7 @@ secs:[
 <ul><li><span class="k">&gt;90% of people labelled penicillin-allergic aren't allergic.</span> The label leads to broader antibiotics, more <i>C. diff</i> and MRSA, and more surgical-site infections (no cefazolin).</li>
 <li><b>Skin testing</b> is reliable for <b>immediate</b> reactions only (NPV &gt;95%). Graded challenge = 10% then 90% of a dose.</li></ul>
 
-<div class="cmp"><div><h5>Type A: predictable, dose-related</h5><p>Toxicity, side effects, interactions (most ADRs).</p></div><div><h5>Type B: unpredictable</h5><p>Intolerance, idiosyncrasy (G6PD), <b>allergy</b>, pseudoallergy (morphine hives).</p></div></div>
+<p><b>Adverse drug reactions.</b> Type A are predictable and dose-related (toxicity, side effects, interactions) and make up most ADRs. Type B are unpredictable: intolerance, idiosyncrasy (G6PD), <b>allergy</b>, pseudoallergy (morphine hives).</p>
 <p><span class="k">Immediate allergy fades: 80% are no longer allergic after 10 years.</span> Delayed reactions last for life.</p>
 `},
 {t:"Venom (stinging insect) allergy", lo:[3,5], y:"H", h:`
@@ -192,7 +192,7 @@ secs:[
 `},
 {t:"Rheumatoid arthritis pathogenesis", lo:[5], y:"H", h:`
 <p class="why">RA risk-factor questions come up every year. The pathway explains each risk factor.</p>
-<ol class="chain"><li><b>Genes:</b> HLA-DRB1 <span class="k">"shared epitope"</span></li><li><b>Environment:</b> <span class="k">smoking</span> and <span class="k">periodontal disease</span> (<i>P. gingivalis</i>) → <b>citrullinated</b> proteins</li><li>The shared epitope presents citrullinated peptides to T cells</li><li>B cells make <span class="k">ACPA</span> (specific for RA)</li><li>Joint destruction</li></ol>
+<p><span class="k">Smoking</span> and <span class="k">periodontal disease</span> (<i>P. gingivalis</i>) turn self-proteins into <b>citrullinated</b> proteins. People who carry the HLA-DRB1 <span class="k">"shared epitope"</span> present these citrullinated peptides to T cells, so B cells start making <span class="k">ACPA</span> (antibodies specific for RA), and the joints are destroyed.</p>
 <p><b>Risk factors:</b> female (3:1), family history / shared epitope, smoking, periodontal disease.</p>
 `}
 ],
@@ -209,8 +209,7 @@ secs:[
 <li>To separate autoimmune from other causes (e.g. of joint pain), look at the <b>pattern</b>, <b>serology</b> (RF, autoantibodies), <b>duration</b> and <b>response to treatment</b>. If treatment fails, rethink the diagnosis.</li>
 <li><span class="k">Females &gt; males.</span></li></ul>
 
-<div class="cmp"><div><h5>Diagnose</h5><p>Clinical suspicion → autoantibodies → biopsy ± genetics.</p></div>
-<div><h5>Treat</h5><p><b>Replace</b> what's lost (thyroxine, insulin) or <b>suppress</b> the immune response: DMARDs, biologics such as <span class="k">rituximab (anti-CD20, B cells) for RA</span>.</p></div></div>
+<p><b>Diagnose:</b> clinical suspicion → autoantibodies → biopsy ± genetics.</p><p><b>Treat:</b> <b>replace</b> what's lost (thyroxine, insulin) or <b>suppress</b> the immune response: DMARDs, biologics such as <span class="k">rituximab (anti-CD20, B cells) for RA</span>.</p>
 `}
 ],
 rr:["Keep autoimmunity on the differential; use pattern, serology, duration, treatment response.","Females > males.","Diagnose: autoantibodies, biopsy, ± genetics.","Treat: replace (thyroxine, insulin) or suppress (DMARDs, biologics like rituximab anti-CD20)."],

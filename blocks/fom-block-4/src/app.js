@@ -22,15 +22,13 @@ const VMAP={
 'w14-acute':{'Cardinal signs & why they happen':['extrav']},
 'w14-chronic':{'Granulomas':['granuloma']},
 'w14-thermo':{'The feedback loop':['thermo']},
-'w14-fever':{'Fever vs hyperthermia':['fever']},
-'w14-sepsis':{'Definition & septic shock':['shock'],'Recognising sepsis':['qsofa'],'The 4 links in the chain of survival':['sepsisdelay']},
+'w14-sepsis':{'Definition & septic shock':['shock']},
 'w14-immdef':{'Bug pattern → broken arm of immunity':['igg'],'HIV':['hiv']},
 'w14-rash':{'Primary lesions':['morph'],'Arrangement & distribution':['config']},
-'w15-allergy':{'Gell & Coombs hypersensitivity':['gell'],'Anaphylaxis: treat it':['epi'],'Food reactions & food allergy pathogenesis':['dual']},
+'w15-allergy':{'Anaphylaxis: treat it':['epi'],'Food reactions & food allergy pathogenesis':['dual']},
 'w15-testing':{'Likelihood ratios (concept, not calculation)':['lr'],'Skin testing':['spt']},
 'w15-autoimm':{'Tolerance':['central','signal'],'Clinical autoimmunity: who gets it':['hla']},
-'w15-aefi':{'Vaccine-specific effects & timing':['aefi']},
-'w15-hesitancy':{'Definition & spectrum':['hes']}};
+'w15-aefi':{'Vaccine-specific effects & timing':['aefi']}};
 /* ---------- storage (best-effort) ---------- */
 const KEY='b4-study-v1';
 let S={los:{},cards:{},rr:{},set:{hy:false,rc:false}};
@@ -164,6 +162,9 @@ function pane(l){
  else if(curTab==='rr')rapid(p,l);
  else cards(p,l.cards.map(c=>({q:c[0],a:c[1]})),l);
 }
+function stackTable(t){const rows=[...t.rows];if(!rows.length)return;const hd=[...rows[0].cells];if(!hd.every(c=>c.tagName==='TH')||hd.length<3||!hd[0].textContent.trim())return;
+ t.classList.add('stk');t.parentElement.classList.add('tws');const lab=hd.map(c=>c.textContent.trim());
+ rows.slice(1).forEach(r=>[...r.cells].forEach((c,i)=>{if(i>0&&lab[i])c.dataset.label=lab[i];}));}
 function learn(p,l){
  const done=S.los[l.id]||[],vm=VMAP[l.id]||{},e=l.exam;
  const nd=done.filter(Boolean).length,hidden=l.secs.filter(s=>s.y!=='H').length;
@@ -179,6 +180,7 @@ function learn(p,l){
  p.innerHTML=h;
  p.querySelectorAll('.sb b').forEach(b=>{if(b.closest('th,h5,.k,.exam,li>b:first-child'))return;let f=b.parentElement.firstChild;while(f&&f.nodeType===3&&!f.textContent.trim())f=f.nextSibling;if(f===b)return;b.replaceWith(...b.childNodes);});
  p.querySelectorAll('table.tbl').forEach(t=>{if(!t.parentElement.classList.contains('tw')){const d=document.createElement('div');d.className='tw';t.replaceWith(d);d.appendChild(t);}});
+ p.querySelectorAll('table.tbl').forEach(stackTable);
  stopAllViz();mountViz(p);
  glossify(p,'.sb, .stb, .hw');
  p.querySelectorAll('[data-ex]').forEach(x=>x.onclick=()=>p.querySelectorAll('.sec').forEach(d=>d.open=x.dataset.ex==='1'));

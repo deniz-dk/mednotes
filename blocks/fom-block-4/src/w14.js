@@ -56,8 +56,7 @@ secs:[
 <li><b>Purpose:</b> to <b>wall off</b> something the body can't clear (TB, foreign material).</li>
 <li><b>Caseating</b> (cheesy necrotic centre) = <span class="k">classic for TB</span>.</li></ul>
 
-<div class="cmp"><div><h5>Infectious</h5><ul><li><b>TB</b></li><li>Fungal (histoplasmosis)</li><li>Cat-scratch disease</li></ul></div>
-<div><h5>Non-infectious</h5><ul><li><b>Sarcoidosis</b></li><li><b>Crohn's</b></li><li>Foreign body</li><li>Vasculitis</li></ul></div></div>
+<p><b>Differential.</b> Infectious: <b>TB</b>, fungal (histoplasmosis), cat-scratch disease. Non-infectious: <b>sarcoidosis</b>, <b>Crohn's</b>, foreign body, vasculitis.</p>
 <div class="warn"><span class="k">Rule out TB before starting immunosuppression</span> for a granulomatous disease (e.g. before anti-TNF therapy).</div>
 `},
 {t:"Case: nasal polyps (allergic chronic inflammation)", lo:[1,4], y:"M", h:`
@@ -75,7 +74,7 @@ los:["List the organs and tissues involved in thermal regulation","Explain the r
 secs:[
 {t:"The feedback loop", lo:[1,3], y:"M", h:`
 <p class="why">Mostly here as background: fever is this same loop with the set point moved up.</p>
-<ol class="chain"><li><b>Set point</b> ~37 °C</li><li><b>Sensors</b>: thermoreceptors (skin, spinal cord, viscera, brain)</li><li><b>Control centre</b>: hypothalamus</li><li><b>Effectors</b>: blood vessels, muscle (shivering), brown fat, sweat glands</li></ol>
+<p>A negative-feedback loop. <b>Thermoreceptors</b> (skin, spinal cord, viscera, brain) report the temperature to the <b>hypothalamus</b>, which compares it with the set point (~37 °C) and drives the <b>effectors</b> to correct it: blood vessels, muscle (shivering), brown fat and sweat glands.</p>
 <p class="small">Feed-forward (acting before the temperature changes) and behaviour (clothes, shade) also help.</p>
 
 <p>Core temperature ~<b>37 °C</b> (normal range 35.5–37.7). It varies between people and across the day.</p>
@@ -102,7 +101,7 @@ secs:[
 `},
 {t:"Why fever happens & how antipyretics work", lo:[2], y:"H", h:`
 <p class="why">PGE₂ is the direct mediator, which is why COX inhibitors bring fever down.</p>
-<ol class="chain"><li>Infection or inflammation</li><li>Cytokines <b>IL-1, IL-6, TNF</b></li><li>COX-2 → <span class="k">PGE₂</span> in the hypothalamus</li><li>Set point rises</li><li>Vasoconstriction + shivering → fever</li></ol>
+<p class="flow">Infection or inflammation → cytokines (<b>IL-1, IL-6, TNF</b>) → COX-2 makes <span class="k">PGE₂</span> in the hypothalamus → set point rises → vasoconstriction + shivering → fever</p>
 <div class="mn">PGE₂ is the <b>direct</b> mediator, which is why COX inhibitors bring fever down.</div>
 
 <table class="tbl"><tr><th>Drug</th><th>How</th><th>Main risk</th></tr>
@@ -285,8 +284,7 @@ big:"Too many infections for age? Use the 10 warning signs, then let the bug and
 los:["Review basic immunology relevant to immunodeficiency","Distinguish primary vs secondary immunodeficiency","Use history (10 warning signs) to screen for immunodeficiency","Link infection pattern and age of onset to innate vs adaptive defects","Describe HIV pathogenesis and secondary causes incl. immunosuppressive drugs"],
 secs:[
 {t:"Primary vs secondary", lo:[1,2], y:"M", h:`
-<div class="cmp"><div><h5>Primary</h5><p>Genetic. The most common primary type is <b>antibody (humoral)</b> deficiency.</p></div>
-<div><h5>Secondary</h5><p>Caused by something else: HIV, drugs (steroids, rituximab, chemo), cancer, diabetes, asplenia, malnutrition. <span class="k">The most common overall.</span></p></div></div>
+<p><b>Primary</b> = genetic; the most common primary type is <b>antibody (humoral)</b> deficiency. <b>Secondary</b> = caused by something else (HIV, drugs such as steroids, rituximab or chemo, cancer, diabetes, asplenia, malnutrition) and is <span class="k">the most common overall</span>.</p>
 `},
 {t:"10 warning signs (need ≥2)", lo:[3], y:"H", h:`
 <p class="why">Exams ask whether a history counts as a warning sign. The adult and child cut-offs differ. ≥2 signs → investigate.</p>
@@ -342,7 +340,7 @@ big:"Describe before you diagnose, in one sentence: NOUN (primary/secondary lesi
 los:["Look systematically: perform a structured visual assessment (Derm Lens); localised vs generalised, symmetric vs asymmetric","Say it clearly: describe by morphology, colour, configuration, distribution in one consistent sequence","Name what you see: primary lesions (macule → wheal) and secondary changes (scale → excoriation)","Think in patterns: mucosal/palm/sole involvement; build a morphology-based differential"],
 secs:[
 {t:"The one-sentence framework", lo:[2], y:"M", h:`
-<p class="why">Build the description in this order. A good sentence often gives you the diagnosis.</p><ol class="chain"><li><b>Lesion</b> (macule, papule, plaque, vesicle…)</li><li><b>Descriptors</b>: size, colour, border, surface (scale, crust)</li><li><b>Arrangement</b>: grouped, annular, linear, dermatomal</li><li><b>Distribution</b>: where, symmetric or not</li></ol>
+<p class="why">Build the description in this order. A good sentence often gives you the diagnosis.</p><ol><li><b>Lesion</b>: macule, papule, plaque, vesicle…</li><li><b>Descriptors</b>: size, colour, border, surface (scale, crust)</li><li><b>Arrangement</b>: grouped, annular, linear, dermatomal</li><li><b>Distribution</b>: where, and whether it's symmetric</li></ol>
 <div class="case">"Multiple pink, well-demarcated <b>plaques</b> with silvery scale, scattered on both extensor forearms" → psoriasis.</div>
 <p>Look at <b>all</b> the skin, including scalp, nails, mouth, palms and soles. <b>Touch</b> it: is it raised, warm, tender? Measure.</p>
 `},

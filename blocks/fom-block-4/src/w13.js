@@ -9,8 +9,7 @@ big:"Classify the bug (bacteria → Gram/shape/O₂; virus → genome; fungus �
 los:["Describe the classification and basic biology of bacteria; differentiate important Gram-positive vs Gram-negative bacteria","Describe virus structure, genome classification (Baltimore) and the replication cycle","Describe the classification and biology of fungi, mycobacteria, parasites (and prions)","Use microbe classification to build a differential, choose diagnostics and therapy"],
 secs:[
 {t:"Gram-positive vs Gram-negative", lo:[1], y:"H", h:`
-<p class="why">You won't recite a family tree. You'll get a lab result or a patient and name the bug and the next step.</p><div class="cmp"><div><h5>Gram-positive (purple)</h5><ul><li>Thick peptidoglycan wall holds the violet stain</li><li>No outer membrane, so most β-lactams and vancomycin get in</li></ul></div>
-<div><h5>Gram-negative (pink)</h5><ul><li>Thin peptidoglycan plus an <span class="k">outer membrane with LPS</span></li><li>The outer membrane keeps out penicillin G and vancomycin. LPS drives septic shock.</li></ul></div></div>
+<p class="why">You won't recite a family tree. You'll get a lab result or a patient and name the bug and the next step.</p><table class="tbl"><tr><th></th><th>Gram-positive (purple)</th><th>Gram-negative (pink)</th></tr><tr><td>Wall</td><td>Thick peptidoglycan holds the violet stain</td><td>Thin peptidoglycan + <span class="k">outer membrane with LPS</span></td></tr><tr><td>Why it matters</td><td>No outer membrane, so most β-lactams and vancomycin get in</td><td>Outer membrane keeps out penicillin G and vancomycin; LPS drives septic shock</td></tr></table>
 <p class="small">Some organisms don't show up on Gram stain at all: <i>Mycoplasma</i> (no cell wall), <i>Chlamydia</i> (lives inside cells), spirochetes like <i>Treponema</i>, and mycobacteria (need an acid-fast stain).</p>
 `},
 {t:"The lab calls with a Gram stain: what is it, and what do you do?", lo:[1,4], y:"H", h:`
@@ -76,7 +75,7 @@ secs:[
 `},
 {t:"Viral replication cycle (7 steps)", lo:[2], y:"M", h:`
 <p class="why">Learn the cycle so you can hang drug targets on it.</p>
-<ol class="steps"><li>Attachment</li><li>Entry</li><li>Uncoating</li><li>Protein synthesis</li><li>Genome replication</li><li>Assembly</li><li>Release</li></ol>
+<p class="flow">Attachment → entry → uncoating → protein synthesis → genome replication → assembly → release</p>
 <ul><li><b>Influenza</b> attaches to sialic acid and needs neuraminidase to get out → <b>oseltamivir</b> blocks release.</li>
 <li><b>HIV</b> attaches to CD4 + a co-receptor. Every step is a drug class: fusion, co-receptor, reverse transcriptase, integrase, protease inhibitors.</li></ul>
 `},
@@ -216,8 +215,7 @@ secs:[
 <p><b>4 moments:</b> before touching the patient, before a clean/aseptic procedure, after body-fluid exposure, after touching the patient or their surroundings.</p>
 `},
 {t:"Donning & doffing order", lo:[2], y:"H", h:`
-<div class="cmp"><div><h5>On</h5><ol><li>Hand hygiene</li><li>Gown</li><li>Mask/respirator</li><li>Eye protection</li><li>Gloves</li></ol></div>
-<div><h5>Off</h5><ol><li>Gloves</li><li>Gown</li><li>Hand hygiene</li><li>Eye protection</li><li>Mask/respirator</li><li>Hand hygiene</li></ol></div></div>
+<p class="flow"><b>On:</b> hand hygiene → gown → mask/respirator → eye protection → gloves</p><p class="flow"><b>Off:</b> gloves → gown → hand hygiene → eye protection → mask/respirator → hand hygiene</p>
 <div class="mn"><span class="k">Gloves on last, off first</span> (they're the dirtiest). The mask comes off last because it protects your airway.</div>
 `},
 {t:"Additional precautions by route", lo:[3], y:"H", h:`
@@ -260,7 +258,7 @@ secs:[
 <tr><td><b>Pandemic</b></td><td>Epidemic across countries or continents</td><td>COVID-19</td></tr></table>
 `},
 {t:"Time words & separation words", lo:[1], y:"H", h:`
-<div class="cmp"><div><h5>Isolation</h5><p>Separates <b>sick</b> people.</p></div><div><h5>Quarantine</h5><p>Restricts <b>exposed but well</b> people until the incubation period passes.</p></div></div>
+<p><b>Isolation</b> separates people who are <b>sick</b>. <b>Quarantine</b> restricts people who were <b>exposed but are well</b>, until the incubation period passes.</p>
 <p><b>Incubation period</b> = exposure → symptoms. <b>Period of communicability</b> = the time someone can spread it (for COVID: 48 h before symptoms to 10 days after).</p>
 `},
 {t:"Epidemic curves", lo:[1,2], y:"H", h:`
@@ -273,7 +271,7 @@ secs:[
 `},
 {t:"10 steps of outbreak management", lo:[2], y:"M", h:`
 <p class="why">Know the order loosely, and know what a case definition and a line list are.</p>
-<ol class="steps"><li>Verify the outbreak</li><li>Confirm the diagnosis</li><li>Assemble the team</li><li>Define and find cases</li><li>Describe by person, place, time</li><li>Generate hypotheses</li><li>Test them</li><li>Control and prevent</li><li>Communicate</li><li>Debrief</li></ol>
+<p class="flow">Verify the outbreak → confirm the diagnosis → assemble the team → define and find cases → describe by person, place, time → generate hypotheses → test them → control and prevent → communicate → debrief</p>
 <ul><li><b>Case definition</b> = the clinical and lab criteria that make someone count as a case.</li>
 <li><b>Line list</b> = running table of cases, updated daily. It shows whether the outbreak is under control.</li></ul>
 `},
