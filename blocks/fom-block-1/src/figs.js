@@ -525,5 +525,189 @@ BK.figs={
 "s": "Module 31: Common Nutritional Deficiencies, slide 6"
 }
 ]
+},
+"w4-adhd": {
+"The DSM-5 criteria": [
+{
+"f": "img/w4-adhd-33_p7.jpg",
+"c": "ADHD criterion A annotated for its duration (>6 months), symptom (6 or more) and developmental parts, with criteria B to E (onset before 12, two settings, impairment, not better explained) below",
+"s": "Module 33: ADHD Primer, slide 7"
+}
+],
+"Why it matters: cause, course and treatment": [
+{
+"f": "img/w4-adhd-33_p17.jpg",
+"c": "Impairment across the lifespan: from behaviour and school problems in childhood to dropout, injuries and substance use in adolescence and work, relationship and health problems in adulthood",
+"s": "Module 33: ADHD Primer, slide 17"
+}
+]
+},
+"w4-socped": {
+"What the SDH are, and how to think about them": [
+{
+"f": "img/w4-socped-34_p2.jpg",
+"c": "Health Canada's 12 social determinants of health",
+"s": "Module 34: Social Pediatrics, slide 2"
+}
+],
+"Three models: medical, lifestyle and living conditions": [
+{
+"f": "img/w4-socped-34_p10.jpg",
+"c": "The three models are nested: medical inside lifestyle inside social and living conditions",
+"s": "Module 34: Social Pediatrics, slide 10"
+}
+],
+"Upstream thinking": [
+{
+"f": "img/w4-socped-34_p10b.jpg",
+"c": "Upstream, midstream and downstream interventions: causes of the causes, the causes, and the effects of the causes",
+"s": "Module 34: Social Pediatrics, slide 10"
+}
+]
+},
+"w4-periodic": {
+"Growth charts and the exam": [
+{
+"f": "img/w4-periodic-35_p20.jpg",
+"c": "WHO Growth Charts for Canada, 2 to 19 years: height, weight and BMI-for-age percentiles (3rd, 15th, 50th, 85th, 97th; dashed 99.9th on BMI)",
+"s": "Module 35: Periodic Health Encounter Approach to the Well Child and Adolescent, slide 20"
+}
+],
+"The well adolescent visit": [
+{
+"f": "img/w4-periodic-35_p24.jpg",
+"c": "Sexual behaviours other than intercourse by grade: deep kissing, touching and oral sex all rise from grade 9 to grade 11",
+"s": "Module 35: Periodic Health Encounter Approach to the Well Child and Adolescent, slide 24"
+}
+]
+},
+"w4-disab": {
+"Milestones and red flags: what this lecture adds": [
+{
+"f": "img/w4-disab-37_p6.jpg",
+"c": "Progression of grasp from raking at 7 months to inferior and then fine pincer grasp by 12 months",
+"s": "Module 37: The Child with a Dis Ability, slide 6"
+}
+],
+"Cole: autism red flags and screening": [
+{
+"f": "img/w4-disab-37_p34.jpg",
+"c": "Cole's M-CHAT: answers circled for pointing, pretend play, interest in other children, response to name, eye contact and imitation",
+"s": "Module 37: The Child with a Dis Ability, slide 34"
+}
+],
+"Autism: the DSM-5 criteria": [
+{
+"f": "img/w4-disab-37_p39.jpg",
+"c": "DSM-5 autism criteria: all 3 social-communication deficits (A) and at least 2 of 4 restricted, repetitive patterns (B)",
+"s": "Module 37: The Child with a Dis Ability, slide 39"
+}
+]
+},
+"w4-adol": {
+"Stages of adolescent development": [
+{
+"f": "img/w4-adol-38_p7.jpg",
+"c": "Early (11–14), middle (14–17) and late (18+) adolescence: from concrete thinking to abstract thinking to impulse control and stable relationships",
+"s": "Module 38: Adolescent Development, slide 7"
+}
+],
+"From HEADSS to SSHADESS": [
+{
+"f": "img/w4-adol-38_p11.jpg",
+"c": "Biopsychosocial Venn diagram beside the SSHADESS strength-based screening tool",
+"s": "Module 38: Adolescent Development, slide 11"
+}
+],
+"Emotions and eating": [
+{
+"f": "img/w4-adol-38_p25.jpg",
+"c": "SCOFF questions beside a girl's growth chart: weight falls across percentile lines around 14 years 10 months as her periods stop",
+"s": "Module 38: Adolescent Development, slide 25"
+}
+]
+},
+"w4-immuno": {
+"Innate defences: barriers, cells and complement": [
+{
+"f": "img/w4-immuno-39_p10.jpg",
+"c": "Complement: classical, alternative and lectin pathways converge on C3; C3b opsonizes, C3a and C5a inflame, C5b–C9 forms the membrane attack complex",
+"s": "Module 39: Introduction to Immunology, slide 10"
+}
+],
+"T cells: production in the thymus": [
+{
+"f": "img/w4-immuno-39_p18.jpg",
+"c": "Thymic selection: double-negative to double-positive to single-positive T cells, with death by neglect, positive and negative selection; naive T cells fall with age",
+"s": "Module 39: Introduction to Immunology, slide 18"
+}
+],
+"Antigen presentation and T cell activation": [
+{
+"f": "img/w4-immuno-39_p20.jpg",
+"c": "MHC class II presents extracellular antigen to CD4 helper T cells; MHC class I presents intracellular antigen to CD8 cytotoxic T cells",
+"s": "Module 39: Introduction to Immunology, slide 20"
+}
+],
+"Primary and secondary responses, and T cell help": [
+{
+"f": "img/w4-immuno-39_p36.jpg",
+"c": "Polysaccharide vaccine gives T-independent IgM without memory; conjugate vaccine brings T-cell help, IgG and memory B cells",
+"s": "Module 39: Introduction to Immunology, slide 36"
+}
+]
+},
+"w4-vpd": {
+"Varicella and shingles": [
+{
+"f": "img/w4-vpd-40_p16.jpg",
+"c": "Varicella-zoster virus lies latent in a dorsal root ganglion and reactivates years later as dermatomal shingles",
+"s": "Module 40: Vaccine Preventable Disease in Canada, slide 16"
+}
+],
+"Measles and mumps": [
+{
+"f": "img/w4-vpd-40_p18.jpg",
+"c": "Measles at a glance: airborne spread to up to 18 people, two-dose vaccine, symptom timeline and complication rates",
+"s": "Module 40: Vaccine Preventable Disease in Canada, slide 18"
+}
+],
+"Pertussis, RSV and influenza": [
+{
+"f": "img/w4-vpd-40_p35.jpg",
+"c": "Pertussis infographic: immunity wanes, infants under 3 months are sickest (92% hospitalized, 28% ICU), and the four vaccination opportunities",
+"s": "Module 40: Vaccine Preventable Disease in Canada, slide 35"
+}
+],
+"Encapsulated bacteria and conjugate vaccines": [
+{
+"f": "img/w4-vpd-40_p26.jpg",
+"c": "Pneumococcus, meningococcus and Hib compared: carriage, who is at risk, Gram stain and polysaccharide capsule",
+"s": "Module 40: Vaccine Preventable Disease in Canada, slide 26"
+}
+]
+},
+"w4-vacc": {
+"Herd immunity and R0": [
+{
+"f": "img/w4-vacc-41_p14.jpg",
+"c": "Herd immunity threshold rises steeply with R0: influenza A needs about 50–75%, measles over 90%",
+"s": "Module 41: Introduction to Vaccines, slide 14"
+}
+],
+"Classifying vaccines": [
+{
+"f": "img/w4-vacc-41_p32.jpg",
+"c": "Vaccine classification tree: live attenuated (viral, bacterial) and non-live (inactivated whole cell, toxoid, polysaccharide, protein, conjugate) with examples",
+"s": "Module 41: Introduction to Vaccines, slide 32"
+}
+],
+"Polysaccharide versus conjugate vaccines": [
+{
+"f": "img/w4-vacc-41_p35.jpg",
+"c": "Polysaccharide cross-links B-cell receptors (IgM and IgG2, memory pool depleted); conjugate carrier protein is presented to T cells, which help make plasma cells and memory B cells",
+"s": "Module 41: Introduction to Vaccines, slide 35"
+}
+]
 }
 };
