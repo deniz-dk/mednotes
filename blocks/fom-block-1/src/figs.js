@@ -154,6 +154,256 @@ BK.figs={
 }
 ]
 },
+"w2-biochem": {
+"Micromolecules build macromolecules": [
+{
+"f": "img/w2-biochem-10_p14.jpg",
+"c": "Micromolecules (amino acids, fatty acids, sugars, glycerol, nucleobases) feed into the four macromolecule classes",
+"s": "Module 10: Biochemistry Introduction to micro and macromolecules, slide 14"
+}
+],
+"Enzymes: catalysis and kinetics": [
+{
+"f": "img/w2-biochem-10_p31.jpg",
+"c": "Enzyme kinetics: rate rises with substrate concentration until the enzymes are saturated at Vm",
+"s": "Module 10: Biochemistry Introduction to micro and macromolecules, slide 31"
+}
+]
+},
+"w2-homeo": {
+"Passive transport: diffusion and what sets its rate": [
+{
+"f": "img/w2-homeo-11_p19.jpg",
+"c": "Factors that set the rate of diffusion: gradient, lipid solubility, molecular size, surface area, lipid composition",
+"s": "Module 11: Homeostasis, slide 19"
+}
+],
+"Active transport and the carriers": [
+{
+"f": "img/w2-homeo-11_p26.jpg",
+"c": "Proximal tubule cell: SGLT symport takes in Na⁺ and glucose, the Na⁺/K⁺ ATPase keeps the Na⁺ gradient, GLUT releases glucose to blood",
+"s": "Module 11: Homeostasis, slide 26"
+}
+]
+},
+"w2-epith": {
+"Seeing tissue: H&E and microscopy": [
+{
+"f": "img/w2-epith-12_p6.jpg",
+"c": "H&E of thin skin: hematoxylin stains nuclei blue, eosin stains cytoplasm and keratin pink",
+"s": "Module 12: Histology of Cells and Epithelia, slide 6"
+}
+],
+"The four junctions (plus the hemidesmosome)": [
+{
+"f": "img/w2-epith-12_p17.jpg",
+"c": "EM of the junctional complex, apical to basal: tight junction, adherens junction, desmosome, gap junction",
+"s": "Module 12: Histology of Cells and Epithelia, slide 17"
+}
+],
+"What makes an epithelium, and how it's named": [
+{
+"f": "img/w2-epith-12_p28.jpg",
+"c": "Epithelia are named by cell shape (squamous, cuboidal, columnar) and number of layers (simple, stratified)",
+"s": "Module 12: Histology of Cells and Epithelia, slide 28"
+}
+]
+},
+"w2-ct": {
+"Making collagen and elastin": [
+{
+"f": "img/w2-ct-13_p14.jpg",
+"c": "Collagen synthesis: vitamin C-dependent hydroxylation of proline and lysine, procollagen secretion, peptidase cleavage, lysyl oxidase cross-linking into fibrils",
+"s": "Module 13: Histology of Connective Tissue, slide 14"
+}
+],
+"Types of CT proper under the microscope": [
+{
+"f": "img/w2-ct-13_p26.jpg",
+"c": "Dense regular CT (tendon): parallel type I collagen bundles with fibroblasts in rows",
+"s": "Module 13: Histology of Connective Tissue, slide 26"
+}
+],
+"White vs brown fat": [
+{
+"f": "img/w2-ct-13_p29.jpg",
+"c": "Brown fat: multilocular adipocytes packed with mitochondria for heat (2–5% of newborn weight)",
+"s": "Module 13: Histology of Connective Tissue, slide 29"
+}
+]
+},
+"w2-bone": {
+"Three types of cartilage": [
+{
+"f": "img/w2-bone-14_p10.jpg",
+"c": "Hyaline (type II), elastic (type II + elastin) and fibrocartilage (types I and II, cells in rows)",
+"s": "Module 14: Histology of Cartilage and Bone, slide 10"
+}
+],
+"Bone organization: compact and spongy": [
+{
+"f": "img/w2-bone-14_p20.jpg",
+"c": "Compact bone in osteons around Haversian canals, linked by Volkmann's canals; spongy bone trabeculae open to the marrow cavity",
+"s": "Module 14: Histology of Cartilage and Bone, slide 20"
+}
+],
+"Bone remodeling": [
+{
+"f": "img/w2-bone-14_p27.jpg",
+"c": "Remodeling: osteoblasts line one surface while a multinucleated osteoclast sits in a resorption bay (Howship's lacuna)",
+"s": "Module 14: Histology of Cartilage and Bone, slide 27"
+}
+]
+},
+"w2-muscle": {
+"Skeletal muscle: from whole muscle to myofibril": [
+{
+"f": "img/w2-muscle-15_p11.jpg",
+"c": "Skeletal muscle fibres: striated, multinucleated with peripheral nuclei; a satellite cell sits at the fibre edge",
+"s": "Module 15: Histology of Muscle Tissue, slide 11"
+}
+],
+"Cardiac muscle and the intercalated disc": [
+{
+"f": "img/w2-muscle-15_p21.jpg",
+"c": "EM of an intercalated disc: gap junctions on the longitudinal part, adherens junctions and desmosomes on the transverse part",
+"s": "Module 15: Histology of Muscle Tissue, slide 21"
+}
+]
+},
+"w2-nerve": {
+"Inside a neuron": [
+{
+"f": "img/w2-nerve-16_p11.jpg",
+"c": "Neuron cell body: Nissl bodies (rough ER), Golgi and mitochondria; the pale axon hillock lacks Nissl substance",
+"s": "Module 16: Histology of Nerves and Supporting Cells, slide 11"
+}
+],
+"Myelination in the PNS: Schwann cells": [
+{
+"f": "img/w2-nerve-16_p17.jpg",
+"c": "A Schwann cell wraps its membrane round one axon more than 150 times, squeezing out its cytoplasm to form compact myelin",
+"s": "Module 16: Histology of Nerves and Supporting Cells, slide 17"
+}
+],
+"Peripheral nerve repair": [
+{
+"f": "img/w2-nerve-16_p28.jpg",
+"c": "Peripheral nerve regeneration: Wallerian degeneration, chromatolysis, Schwann cells guide one sprout back to the muscle, shorter internodes",
+"s": "Module 16: Histology of Nerves and Supporting Cells, slide 28"
+}
+]
+},
+"w2-cc1": {
+"How an action potential moves forward": [
+{
+"f": "img/w2-cc1-17_p7.jpg",
+"c": "Depolarized, repolarizing and resting zones move down the axon; the repolarizing membrane behind cannot fire again",
+"s": "Module 17: Cellular Communication 1, slide 7"
+}
+],
+"Myelin and saltatory conduction": [
+{
+"f": "img/w2-cc1-17_p10.jpg",
+"c": "Saltatory conduction: Na⁺ enters at a node and the voltage pulse regenerates at the next node under the myelin",
+"s": "Module 17: Cellular Communication 1, slide 10"
+}
+]
+},
+"w2-cc2": {
+"From muscle to myofilament": [
+{
+"f": "img/w2-cc2-18_p12.jpg",
+"c": "Myosin: two chains form a tail and two heads, each head with an actin-binding site and an ATPase site; the head pivots in the powerstroke",
+"s": "Module 18: Cellular Communication 2, slide 12"
+}
+],
+"Sliding filament theory": [
+{
+"f": "img/w2-cc2-18_p15.jpg",
+"c": "Sarcomere from Z line to Z line: thin filaments anchored at the Z lines, thick filaments on the M line, titin linking them",
+"s": "Module 18: Cellular Communication 2, slide 15"
+}
+],
+"Excitation-contraction coupling, step by step": [
+{
+"f": "img/w2-cc2-18_p20.jpg",
+"c": "The ten numbered steps: transmitter release, T-tubule action potential, voltage sensor, SR Ca²⁺ channel, Ca²⁺ on troponin, powerstroke, then Ca²⁺-ATPase reuptake and relaxation",
+"s": "Module 18: Cellular Communication 2, slide 20"
+}
+]
+},
+"w2-anat": {
+"Anatomical planes and how scans are viewed": [
+{
+"f": "img/w2-anat-19_p8.jpg",
+"c": "Median sagittal plane of the body and of the foot, with matching MRI slices",
+"s": "Module 19: Foundations in Anatomy, slide 8"
+}
+],
+"Terms of movement": [
+{
+"f": "img/w2-anat-19_p18.jpg",
+"c": "Protraction/retraction, elevation/depression, dorsiflexion/plantarflexion, supination/pronation",
+"s": "Module 19: Foundations in Anatomy, slide 18"
+}
+],
+"Surface landmarks: neck and thorax": [
+{
+"f": "img/w2-anat-19_p21.jpg",
+"c": "Thoracic landmarks: jugular notch, sternal angle, anterior median and midclavicular lines, costal margin, axillary folds and lines",
+"s": "Module 19: Foundations in Anatomy, slide 21"
+}
+]
+},
+"w2-systems": {
+"Abdominal quadrants, regions and the peritoneum": [
+{
+"f": "img/w2-systems-20_p26.jpg",
+"c": "Nine abdominal regions made by the midclavicular, subcostal and transtubercular planes",
+"s": "Module 20: Introduction to the Body Systems, slide 26"
+}
+],
+"Reproductive and endocrine systems": [
+{
+"f": "img/w2-systems-20_p40.jpg",
+"c": "Pure endocrine organs (pituitary, pineal, thyroid, parathyroids, adrenals) and other endocrine organs (pancreas, thymus, gonads, hypothalamus)",
+"s": "Module 20: Introduction to the Body Systems, slide 40"
+}
+],
+"Musculoskeletal and nervous systems": [
+{
+"f": "img/w2-systems-20_p48.jpg",
+"c": "Organization of the nervous system: CNS and PNS; sensory vs motor; somatic vs autonomic; sympathetic vs parasympathetic",
+"s": "Module 20: Introduction to the Body Systems, slide 48"
+}
+]
+},
+"w2-imaging": {
+"Computed tomography": [
+{
+"f": "img/w2-imaging-21_p3.jpg",
+"c": "Axial abdominal CT with contrast: bone (vertebra) white, air in the intestine black, kidney and fat in shades of grey",
+"s": "Module 21: Introduction to Reading Radiologic Images and Ultrasound, slide 3"
+}
+],
+"Magnetic resonance imaging": [
+{
+"f": "img/w2-imaging-21_p6.jpg",
+"c": "T2-weighted MRI: fluid bright; with fat saturation the fat goes dark, without it subcutaneous fat is light",
+"s": "Module 21: Introduction to Reading Radiologic Images and Ultrasound, slide 6"
+}
+]
+},
+"w2-ebm": {
+"The evidence pyramid and the best design per question": [
+{
+"f": "img/w2-ebm-22_p2.jpg",
+"c": "Evidence pyramid as shown in the module: guidelines and systematic reviews at the top, then RCTs, cohort and case-control studies, case reports and opinion, animal and lab studies",
+"s": "Module 22: Introduction to Evidence Based Medicine, slide 2"
+}
+]
+},
 "w3-milestones": {
 "Key milestones by age": [
 {
