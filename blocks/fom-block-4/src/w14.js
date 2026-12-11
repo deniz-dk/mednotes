@@ -24,7 +24,7 @@ secs:[
 <table class="tbl"><tr><th>Type</th><th>What you see</th><th>Example to remember</th></tr>
 <tr><td><b>Purulent (suppurative)</b></td><td>Pus = neutrophils from pyogenic bacteria (<i>Staph</i>). Walled-off pus = <b>abscess</b></td><td><span class="k">Acute appendicitis</span>; skin abscess</td></tr>
 <tr><td><b>Fibrinous</b></td><td>Very leaky vessels → fibrin coats a serosal surface</td><td><span class="k">Pericarditis after MI</span>; uremia; lupus</td></tr>
-<tr><td><b>Serous</b></td><td>Watery, cell-poor fluid</td><td>Blister, pleural effusion, ascites</td></tr>
+<tr><td><b>Serous</b></td><td>Watery, cell-poor fluid</td><td><span class="k">Blister, pleural effusion, ascites</span></td></tr>
 <tr><td><b>Ulcer</b></td><td>A hole through skin or mucosa</td><td>Peptic ulcer, diabetic foot ulcer</td></tr></table>
 <div class="warn"><b>Why an abscess needs draining:</b> <span class="k">its centre has no blood supply, so antibiotics can't get in → incision and drainage</span>.</div>
 
@@ -34,25 +34,25 @@ secs:[
 rr:["Rubor = vasodilation; calor = warm core blood; dolor = mediators on nerves; tumor = edema; functio laesa = loss of function.","Microscopic hallmark = neutrophils (multilobed nuclei) + margination + edema.","Purulent = pus, pyogenic bacteria, liquefactive necrosis, abscess (appendicitis).","Fibrinous = fibrin from big permeability ↑ (post-MI pericarditis, uremia, SLE).","Serous = cell-poor fluid (blister, effusion, ascites). Ulcer = mucosal defect (peptic, IBD, diabetic).","Abscess → incision & drainage (antibiotics can't penetrate)."],
 cards:[["Cause of rubor?","Vasodilation and increased blood flow."],["Cause of tumor (swelling)?","Fluid accumulation (edema) in tissue."],["Microscopic hallmark cell of acute inflammation?","Neutrophil (multilobed nucleus)."],["Purulent inflammation is caused by? Causes which necrosis?","Pyogenic bacteria (e.g. Staph); liquefactive necrosis."],["Why are abscesses treated with incision & drainage?","Walled off with avascular necrotic centre → antibiotics can't reach."],["Fibrinous inflammation — mechanism + example?","Marked ↑ permeability lets fibrinogen leak → fibrin; pericarditis after MI (Dressler)."],["Serous inflammation examples?","Skin blister, pleural effusion, ascites."],["Ulcer vs erosion?","Ulcer = defect through the mucosa/epidermis; erosion = superficial loss only."]]},
 
-{id:"w14-chronic", title:"Pathology of Chronic Inflammation", who:"Dr. Joanna Walsh", y:2, mins:3,
+{id:"w14-chronic", title:"Pathology of Chronic Inflammation", who:"Dr. Joanna Walsh", y:3, mins:3,
 big:"Chronic = weeks–months with macrophages, lymphocytes, plasma cells (± eosinophils) and repair. Granuloma = activated macrophages walled by T cells — think TB first.",
 los:["Identify potential causes of chronic inflammation","Describe the pathology of granuloma formation","Create a differential for granulomas on a pathology report","List the major inflammatory cells of chronic inflammation"],
 secs:[
-{t:"Definition & causes", lo:[1], y:"M", h:`
-<p>Inflammation lasting <b>weeks to months</b>, with tissue damage and repair happening at the same time. Causes: a persistent infection (<b>TB</b>), autoimmune or allergic disease (RA, asthma, IBD), or chronic toxins (silica, atherosclerosis).</p>
+{t:"Definition & causes", lo:[1], y:"H", h:`
+<p>Inflammation lasting <b>weeks to months</b>, with tissue damage and repair happening at the same time. Causes: <span class="k">a persistent infection (<b>TB</b>)</span>, autoimmune or allergic disease (RA, asthma, IBD), or <span class="k">chronic toxins (silica, atherosclerosis)</span>.</p>
 `},
 {t:"Chronic inflammatory cells", lo:[4], y:"H", h:`
 <p class="why">Name the cell type and you know whether the inflammation is acute, chronic or allergic.</p>
 <table class="tbl"><tr><th>Cell</th><th>Means</th><th>How to spot it</th></tr>
 <tr><td><b>Macrophages</b></td><td><span class="k">Main cell of chronic inflammation</span></td><td>—</td></tr>
 <tr><td><b>Lymphocytes</b></td><td>Chronic and immune-driven</td><td>Small, mostly nucleus</td></tr>
-<tr><td><b>Plasma cells</b></td><td>Antibody-making B cells</td><td>Off-centre "clock-face" nucleus</td></tr>
+<tr><td><b>Plasma cells</b></td><td>Antibody-making B cells</td><td><span class="k">Off-centre "clock-face" nucleus</span></td></tr>
 <tr><td><b>Eosinophils</b></td><td><span class="k">Allergy and parasites</span></td><td>Bright red granules, two-lobed nucleus</td></tr>
 <tr><td>Neutrophils</td><td>Acute (not typical of chronic)</td><td>Multilobed nucleus</td></tr></table>
 `},
 {t:"Granulomas", lo:[2,3], y:"H", h:`
 <p class="why">Exams ask what a granuloma is made of and what it's for.</p>
-<ul><li><b>Structure:</b> <span class="k">activated macrophages (epithelioid histiocytes)</span>, often fused into <b>Langhans giant cells</b>, surrounded by a <span class="k">rim of T lymphocytes</span>.</li>
+<ul><li><b>Structure:</b> <span class="k">activated macrophages (epithelioid histiocytes)</span>, often fused into <span class="k"><b>Langhans giant cells</b></span>, surrounded by a <span class="k">rim of T lymphocytes</span>.</li>
 <li><b>Purpose:</b> to <b>wall off</b> something the body can't clear (TB, foreign material).</li>
 <li><b>Caseating</b> (cheesy necrotic centre) = <span class="k">classic for TB</span>.</li></ul>
 
@@ -68,23 +68,23 @@ rr:["Chronic = weeks–months + repair. Causes: persistent infection (TB), hyper
 cards:[["Dominant cell of chronic inflammation?","Macrophage."],["What is an epithelioid histiocyte?","Activated macrophage with abundant cytoplasm resembling an epithelial cell."],["What are Langhans giant cells?","Multinucleate giant cells formed by fused macrophages in granulomas."],["What surrounds the macrophages in a granuloma?","A rim of T lymphocytes."],["Caseating granuloma classically = ?","Tuberculosis."],["Infectious causes of granulomas?","Mycobacteria (TB), fungi (histoplasmosis), bacteria (cat-scratch)."],["Non-infectious causes of granulomas?","Sarcoidosis, vasculitis, Crohn's, foreign body, malignancy."],["What must you exclude before immunosuppressing a granulomatous disease?","Tuberculosis."],["How do you recognise a plasma cell?","Eccentric 'clock-face' nucleus."],["Eosinophils are seen in…? Key granule protein?","Allergy and parasitic infection; major basic protein."]]}
 ]},
 {name:"2 · Fever", lectures:[
-{id:"w14-thermo", title:"Thermoregulation", who:"Physiology module", y:1, mins:3,
+{id:"w14-thermo", title:"Thermoregulation", who:"Physiology module", y:2, mins:3,
 big:"Set point (37 °C) → thermoreceptors → hypothalamus → effectors (vessels, muscle, brown fat, sweat glands) — a classic negative-feedback loop.",
 los:["List the organs and tissues involved in thermal regulation","Explain the role of skin, skeletal muscle, blood flow, adipose tissue and lungs in heat production and loss","Summarise the homeostatic responses to temperature changes"],
 secs:[
-{t:"The feedback loop", lo:[1,3], y:"M", h:`
+{t:"The feedback loop", lo:[1,3], y:"H", h:`
 <p class="why">Mostly here as background: fever is this same loop with the set point moved up.</p>
-<p>A negative-feedback loop. <b>Thermoreceptors</b> (skin, spinal cord, viscera, brain) report the temperature to the <b>hypothalamus</b>, which compares it with the set point (~37 °C) and drives the <b>effectors</b> to correct it: blood vessels, muscle (shivering), brown fat and sweat glands.</p>
+<p>A negative-feedback loop. <span class="k"><b>Thermoreceptors</b> (skin, spinal cord, viscera, brain)</span> report the temperature to the <b>hypothalamus</b>, which compares it with the set point (~37 °C) and drives the <b>effectors</b> to correct it: blood vessels, muscle (shivering), brown fat and sweat glands.</p>
 <p class="small">Feed-forward (acting before the temperature changes) and behaviour (clothes, shade) also help.</p>
 
-<p>Core temperature ~<b>37 °C</b> (normal range 35.5–37.7). It varies between people and across the day.</p>
+<p>Core temperature ~<span class="k"><b>37 °C</b> (normal range 35.5–37.7)</span>. It varies between people and across the day.</p>
 `},
 {t:"Heat production vs heat loss", lo:[2], y:"M", h:`
 <table class="tbl"><tr><th>Too cold → keep and make heat</th><th>Too hot → lose heat</th></tr>
 <tr><td>Vasoconstriction, shivering, brown-fat (non-shivering) thermogenesis, seek warmth</td><td>Vasodilation, sweating (evaporation), radiation, conduction, convection, seek cool</td></tr></table>
 `}
 ],
-rr:["Core 37 °C (35.5–37.7). Hypothalamus integrates; thermoreceptors sense (skin, cord, viscera, brain).","Make heat: metabolism, exercise, shivering, brown fat. Lose heat: radiation, conduction, convection, evaporation.","Cold → vasoconstrict + shiver. Hot → vasodilate + sweat."],
+rr:["Core 37 °C (35.5–37.7). Hypothalamus integrates; thermoreceptors sense (skin, cord, viscera, brain); feed-forward acts before the temperature changes.","Make heat: metabolism, exercise, shivering, brown fat. Lose heat: radiation, conduction, convection, evaporation.","Cold → vasoconstrict + shiver. Hot → vasodilate + sweat."],
 cards:[["Thermoregulatory integrating centre?","Hypothalamus (preoptic area)."],["Name the 4 effectors of thermoregulation.","Blood vessels, skeletal muscle, brown adipose tissue, sweat glands."],["Two ways muscle generates heat?","Exercise and shivering."],["What is non-shivering thermogenesis?","Heat generated by brown adipose tissue."],["4 routes of heat loss?","Radiation, conduction, convection, evaporation."],["Normal core temperature range?","35.5–37.7 °C (core ~37 °C)."]]},
 
 {id:"w14-fever", title:"Fever & Hyperthermia: Approach", who:"Dr. Mahshid Mohammadi", y:3, mins:4,
@@ -101,7 +101,7 @@ secs:[
 `},
 {t:"Why fever happens & how antipyretics work", lo:[2], y:"H", h:`
 <p class="why">PGE₂ is the direct mediator, which is why COX inhibitors bring fever down.</p>
-<p class="flow">Infection or inflammation → cytokines (<b>IL-1, IL-6, TNF</b>) → COX-2 makes <span class="k">PGE₂</span> in the hypothalamus → set point rises → vasoconstriction + shivering → fever</p>
+<p class="flow">Infection or inflammation → cytokines (<span class="k"><b>IL-1, IL-6, TNF</b></span>) → COX-2 makes <span class="k">PGE₂</span> in the hypothalamus → set point rises → vasoconstriction + shivering → fever</p>
 <div class="mn">PGE₂ is the <b>direct</b> mediator, which is why COX inhibitors bring fever down.</div>
 
 <table class="tbl"><tr><th>Drug</th><th>How</th><th>Main risk</th></tr>
@@ -109,8 +109,8 @@ secs:[
 <tr><td><b>Ibuprofen</b> (NSAID)</td><td>Blocks COX → ↓ PGE₂ (also anti-inflammatory)</td><td>GI irritation, bleeding</td></tr></table>
 <p>Treat for <b>comfort</b>, and always look for the cause. Don't routinely alternate drugs (dosing errors). Steroids aren't used for fever.</p>
 `},
-{t:"Causes & differential by pattern", lo:[3,6], y:"M", h:`
-<p>Infection (most common), inflammatory disease (SLE), malignancy (lymphoma), drugs, heat stroke, and factitious (made-up) fever.</p>
+{t:"Causes & differential by pattern", lo:[3,6], y:"H", h:`
+<p><span class="k">Infection (most common)</span>, inflammatory disease (SLE), malignancy (lymphoma), drugs, heat stroke, and factitious (made-up) fever.</p>
 
 <div class="warn"><b>Fever + rash emergencies:</b> <span class="k">meningococcemia, necrotising fasciitis, toxic shock syndrome, endocarditis</span> (also RMSF). These can't wait.</div>
 <table class="tbl"><tr><th>Fever +</th><th>Think</th></tr>
@@ -122,7 +122,7 @@ secs:[
 {t:"Systematic approach", lo:[4,5], y:"H", h:`
 <p class="why">Questions ask what to do <i>first</i>. Work through the steps in this order.</p>
 <ol class="steps">
-<li><b>Safety:</b> PPE for the likely pathogen; ABCs</li>
+<li><span class="k"><b>Safety:</b> PPE for the likely pathogen; ABCs</span></li>
 <li><b>Stable?</b> Full vitals + <span class="k">qSOFA (RR &gt;22, SBP &lt;100, altered mentation)</span>. If unstable: fluids, lactate, cultures, antibiotics</li>
 <li><b>History:</b> localising symptoms; host factors (immunocompromise, splenectomy, devices/lines); <b>exposures</b> (travel → malaria, sex, work, animals, sick contacts); <b>MRSA risks</b> (prior MRSA, PWID, recent hospitalisation, dialysis)</li>
 <li><b>Exam head to toe:</b> skin (rash, <b>petechiae</b>), meningism, murmur, lungs, abdomen, joints, line sites</li>
@@ -149,11 +149,11 @@ secs:[
 
 <ol class="steps"><li><b>Safe for staff?</b> PPE for measles, varicella, TB, COVID.</li><li><b>Stable?</b> Use age-specific vitals. If septic → cultures, antibiotics, fluids now.</li></ol>
 `},
-{t:"History & exam", lo:[2], y:"M", h:`
+{t:"History & exam", lo:[2], y:"H", h:`
 <p class="why">The history points to a source. In infants, the birth history raises or lowers the risk of GBS.</p>
 <ul><li><b>Fever:</b> how high, how measured, how long, responds to antipyretics?</li>
 <li><b>Localising symptoms:</b> cough, ear tugging, vomiting/diarrhea, rash, limp, neck stiffness.</li>
-<li><b>Exposures:</b> daycare, travel, animals, unpasteurised milk, MRSA risks.</li>
+<li><span class="k"><b>Exposures:</b> daycare, travel, animals, unpasteurised milk, MRSA risks.</span></li>
 <li><b>Birth (infants):</b> <span class="k">maternal fever, rupture of membranes &gt;18 h, chorioamnionitis, GBS status</span>.</li>
 <li><b>Immunisations</b>; immunocompromised children get no live vaccines; asplenia/sickle cell → at risk from encapsulated bacteria.</li></ul>
 
@@ -164,14 +164,14 @@ secs:[
 `},
 {t:"Kawasaki disease & MIS-C", lo:[3], y:"H", h:`
 <p class="why">A favourite multiple-choice question: four criteria plus one distractor that isn't a criterion.</p>
-<p><b>Fever ≥5 days + 4 of 5:</b></p>
+<p><span class="k"><b>Fever ≥5 days + 4 of 5:</b></span></p>
 <div class="mn"><b>CRASH & Burn</b>: <b>C</b>onjunctivitis (bilateral, no pus) · <b>R</b>ash · <b>A</b>denopathy (cervical) · <b>S</b>trawberry tongue / cracked lips · <b>H</b>ands and feet red and swollen · <b>Burn</b> = fever</div>
-<p><span class="k">Hepatosplenomegaly is NOT a criterion.</span> The danger is <b>coronary artery aneurysm</b>.</p>
+<p><span class="k">Hepatosplenomegaly is NOT a criterion.</span> The danger is <span class="k"><b>coronary artery aneurysm</b></span>.</p>
 <p class="small">MIS-C: an inflammatory syndrome after COVID. Fever is the hallmark; it can look like Kawasaki or present as shock.</p>
 `},
 {t:"Investigations & full septic work-up", lo:[1,2,3,4], y:"H", h:`
 <p>Young infants can't localise infection, so the threshold for a <b>full septic work-up</b> is low.</p>
-<div class="box"><b>Full septic work-up</b> = <b>blood</b> culture + CBC, <b>urine</b> culture + urinalysis, <b>CSF</b> (LP), ± CXR. Not a throat swab.<br>Then empiric antibiotics for <span class="k">LEG: <i>Listeria</i>, <i>E. coli</i>, Group B strep</span>.</div>
+<div class="box"><span class="k"><b>Full septic work-up</b> = <b>blood</b> culture + CBC, <b>urine</b> culture + urinalysis, <b>CSF</b> (LP), ± CXR.</span> Not a throat swab.<br>Then empiric antibiotics for <span class="k">LEG: <i>Listeria</i>, <i>E. coli</i>, Group B strep</span>.</div>
 <p class="small">Risk scores (Rochester, AAP) use age, appearance, urinalysis, WBC, CRP and procalcitonin to decide on the LP.</p>
 
 <div class="case">Febrile infant who looks well; mother GBS-positive. Full septic work-up → blood and CSF grow <b>GBS</b>.<br>Lesson: <b>a well-looking infant can still have invasive bacterial infection.</b></div>
@@ -245,7 +245,7 @@ secs:[
 <tr><td>Circulation</td><td>Hypotension, tachycardia</td></tr><tr><td>Lungs</td><td>Hypoxemia, ARDS</td></tr>
 <tr><td>Brain</td><td>Confusion, delirium</td></tr><tr><td>Kidney / liver</td><td>AKI, low urine output; liver dysfunction</td></tr>
 <tr><td>Blood</td><td>Low platelets, DIC</td></tr></table>
-<p class="small">Measured with SOFA. Several failing organs = MODS.</p>
+<p class="small">Measured with SOFA. <span class="k">Several failing organs = MODS</span>.</p>
 
 <ul><li><span class="k">Hypotension that doesn't respond to fluids</span>, so the patient needs vasopressors.</li>
 <li>Mechanism: <b>vasodilation + capillary leak</b> = distributive shock.</li>
@@ -253,7 +253,7 @@ secs:[
 `},
 {t:"Recognising sepsis", lo:[2], y:"H", h:`
 <p class="why">qSOFA vignettes are common: count the criteria. ≥2 = positive.</p>
-<div class="box"><b>qSOFA</b>, 1 point each: <b>RR &gt;22</b> · <b>altered mentation</b> · <b>SBP &lt;100</b></div>
+<div class="box"><span class="k"><b>qSOFA</b>, 1 point each: <b>RR &gt;22</b> · <b>altered mentation</b> · <b>SBP &lt;100</b></span></div>
 <p class="small">These are the slide cut-offs; Sepsis-3 uses ≥22 and ≤100.</p>
 <table class="tbl"><tr><th>Physiology</th><th>Symptoms</th><th>High-risk patients</th></tr>
 <tr><td>Fast breathing, low O₂, fast heart, low BP, low urine output</td><td>Rapid decline, new confusion, <b>family is worried</b>, looks very unwell</td><td>Recent surgery or chemo, immunosuppressed, elderly</td></tr></table>
@@ -301,11 +301,11 @@ secs:[
 <p class="why">Questions give the bugs and the age of onset; you name the defect.</p>
 <table class="tbl"><tr><th>Defect</th><th>Starts</th><th>Bugs</th><th>Clue</th></tr>
 <tr><td>Phagocyte (CGD)</td><td>Infancy</td><td>Catalase-positive (<i>S. aureus</i>, <i>Aspergillus</i>)</td><td>Abscesses, granulomas</td></tr>
-<tr><td>Complement</td><td>Any age</td><td><i>Neisseria</i></td><td>Autoimmunity</td></tr>
+<tr><td>Complement</td><td>Any age</td><td><span class="k"><i>Neisseria</i></span></td><td>Autoimmunity</td></tr>
 <tr><td>T cell (SCID)</td><td>&lt;6 months</td><td>Opportunists (PJP, CMV, <i>Candida</i>)</td><td>Failure to thrive, live-vaccine infection</td></tr>
-<tr><td>Antibody</td><td>&gt;6 months / adult</td><td>Encapsulated bacteria, <i>Giardia</i></td><td>Sinus/ear/chest infections</td></tr></table>
+<tr><td>Antibody</td><td>&gt;6 months / adult</td><td><span class="k">Encapsulated bacteria, <i>Giardia</i></span></td><td>Sinus/ear/chest infections</td></tr></table>
 `},
-{t:"The four defects in detail", lo:[4], y:"M", h:`
+{t:"The four defects in detail", lo:[4], y:"H", h:`
 <ul>
 <li><b>Phagocyte, e.g. CGD.</b> NADPH oxidase defect, so phagocytes can't kill what they swallow → <span class="k">catalase-positive organisms</span> (<i>S. aureus</i>, <i>Serratia</i>, <i>Aspergillus</i>). Abscesses, granulomas and poor wound healing from infancy. Test: DHR assay. Mostly X-linked.</li>
 <li><b>Complement.</b> <span class="k">Terminal components (C5–C9, MAC) → recurrent <i>Neisseria</i></span>: a 19-year-old with a second meningococcal meningitis needs complement testing. Early components → milder encapsulated infections and SLE.</li>
@@ -370,7 +370,7 @@ secs:[
 {t:"Don't skip mucosae, palms, soles", lo:[4], y:"H", h:`
 <p class="why">These sites narrow the differential a lot, and they can reveal something dangerous.</p>
 <table class="tbl"><tr><th>Site</th><th>Think</th></tr>
-<tr><td><b>Palms and soles</b></td><td><span class="k">Secondary syphilis</span>, erythema multiforme, hand-foot-mouth, RMSF, scabies (finger webs)</td></tr>
+<tr><td><b>Palms and soles</b></td><td><span class="k">Secondary syphilis</span>, erythema multiforme, <span class="k">hand-foot-mouth, RMSF</span>, scabies (finger webs)</td></tr>
 <tr><td><b>Mouth, eyes, genitals</b></td><td><b>SJS/TEN</b>, pemphigus, erythema multiforme, lichen planus</td></tr></table>
 <div class="warn"><span class="k">Rash + mucosal involvement → think SJS/TEN</span> (a severe drug reaction).</div>
 `},
@@ -378,7 +378,7 @@ secs:[
 <p><b>Koebner</b> = new lesions at sites of trauma (psoriasis). <b>Nikolsky</b> = skin shears off with pressure (TEN, pemphigus). <b>Non-blanching</b> = petechiae/purpura; palpable purpura = vasculitis.</p>
 <p class="small">Traps: calling it "maculopapular", naming without describing, not touching, skipping the mouth, palms and soles.</p>
 `},
-{t:"Practice cases", lo:[1,2,3,4], y:"M", h:`
+{t:"Practice cases", lo:[1,2,3,4], y:"L", h:`
 <div class="case"><b>34 M:</b> sharply demarcated red plaques with silvery scale on elbows, knees and scalp; nail pitting → <b>plaque psoriasis</b>. Ask about joints.</div>
 <div class="case"><b>68 F:</b> burning flank pain, then grouped vesicles on a red base in a band that stops at the midline → <b>herpes zoster</b>.</div>
 `}

@@ -90,7 +90,7 @@ secs:[
 rr:["Gell-Coombs: I IgE (anaphylaxis, rhinitis) · II antibody vs cells (drug cytopenia) · III immune complex (serum sickness) · IV T cell (SJS/TEN, contact dermatitis).","Anaphylaxis = minutes to <1 h, usually ≥2 systems. IM epinephrine 1:1000 0.01 mg/kg (adult 0.3–0.5 mg) mid-outer thigh, repeat q5–15 min. Other drugs only after.","EpiPen Jr 0.15 mg (<30 kg, switch ~25 kg); EpiPen 0.3 mg. Hold 5 s, then 911.","AR: itch is pathognomonic. Intranasal steroid = foundation; 2nd-gen antihistamine; avoid Benadryl and decongestant sprays; immunotherapy.","Dual-antigen: skin sensitises, gut tolerises → introduce allergens at 4–6 months (LEAP).","Oral food challenge = gold standard. Milk/egg usually outgrown; peanut/nuts/fish rarely.","Type A ADR predictable; type B unpredictable (allergy). Immediate allergy wanes (80% gone at 10 y); delayed lasts for life.",">90% with a penicillin label aren't allergic. Skin test only for immediate reactions. Never re-challenge severe type II–IV (SJS).","Venom: large local >10 cm contiguous; VIT for systemic extracutaneous reactions (risk → <5%)."],
 cards:[["Gell-Coombs type I mechanism + example?","IgE-mediated; anaphylaxis, allergic rhinitis."],["Type II mechanism + example?","Antibody (IgG/IgM) against cells; drug-induced hemolytic anemia/thrombocytopenia."],["Type III mechanism + example?","Immune complexes; serum sickness(-like) reaction."],["Type IV mechanism + example?","T-cell mediated (delayed); SJS/TEN, contact dermatitis."],["Timing of anaphylaxis onset?","Minutes; almost always within 1 hour."],["First-line treatment of anaphylaxis?","IM epinephrine (1:1000) in the mid-outer thigh."],["Epinephrine dose for anaphylaxis?","0.01 mg/kg IM of 1 mg/mL (1:1000); adult 0.3 mg, max 0.5 mg; repeat every 5–15 min."],["EpiPen Jr vs EpiPen dose?","0.15 mg (up to ~30 kg; switch at 25 kg) vs 0.3 mg."],["Mean time to arrest: iatrogenic, sting, food?","5, 15, 30 minutes."],["Pathognomonic symptom of allergic rhinitis?","Itching."],["Foundational treatment for allergic rhinitis?","Intranasal corticosteroid (daily)."],["Why avoid decongestant nasal sprays?","Rebound congestion (rhinitis medicamentosa)."],["Seasons: tree, grass, ragweed?","Trees Apr–May, grass May–Jun, ragweed Aug–Sep."],["Dual-antigen hypothesis?","Sensitisation via skin; tolerance via oral ingestion → introduce allergenic foods early."],["What did LEAP show?","Early peanut introduction in high-risk infants reduces peanut allergy."],["Gold-standard test for food allergy?","Oral food challenge."],["Which food allergies are usually outgrown?","Milk and egg."],["Type A vs type B ADR?","A = predictable, dose-related (toxicity, side effects). B = unpredictable (intolerance, idiosyncrasy, allergy, pseudoallergy)."],["Natural history of immediate drug allergy?","Wanes — ~80% not allergic after 10 years of avoidance."],["What % of penicillin-labelled patients are truly allergic?","<10% (>90% are not)."],["Penicillin skin testing is valid for which reactions?","Immediate (IgE, type I) only."],["Graded drug challenge?","10% of dose, wait, then remaining 90%."],["Who should never be re-challenged?","Patients with severe type II, III or IV reactions (e.g. SJS with mucosal blistering)."],["Define large local sting reaction.","Swelling >10 cm, contiguous with the sting, over 1–2 days."],["Who gets venom immunotherapy?","Patients with moderate–severe systemic (extracutaneous) reactions."],["Risk factors for severe sting reactions?","β-blockers, ACE inhibitors, elderly, frequent stings, mast cell disorder."]]},
 
-{id:"w15-testing", title:"Understanding Allergy Testing", who:"Dr. Mark Kuprowski", y:2, mins:3,
+{id:"w15-testing", title:"Understanding Allergy Testing", who:"Dr. Mark Kuprowski", y:3, mins:3,
 big:"History is the best allergy test. Skin prick and serum IgE only confirm or refute IgE (type I) allergy and must be read against pre-test probability; challenges are the gold standard.",
 los:["Describe the tools allergists use to diagnose type I allergy","Explain indications, limitations and interpretation of skin and serum IgE testing","Interpret test results in clinical context (pre-/post-test probability, likelihood ratios)","Describe oral and drug challenges"],
 secs:[
@@ -103,11 +103,11 @@ secs:[
 `},
 {t:"Skin testing", lo:[1,2], y:"H", h:`
 <ul><li><b>Skin prick test:</b> <span class="k">positive = wheal ≥3 mm bigger than the negative control</span>. Always run a positive (histamine) and a negative (saline) control. Stop antihistamines beforehand.</li>
-<li><b>Intradermal</b> tests are used for <b>drugs and venom</b>.</li>
+<li><span class="k"><b>Intradermal</b> tests are used for <b>drugs and venom</b>.</span></li>
 <li>Drug skin testing is standardised only for <b>penicillin</b>, and only for <b>immediate</b> reactions.</li></ul>
 `},
-{t:"Serum-specific IgE (RAST/ImmunoCAP) & components", lo:[1,2], y:"M", h:`
-<p>A blood test for allergen-specific IgE. Use it when skin testing isn't possible (eczema, can't stop antihistamines). False positives come from <b>cross-reactivity</b> (~70% protein similarity).</p>
+{t:"Serum-specific IgE (RAST/ImmunoCAP) & components", lo:[1,2], y:"H", h:`
+<p>A blood test for allergen-specific IgE. Use it when skin testing isn't possible (eczema, can't stop antihistamines). False positives come from <span class="k"><b>cross-reactivity</b> (~70% protein similarity)</span>.</p>
 <p><b>Component testing</b> asks about one protein: peanut <span class="k">Ara h 2</span> predicts true peanut allergy much better than whole-peanut tests.</p>
 `},
 {t:"Challenges: the gold standard", lo:[4], y:"H", h:`
@@ -117,7 +117,7 @@ secs:[
 <li>Do it under supervision; extra care with asthma, β-blockers or pregnancy.</li></ul>
 `},
 {t:"Likelihood ratios (concept, not calculation)", lo:[3], y:"M", h:`
-<p>The concept you need: <b>post-test probability depends on pre-test probability</b>. A very convincing history plus a negative test still leaves a high chance of allergy.</p>
+<p>The concept you need: <span class="k"><b>post-test probability depends on pre-test probability</b></span>. A very convincing history plus a negative test still leaves a high chance of allergy.</p>
 <div class="case">Milk anaphylaxis history (~95% pre-test) + negative skin test (−LR ≈ 0.2) → still ~75–80% likely allergic. Don't reassure; test further.</div>
 <p class="small">+LR = Sn/(1−Sp); −LR = (1−Sn)/Sp. No calculations are expected.</p>
 `}
@@ -140,7 +140,7 @@ secs:[
 
 <div class="case">Spring itchy eyes and brain fog while taking Benadryl daily.</div>
 <ul><li>The brain fog comes from the <b>sedating</b> antihistamine → switch to cetirizine + nasal steroid. Decongestant sprays cause rebound congestion.</li>
-<li>Itchy mouth only with <b>raw</b> fruit or vegetables (cooked is fine) = <span class="k">oral allergy (food–pollen) syndrome</span>. Very low anaphylaxis risk, so <b>no epinephrine needed</b>.</li></ul>
+<li>Itchy mouth only with <b>raw</b> fruit or vegetables (cooked is fine) = oral allergy (food–pollen) syndrome. Very low anaphylaxis risk, so <b>no epinephrine needed</b>.</li></ul>
 `}
 ],
 rr:["Pharmacist: advice + OTC, no diagnosis. FP: presumptive diagnosis, epinephrine, referral. Allergist: testing, confirmation, challenges, immunotherapy.","Egg allergy: avoid egg, keep other foods, epinephrine, refer; baked egg → egg ladder; usually outgrown.","Sedating antihistamines cause brain fog; decongestant sprays cause rebound.","Food-pollen syndrome: itchy mouth with raw fruit/veg, cooked is fine, no epinephrine needed."],
@@ -173,7 +173,7 @@ secs:[
 {t:"Molecular mimicry examples", lo:[3], y:"M", h:`
 <table class="tbl"><tr><th>Microbe</th><th>Self target</th><th>Disease</th></tr>
 <tr><td>HSV glycoprotein</td><td>ACh receptor</td><td>Myasthenia gravis</td></tr>
-<tr><td><i>P. gingivalis</i> enolase</td><td>Enolase</td><td>RA</td></tr>
+<tr><td><span class="k"><i>P. gingivalis</i> enolase</span></td><td>Enolase</td><td>RA</td></tr>
 <tr><td><i>Klebsiella</i></td><td>HLA-B27</td><td>Ankylosing spondylitis</td></tr>
 <tr><td>Coxsackie B</td><td>Myocardium</td><td>Myocarditis</td></tr>
 <tr><td>HBV</td><td>Myelin basic protein</td><td>MS</td></tr></table>
@@ -183,12 +183,12 @@ secs:[
 <li>Strongest genetic link: <span class="k">MHC class II (HLA)</span>.</li>
 <li>Mostly <b>female</b>; age, smoking, infection and diet also matter.</li></ul>
 `},
-{t:"Classifying autoimmune disease", lo:[5], y:"M", h:`
+{t:"Classifying autoimmune disease", lo:[5], y:"H", h:`
 <table class="tbl"><tr><th>Mechanism</th><th>Disease → target</th></tr>
 <tr><td><b>Antibody</b></td><td>Myasthenia gravis → <b>ACh receptor</b> · Graves' → <b>TSH receptor</b> · SLE → <b>dsDNA</b> · autoimmune hemolytic anemia → RBCs</td></tr>
 <tr><td><b>T cell</b></td><td>Type 1 diabetes → β cells · MS → myelin</td></tr>
-<tr><td><b>Mixed</b></td><td><b>Rheumatoid arthritis</b></td></tr></table>
-<p class="small">Organ-specific (MS, Graves', T1DM, MG) vs systemic (SLE, RA).</p>
+<tr><td><b>Mixed</b></td><td><span class="k"><b>Rheumatoid arthritis</b></span></td></tr></table>
+<p class="small"><span class="k">Organ-specific (MS, Graves', T1DM, MG) vs systemic (SLE, RA)</span>.</p>
 `},
 {t:"Rheumatoid arthritis pathogenesis", lo:[5], y:"H", h:`
 <p class="why">RA risk-factor questions come up every year. The pathway explains each risk factor.</p>

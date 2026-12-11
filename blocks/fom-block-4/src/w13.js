@@ -9,8 +9,8 @@ big:"Classify the bug (bacteria → Gram/shape/O₂; virus → genome; fungus �
 los:["Describe the classification and basic biology of bacteria; differentiate important Gram-positive vs Gram-negative bacteria","Describe virus structure, genome classification (Baltimore) and the replication cycle","Describe the classification and biology of fungi, mycobacteria, parasites (and prions)","Use microbe classification to build a differential, choose diagnostics and therapy"],
 secs:[
 {t:"Gram-positive vs Gram-negative", lo:[1], y:"H", h:`
-<p class="why">You won't recite a family tree. You'll get a lab result or a patient and name the bug and the next step.</p><table class="tbl"><tr><th></th><th>Gram-positive (purple)</th><th>Gram-negative (pink)</th></tr><tr><td>Wall</td><td>Thick peptidoglycan holds the violet stain</td><td>Thin peptidoglycan + <span class="k">outer membrane with LPS</span></td></tr><tr><td>Why it matters</td><td>No outer membrane, so most β-lactams and vancomycin get in</td><td>Outer membrane keeps out penicillin G and vancomycin; LPS drives septic shock</td></tr></table>
-<p class="small">Some organisms don't show up on Gram stain at all: <i>Mycoplasma</i> (no cell wall), <i>Chlamydia</i> (lives inside cells), spirochetes like <i>Treponema</i>, and mycobacteria (need an acid-fast stain).</p>
+<p class="why">You won't recite a family tree. You'll get a lab result or a patient and name the bug and the next step.</p><table class="tbl"><tr><th></th><th>Gram-positive (purple)</th><th>Gram-negative (pink)</th></tr><tr><td>Wall</td><td>Thick peptidoglycan holds the violet stain</td><td>Thin peptidoglycan + <span class="k">outer membrane with LPS</span></td></tr><tr><td>Why it matters</td><td>No outer membrane, so most β-lactams and vancomycin get in</td><td><span class="k">Outer membrane keeps out penicillin G and vancomycin</span>; LPS drives septic shock</td></tr></table>
+<p class="small">Some organisms don't show up on Gram stain at all: <span class="k"><i>Mycoplasma</i> (no cell wall)</span>, <i>Chlamydia</i> (lives inside cells), spirochetes like <i>Treponema</i>, and mycobacteria (need an acid-fast stain).</p>
 `},
 {t:"The lab calls with a Gram stain: what is it, and what do you do?", lo:[1,4], y:"H", h:`
 <p class="why">The most-tested idea in this lecture.</p><table class="tbl"><tr><th>The stain shows</th><th>Think</th><th>Clinical move</th></tr>
@@ -30,14 +30,14 @@ secs:[
 <tr><td><b><i>Enterococcus</i></b></td><td>UTI, intra-abdominal, hospital infections</td><td><b>Cephalosporins don't cover it</b>; amoxicillin does (for <i>E. faecalis</i>). VRE resist vancomycin through D-Ala-D-Lac.</td></tr></table>
 <p class="small">Lab detail (recognise, don't memorise): strep are sub-sorted by hemolysis on blood agar. β = complete (GAS, GBS), α = partial/green (<i>S. pneumoniae</i>, viridans), γ = none (Enterococcus).</p>
 `},
-{t:"S. aureus vs Group A strep: the two skin bugs", lo:[1], y:"M", h:`
+{t:"S. aureus vs Group A strep: the two skin bugs", lo:[1], y:"H", h:`
 <p class="why">Both cause cellulitis, so exams compare them.</p><table class="tbl"><tr><th></th><th><i>S. aureus</i></th><th><i>S. pyogenes</i> (GAS)</th></tr>
 <tr><td>Gram stain / lab</td><td>GPC in <b>clusters</b>, <b>catalase +, coagulase +</b></td><td>GPC in <b>chains</b>, <b>catalase −</b>, β-hemolytic</td></tr>
-<tr><td>Skin</td><td><b>Abscess</b> (pus that needs draining), cellulitis</td><td>Cellulitis, impetigo, erysipelas, <b>necrotising fasciitis</b></td></tr>
+<tr><td>Skin</td><td><b>Abscess</b> (pus that needs draining), cellulitis</td><td>Cellulitis, impetigo, erysipelas, <span class="k"><b>necrotising fasciitis</b></span></td></tr>
 <tr><td>Invasive</td><td>Bacteremia, <b>endocarditis</b>, septic arthritis, osteomyelitis, surgical-site infection</td><td>Bacteremia, toxic shock, nec fasc</td></tr>
-<tr><td>After the infection</td><td>—</td><td>Rheumatic fever (M-protein antibodies cross-react with heart), post-strep glomerulonephritis</td></tr>
+<tr><td>After the infection</td><td>—</td><td><span class="k">Rheumatic fever (M-protein antibodies cross-react with heart), post-strep glomerulonephritis</span></td></tr>
 <tr><td>Lives in</td><td>Nostrils, armpits, groin; forms biofilms on devices</td><td>Nasopharynx</td></tr>
-<tr><td>Treat</td><td>MSSA: cefazolin / cloxacillin / cephalexin. MRSA: vancomycin (IV), TMP-SMX or doxycycline (PO)</td><td>Penicillin (no resistance)</td></tr></table>
+<tr><td>Treat</td><td>MSSA: cefazolin / cloxacillin / cephalexin. MRSA: vancomycin (IV), TMP-SMX or doxycycline (PO)</td><td><span class="k">Penicillin (no resistance)</span></td></tr></table>
 <p class="small">Virulence factors (recognise only): <i>S. aureus</i> has coagulase, clumping factor and Protein A (binds IgG the wrong way round so phagocytes can't grab it). GAS has M-protein (blocks phagocytosis) and SpyCEP (degrades chemokines).</p>
 `},
 {t:"Clostridium: four species, four diseases", lo:[1], y:"M", h:`
@@ -63,12 +63,12 @@ secs:[
 <li><b>Naked</b> viruses (<span class="k">norovirus, rotavirus</span>) are <span class="k">much harder to kill</span>. That's why norovirus spreads through wards and needs soap and water.</li>
 <li>Envelope <b>glycoproteins</b> are what the virus attaches with, and they are the <span class="k">targets of antibodies and vaccines</span> (e.g. the influenza HA).</li></ul>
 `},
-{t:"Viral genomes: Baltimore classification", lo:[2], y:"M", h:`
-<p class="why">Don't memorise all seven groups. Know the handful of viruses below, and know that mRNA is always the (+) strand.</p>
+{t:"Viral genomes: Baltimore classification", lo:[2], y:"H", h:`
+<p class="why">Don't memorise all seven groups. Know the handful of viruses below, and know that <span class="k">mRNA is always the (+) strand</span>.</p>
 <table class="tbl"><tr><th>Genome</th><th>Examples you'll see</th><th>Why it matters</th></tr>
-<tr><td>dsDNA</td><td>Herpesviruses (HSV, VZV, CMV, EBV)</td><td>Viral DNA polymerase = acyclovir target</td></tr>
+<tr><td>dsDNA</td><td><span class="k">Herpesviruses (HSV, VZV, CMV, EBV)</span></td><td>Viral DNA polymerase = acyclovir target</td></tr>
 <tr><td>(+) ssRNA</td><td>SARS-CoV-2, HCV, enteroviruses</td><td>Genome can be read directly like mRNA</td></tr>
-<tr><td>(−) ssRNA</td><td>Influenza, measles, RSV</td><td>Must bring its own RNA polymerase</td></tr>
+<tr><td>(−) ssRNA</td><td><span class="k">Influenza, measles, RSV</span></td><td>Must bring its own RNA polymerase</td></tr>
 <tr><td>dsRNA</td><td>Rotavirus</td><td>—</td></tr>
 <tr><td>Retrovirus (RNA → DNA)</td><td><b>HIV</b></td><td>Reverse transcriptase = drug target</td></tr>
 <tr><td>dsDNA-RT</td><td>Hepatitis B</td><td>—</td></tr></table>
@@ -222,7 +222,7 @@ secs:[
 <p class="why">The most common question in this lecture: "a patient has X, which precautions?"</p>
 <table class="tbl"><tr><th>Patient has</th><th>Precautions</th><th>What you wear</th></tr>
 <tr><td>MRSA, <i>C. difficile</i>, diarrhea, draining wounds</td><td><b>Contact</b></td><td>Gloves + gown</td></tr>
-<tr><td>Mumps, pertussis, meningococcal meningitis, rubella</td><td><b>Droplet</b></td><td>Mask + eye protection within 2 m</td></tr>
+<tr><td>Mumps, pertussis, meningococcal meningitis, rubella</td><td><b>Droplet</b></td><td><span class="k">Mask + eye protection within 2 m</span></td></tr>
 <tr><td>Influenza or undiagnosed respiratory illness</td><td><b>Droplet + contact</b></td><td>Gloves, gown, mask, eye protection</td></tr>
 <tr><td>COVID-19 <b>during an AGMP</b> (e.g. intubation)</td><td>Enhanced droplet/contact</td><td><b>N95</b>, face shield, gown, gloves</td></tr>
 <tr><td><span class="k">TB, measles, chickenpox</span></td><td><b>Airborne</b></td><td><b>N95</b> + negative-pressure room</td></tr></table>
@@ -253,13 +253,13 @@ secs:[
 <p class="why">You'll get a scenario and have to label it. The key is comparing the number of cases with what's <i>expected</i>.</p>
 <table class="tbl"><tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
 <tr><td><b>Sporadic</b></td><td>Occasional, irregular cases</td><td>Occasional <i>Salmonella</i></td></tr>
-<tr><td><b>Endemic</b></td><td>Always present at the usual level, even if that level is high</td><td>Seasonal influenza; <span class="k">persistently high TB on a reserve</span></td></tr>
+<tr><td><b>Endemic</b></td><td>Always present at the usual level, even if that level is high</td><td>Seasonal influenza; persistently high TB on a reserve</td></tr>
 <tr><td><b>Epidemic / outbreak</b></td><td><span class="k">More cases than expected</span> (outbreak = smaller area)</td><td>SARS (2003); a ward norovirus cluster</td></tr>
 <tr><td><b>Pandemic</b></td><td>Epidemic across countries or continents</td><td>COVID-19</td></tr></table>
 `},
 {t:"Time words & separation words", lo:[1], y:"H", h:`
-<p><b>Isolation</b> separates people who are <b>sick</b>. <b>Quarantine</b> restricts people who were <b>exposed but are well</b>, until the incubation period passes.</p>
-<p><b>Incubation period</b> = exposure → symptoms. <b>Period of communicability</b> = the time someone can spread it (for COVID: 48 h before symptoms to 10 days after).</p>
+<p><span class="k"><b>Isolation</b> separates people who are <b>sick</b>. <b>Quarantine</b> restricts people who were <b>exposed but are well</b></span>, until the incubation period passes.</p>
+<p><span class="k"><b>Incubation period</b> = exposure → symptoms</span>. <b>Period of communicability</b> = the time someone can spread it (for COVID: 48 h before symptoms to 10 days after).</p>
 `},
 {t:"Epidemic curves", lo:[1,2], y:"H", h:`
 <p class="why">Questions show a curve and ask which kind of outbreak it is. Look at the shape.</p>
@@ -269,14 +269,14 @@ secs:[
 <tr><td>Irregular spikes</td><td>Intermittent common source</td><td><i>Legionella</i> from a cooling tower</td></tr>
 <tr><td>Rising successive waves over several incubation periods</td><td><span class="k">Propagated</span> (person to person)</td><td>London hepatitis A outbreak 2018–19</td></tr></table>
 `},
-{t:"10 steps of outbreak management", lo:[2], y:"M", h:`
+{t:"10 steps of outbreak management", lo:[2], y:"H", h:`
 <p class="why">Know the order loosely, and know what a case definition and a line list are.</p>
 <p class="flow">Verify the outbreak → confirm the diagnosis → assemble the team → define and find cases → describe by person, place, time → generate hypotheses → test them → control and prevent → communicate → debrief</p>
-<ul><li><b>Case definition</b> = the clinical and lab criteria that make someone count as a case.</li>
-<li><b>Line list</b> = running table of cases, updated daily. It shows whether the outbreak is under control.</li></ul>
+<ul><li><span class="k"><b>Case definition</b> = the clinical and lab criteria that make someone count as a case.</span></li>
+<li><span class="k"><b>Line list</b> = running table of cases, updated daily.</span> It shows whether the outbreak is under control.</li></ul>
 `},
 {t:"Reporting & public-health control", lo:[3,4], y:"M", h:`
-<p>Diseases the <b>law requires</b> clinicians and labs to report to public health (e.g. hepatitis A, measles, TB). Reporting allows contact tracing and gives the Medical Officer of Health legal authority to act.</p>
+<p><span class="k">Diseases the <b>law requires</b> clinicians and labs to report to public health</span> (e.g. hepatitis A, measles, TB). Reporting allows contact tracing and gives the Medical Officer of Health legal authority to act.</p>
 
 <p>Tools: isolation and quarantine, enhanced precautions, cleaning, prophylaxis for exposed people, vector control. Epidemics happen when the agent becomes more abundant or virulent, enters a new setting, spreads more easily, or the population becomes more susceptible.</p>
 `},
@@ -307,7 +307,7 @@ secs:[
 <tr><td>Fungi</td><td>Calcofluor white / KOH</td></tr>
 <tr><td>Malaria</td><td><span class="k">Thick and thin blood smears</span> (Giemsa)</td></tr></table>
 `},
-{t:"Culture vs PCR vs serology", lo:[3,4,5,6], y:"M", h:`
+{t:"Culture vs PCR vs serology", lo:[3,4,5,6], y:"H", h:`
 <p class="why">Pick the test by the question: what is it and what kills it (culture), is it there fast (PCR), has the patient met it (serology). Direct tests find the bug; serology finds the patient's antibodies.</p>
 <table class="tbl"><tr><th></th><th>Culture</th><th>Serology</th><th>PCR</th></tr>
 <tr><td>Detects</td><td>Living bug</td><td>Your antibodies</td><td>Bug DNA/RNA</td></tr>
@@ -320,11 +320,11 @@ secs:[
 <p class="small">Media types (selective, differential, enrichment) and incubation conditions: recognise only.</p>
 
 <div class="cmp"><div><h5>Use PCR when</h5><ul><li>The bug is slow or hard to grow</li><li>You need it fast</li><li>Antibiotics already given (detects dead organisms)</li><li>You need a viral load</li></ul></div>
-<div><h5>Limits</h5><ul><li>Only finds what it's designed to look for</li><li><b>No isolate, so no susceptibilities</b></li><li>A positive result can come from dead organisms</li></ul></div></div>
+<div><h5>Limits</h5><ul><li>Only finds what it's designed to look for</li><li><span class="k"><b>No isolate, so no susceptibilities</b></span></li><li>A positive result can come from dead organisms</li></ul></div></div>
 `},
 {t:"Serology & antigen detection", lo:[6], y:"H", h:`<p>IgM rises first (acute); IgG comes later and stays (past infection or immunity). The full IgM/IgG table is in <i>Interpreting Micro Test Results</i>.</p>
 <p>If you only have IgG: take <b>acute and convalescent sera</b> 2–4 weeks apart. A <span class="k">fourfold rise</span> = recent infection. Too early → false negative; cross-reacting antibodies → false positive.</p>
-<p><b>Antigen tests</b> (ELISA, rapid antigen) detect parts of the bug, e.g. malaria rapid antigen, <i>C. diff</i> GDH.</p>
+<p><span class="k"><b>Antigen tests</b> (ELISA, rapid antigen)</span> detect parts of the bug, e.g. malaria rapid antigen, <i>C. diff</i> GDH.</p>
 `}
 ],
 rr:["Collect from the infection site, enough volume, BEFORE antibiotics, labelled with 2 identifiers, delivered ASAP.","Rejected: unlabelled/mislabelled, too little, wrong medium/swab, wrong temp/time, leaking.","Direct = microscopy, culture, PCR, antigen. Indirect = serology.","Only culture gives susceptibility and proves a living organism.","PCR: fast, detects dead or unculturable organisms, quantifies — but only finds targeted organisms and gives no isolate.","Serology: fourfold rise between acute & convalescent sera; cross-reactions cause false positives."],
@@ -344,7 +344,7 @@ secs:[
 `},
 {t:"Gram stain: the extra clues", lo:[1], y:"H", h:`
 <p>The full stain → bug table is in <i>Classifying Microbes</i>. This lecture adds three clues:</p>
-<ul><li><b>Lancet-shaped Gram-positive pairs</b> = <i>S. pneumoniae</i></li><li><b>Budding yeast</b> = <i>Candida</i></li><li><b>Lots of squamous epithelial cells</b> = saliva, a poor specimen → the lab rejects it</li></ul>
+<ul><li><span class="k"><b>Lancet-shaped Gram-positive pairs</b> = <i>S. pneumoniae</i></span></li><li><b>Budding yeast</b> = <i>Candida</i></li><li><b>Lots of squamous epithelial cells</b> = saliva, a poor specimen → the lab rejects it</li></ul>
 `},
 {t:"Blood cultures: pathogen or contaminant?", lo:[2], y:"H", h:`
 <p class="why">Classic question: one bottle grows skin flora. Do you treat?</p><p>Collection: <span class="k">volume matters most</span>, take ≥2 sets from separate venipunctures, disinfect the skin, draw before antibiotics. Never send a catheter tip without a peripheral blood culture.</p>
@@ -379,17 +379,17 @@ secs:[
 {t:"Gastroenteritis", lo:[7], y:"H", h:`
 <p class="why">Most diarrhea needs no test and no antibiotics. Test when it's bloody, severe, prolonged, or follows antibiotics.</p>
 <table class="tbl"><tr><th>Scenario</th><th>Do</th></tr>
-<tr><td>Mild watery diarrhea, incl. traveller's</td><td><span class="k">Supportive care (fluids)</span></td></tr>
+<tr><td>Mild watery diarrhea, incl. traveller's</td><td>Supportive care (fluids)</td></tr>
 <tr><td>Diarrhea after antibiotics or in hospital</td><td><i>C. difficile</i>: GDH antigen + toxin</td></tr>
 <tr><td>Bloody or severe</td><td>Stool culture (<i>Salmonella</i>, <i>Shigella</i>, <i>Campylobacter</i>, <i>E. coli</i> O157)</td></tr>
 <tr><td>Outbreak, vomiting</td><td>Viral PCR (norovirus)</td></tr>
 <tr><td>Prolonged, travel</td><td>Ova and parasites (<i>Giardia</i>)</td></tr></table>
 `},
 {t:"Susceptibility: S, I, R", lo:[8], y:"H", h:`
-<p><b>MIC</b> = the lowest drug concentration that stops growth. <b>Breakpoint</b> = the MIC (or zone size) cut-off used to call the result S, I or R.</p>
+<p><span class="k"><b>MIC</b> = the lowest drug concentration that stops growth</span>. <span class="k"><b>Breakpoint</b> = the MIC (or zone size) cut-off used to call the result S, I or R</span>.</p>
 <table class="tbl"><tr><th>Result</th><th>What to do</th></tr>
 <tr><td><b>Susceptible</b></td><td>Normal dosing works</td></tr>
-<tr><td><b>Intermediate</b></td><td>May work at higher doses or where the drug concentrates (e.g. urine)</td></tr>
+<tr><td><b>Intermediate</b></td><td><span class="k">May work at higher doses or where the drug concentrates (e.g. urine)</span></td></tr>
 <tr><td><b>Resistant</b></td><td>Don't use</td></tr></table>
 <div class="mn">MIC: <b>lower = more susceptible</b>. Disk diffusion: <b>bigger zone = more susceptible</b>.</div>
 `},
@@ -424,7 +424,7 @@ secs:[
 <tr><td><b>Urgent</b></td><td>Septic shock, meningitis, febrile neutropenia</td><td><span class="k">Treat immediately</span>, at the same time as cultures</td></tr>
 <tr><td><b>Subacute and stable</b></td><td>Osteomyelitis, discitis, subacute endocarditis</td><td><span class="k">Get cultures/biopsy first</span>, then treat</td></tr>
 <tr><td><b>Mild, healthy patient</b></td><td>Probably viral infection</td><td>Hold off unless you're confident it's bacterial</td></tr></table>
-<p>Also weigh: allergy, pregnancy (<b>β-lactams are safest</b>), kidney/liver function, whether the drug reaches the site (CSF, bone), interactions.</p>
+<p>Also weigh: allergy, pregnancy (<span class="k"><b>β-lactams are safest</b></span>), kidney/liver function, whether the drug reaches the site (CSF, bone), interactions.</p>
 `},
 {t:"Empiric choices that get asked", lo:[4], y:"H", h:`
 <p class="why">This table was bolded on last year's exam, and the QBank keeps testing it. Know the first-line drug for each row.</p>
@@ -459,9 +459,9 @@ secs:[
 <tr><td>Meropenem</td><td><b>Broadest</b>: + <i>Pseudomonas</i> + anaerobes</td><td>Not MRSA. <b>Reserve</b> for serious or resistant infections</td></tr></table>
 <p class="small">Ertapenem lacks <i>Pseudomonas</i>; aztreonam is GN-only. Neither is a priority.</p>
 `},
-{t:"Spectrum, de-escalation & combinations", lo:[1,5], y:"M", h:`
+{t:"Spectrum, de-escalation & combinations", lo:[1,5], y:"H", h:`
 <ul><li>Start <b>broad</b> when the patient is sick and the bug is unknown, then <b>de-escalate</b> to the narrowest drug once cultures are back (e.g. MSSA → cefazolin/cloxacillin).</li>
-<li><b>Bactericidal</b> drugs kill (β-lactams, aminoglycosides, FQs). <b>Bacteriostatic</b> drugs stop growth (macrolides, clindamycin, tetracyclines).</li>
+<li><span class="k"><b>Bactericidal</b> drugs kill (β-lactams, aminoglycosides, FQs)</span>. <span class="k"><b>Bacteriostatic</b> drugs stop growth (macrolides, clindamycin, tetracyclines)</span>.</li>
 <li>Combinations prevent resistance or widen coverage. Example: TB is treated with RIPE (rifampin, isoniazid, pyrazinamide, ethambutol).</li>
 <li>Overuse → resistance, side effects, <span class="k"><i>C. difficile</i></span>.</li></ul>
 `},
@@ -490,7 +490,7 @@ secs:[
 rr:["No antibiotics for colds, flu, COVID, viral pharyngitis, most bronchitis. Yes for strep pharyngitis.","Sick + unknown bug → broad empiric now. Stable subacute (osteo, discitis, subacute IE) → culture first.","De-escalate to the narrowest effective drug once cultures return.","β-lactams bind PBPs → block cross-linking. Doxy/aminoglycosides 30S; macrolides/clinda 50S; FQ DNA gyrase; TMP-SMX folate; metronidazole DNA damage.","Anti-Pseudomonal: pip-tazo, ceftazidime, mero/imipenem, aztreonam. NOT ceftriaxone, NOT ertapenem.","Cloxacillin/cefazolin = MSSA. Aztreonam = aerobic GN only.","ESBL (E. coli/Klebsiella) destroys 3rd-gen cephalosporins; plasmid-borne. MRSA = altered PBP.","Aminoglycoside = nephro + ototoxic. FQ = tendon, QT, CNS. TMP-SMX = SJS, ↑K. β-lactam = AIN, seizures."],
 cards:[["4 principles of anti-infective therapy?","Confirm indication; choose empiric drug; right dose/route/duration; reassess & de-escalate."],["When should cultures be taken before antibiotics in a stable patient?","Subacute infections — osteomyelitis, discitis, subacute endocarditis."],["What is de-escalation?","Switching to the narrowest effective antibiotic once culture/susceptibility results return."],["Mechanism of β-lactams?","Bind penicillin-binding proteins → inhibit transpeptidase → prevent peptidoglycan cross-linking."],["Mechanism of doxycycline?","Binds 30S ribosomal subunit, blocking aminoacyl-tRNA attachment."],["Which classes bind the 50S subunit?","Macrolides and clindamycin."],["Fluoroquinolone target?","DNA gyrase (DNA synthesis)."],["Drug for MSSA (narrow)?","Cloxacillin (or cefazolin)."],["Does ceftriaxone cover Pseudomonas?","No. Ceftazidime does."],["Does ertapenem cover Pseudomonas?","No (meropenem/imipenem do)."],["Aztreonam spectrum?","Aerobic Gram-negatives only (incl. some Pseudomonas); no GP or anaerobes."],["4 antipseudomonal β-lactam options?","Piperacillin-tazobactam, ceftazidime, meropenem/imipenem, aztreonam."],["What is ESBL and which bugs?","Plasmid-encoded β-lactamases (mainly E. coli, Klebsiella) inactivating 3rd-gen cephalosporins."],["Aminoglycoside toxicities?","Nephrotoxicity and ototoxicity."],["Fluoroquinolone toxicities?","Tendinopathy/rupture, QT prolongation, CNS effects."],["TMP-SMX toxicities?","Rash, SJS, hyperkalemia, ↑ creatinine."],["β-lactam toxicities?","Rash/allergy, interstitial nephritis, neutropenia, seizures at high levels."],["Standard initial 4-drug TB regimen?","Isoniazid, rifampin, pyrazinamide, ethambutol."]]},
 
-{id:"w13-afav", title:"Antifungals & Antivirals", who:"Dr. Mahshid Mohammadi", y:2, mins:3,
+{id:"w13-afav", title:"Antifungals & Antivirals", who:"Dr. Mahshid Mohammadi", y:3, mins:3,
 big:"Antifungals hit what humans lack: ergosterol (azoles, polyenes, terbinafine) and β-glucan (echinocandins). Antivirals hit viral enzymes: DNA polymerase (acyclovir) and neuraminidase (oseltamivir).",
 los:["Describe the targets of antifungal and antiviral therapy","Recognise common agents and their main clinical uses","Explain mechanisms and important adverse effects","Relate fungal and viral biology to drug targets","Apply principles to common cases"],
 secs:[

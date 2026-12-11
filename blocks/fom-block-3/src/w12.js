@@ -107,7 +107,7 @@ cards:[["In adults, which lymph nodes are normally palpable?","Inguinal nodes on
 big:"Locate the mass (anterior, middle or posterior), use age and speed of onset to rank the 5 Ts, look for compression (SVC, airway), then get tissue the least invasive way.",
 los:["List the differential diagnosis for an anterior mediastinal mass","List and interpret critical history and physical examination findings in a patient with a mediastinal mass","List and interpret relevant laboratory and imaging investigations, and the indication for a biopsy","Explain the possible complications of a large mediastinal mass","Construct an effective initial management plan"],
 secs:[
-{t:"Compartments and what lives in them", lo:[1], y:"M", h:`
+{t:"Compartments and what lives in them", lo:[1], y:"H", h:`
 <p class="why">The compartment gives you the differential, because each one holds different organs.</p>
 <p>The mediastinum is the space between the lungs: thoracic inlet above, diaphragm below, sternum in front, spine behind, pleura on each side. On CT it splits into three compartments (ITMIG model: prevascular, visceral, paravertebral).</p>
 <table class="tbl"><tr><th>Compartment</th><th>Contents</th></tr>
@@ -176,7 +176,7 @@ cards:[["Contents of the anterior mediastinum?","Thymus, lymph nodes, internal t
 big:"Lymphomas are sorted by cell type, maturity, size and pattern; Hodgkin is the odd one out (few malignant cells in a sea of inflammation, invisible to flow), and the right tissue sample plus IHC, flow and FISH pins down the subtype.",
 los:["Understand the concept of classifying lymphomas into different categories","Summarize the major differences between Hodgkin and non-Hodgkin lymphomas","Compare and contrast the three procedures used to sample a lymph node","Discuss the advantages and disadvantages of the lab tests used to diagnose lymphoma"],
 secs:[
-{t:"How lymphomas are classified", lo:[1], y:"M", h:`
+{t:"How lymphomas are classified", lo:[1], y:"H", h:`
 <p class="why">Every lymphoma name is shorthand for these features, so learn the axes, not the list.</p>
 <p>First split: <b>Hodgkin</b> vs <b>non-Hodgkin</b>. There are <span class="k">&gt;50 subtypes of NHL</span>, sorted by:</p>
 <table class="tbl"><tr><th>Axis</th><th>Options</th></tr>
@@ -186,7 +186,7 @@ secs:[
 <tr><td>Architecture</td><td><b>Follicular</b> (nodules) vs <b>diffuse</b> (sheets)</td></tr>
 <tr><td>Cell of origin</td><td>Germinal (follicle) centre, mantle zone, marginal zone</td></tr>
 <tr><td>Behaviour</td><td>Indolent, aggressive, very aggressive</td></tr>
-<tr><td>Cytogenetics</td><td>t(8;14), t(11;14), t(14;18)</td></tr></table>
+<tr><td>Cytogenetics</td><td><span class="k">t(8;14), t(11;14), t(14;18)</span></td></tr></table>
 <p class="small">Standard pairings (not spelled out on the slide): t(8;14) = Burkitt (<i>MYC</i>), t(11;14) = mantle cell (cyclin D1), t(14;18) = follicular (<i>BCL2</i>).</p>
 `},
 {t:"Hodgkin lymphoma: Reed-Sternberg cells and the subtypes", lo:[1,2], y:"H", h:`
@@ -203,12 +203,12 @@ secs:[
 <tr><td>Behaviour</td><td>Curable</td><td>Indolent, excellent prognosis, mostly early stage without B symptoms; rarely transforms to large B-cell lymphoma</td></tr></table>
 <p><b>Classical HL subtypes:</b> <span class="k">nodular sclerosis</span> (~70% of all HL: younger adults, <b>mediastinal mass</b>, mostly stage I–II, excellent prognosis; collagen bands divide the node into nodules), mixed cellularity, lymphocyte rich, lymphocyte depleted.</p>
 `},
-{t:"Three NHLs to know", lo:[1], y:"M", h:`
+{t:"Three NHLs to know", lo:[1], y:"H", h:`
 <table class="tbl"><tr><th>Lymphoma</th><th>Key facts</th></tr>
 <tr><td><b>Diffuse large B-cell (DLBCL)</b></td><td><span class="k">Most common NHL (~50%)</span>; <b>aggressive</b>; elderly but also children; nodal or extranodal. Painless, rapidly enlarging mass, often B symptoms; 25% present stage I–II. <span class="k">Rapidly fatal if untreated</span>. Histology: architecture lost, large nuclei with nucleoli, many mitoses, necrosis. Germinal centre B-cell-like (GCB) type has a better prognosis than activated B-cell-like (ABC)</td></tr>
 <tr><td><b>Small lymphocytic lymphoma / CLL</b></td><td>Same disease: SLL in nodes, CLL when in blood. 3–4% of adult lymphomas, 30% of leukemias. B-cell, older adults, nodes + marrow + spleen; <b>indolent</b>. Smudge cells on the smear</td></tr>
 <tr><td><b>Follicular lymphoma</b></td><td>Indolent; follicular pattern of small cells; CD10+ (see the table below and Approach to Lymphoma)</td></tr>
-<tr><td><b>Burkitt lymphoma</b></td><td>Very aggressive; "<b>starry sky</b>"; Ki-67 ~100%; <i>MYC</i> rearranged</td></tr></table>
+<tr><td><b>Burkitt lymphoma</b></td><td>Very aggressive; "<span class="k"><b>starry sky</b></span>"; Ki-67 ~100%; <i>MYC</i> rearranged</td></tr></table>
 `},
 {t:"HL vs NHL: the big comparison", lo:[2], y:"H", h:`
 <p class="why">Objective 2, and the most testable table in the lecture.</p>
@@ -227,7 +227,7 @@ secs:[
 <table class="tbl"><tr><th></th><th>Fine needle aspiration (FNA)</th><th>Core needle biopsy</th><th>Excisional biopsy</th></tr>
 <tr><td>Pros</td><td>Easy, no surgeon or OR, least invasive, cheapest, minimal prep, low complication risk, fast</td><td>Middle ground; done by radiologists; good with a 16–18 gauge needle plus flow cytometry</td><td><span class="k">Always representative</span>; shows architecture and cell size; detects transformation and focal disease; plenty of tissue for every test</td></tr>
 <tr><td>Cons</td><td>False negatives; too little for flow/cytogenetics/molecular; <span class="k">no architecture → can't subclassify</span>; misses transformation or composite lymphoma; can't separate benign from low-grade without flow</td><td>Limited to the tissue sampled; <span class="k">may be too small</span> for cytogenetics and molecular tests</td><td>Needs a surgeon, maybe OR and a bed; expensive; not for very sick patients; complications; impossible in some critical locations</td></tr></table>
-<p>Clinical rule (Approach to Lymphoma): <span class="k">excisional &gt; core &gt;&gt;&gt; needle</span>.</p>
+<p>Clinical rule (Approach to Lymphoma): excisional &gt; core &gt;&gt;&gt; needle.</p>
 `},
 {t:"Lab tests: IHC, flow and FISH", lo:[4], y:"H", h:`
 <p class="why">Each test answers a different question. Know what each can and can't do.</p>
@@ -370,10 +370,10 @@ secs:[
 <p class="flow">Normal plasma cell → (genetic hits) → abnormal plasma cell → MGUS → smoldering myeloma → active myeloma → plasma cell leukemia</p>
 <p><span class="k">All myeloma passes through MGUS, but not all MGUS becomes myeloma.</span></p>
 <table class="tbl"><tr><th></th><th>MGUS</th><th>Smoldering myeloma</th><th>Overt myeloma</th><th>Plasma cell leukemia</th></tr>
-<tr><td>Symptoms / CRAB</td><td>None</td><td>None</td><td><span class="k">Yes</span></td><td>Yes</td></tr>
+<tr><td>Symptoms / CRAB</td><td>None</td><td>None</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Marrow plasma cells</td><td><span class="k">&lt;10%</span></td><td><span class="k">≥10%</span></td><td>≥10%</td><td>Plasma cells in blood (20%)</td></tr>
 <tr><td>Risk of progression</td><td>~1%/year (0.5–2%)</td><td>10–20%/year (5–25%)</td><td>—</td><td>—</td></tr>
-<tr><td>Management</td><td><span class="k">Monitor 1–2 times a year</span></td><td>Close follow-up every 3–6 months</td><td><span class="k">Therapy</span></td><td>High-dose combination chemo; emergency</td></tr></table>
+<tr><td>Management</td><td><span class="k">Monitor 1–2 times a year</span></td><td>Close follow-up every 3–6 months</td><td>Therapy</td><td>High-dose combination chemo; emergency</td></tr></table>
 <p class="small">The progression rates differ between slides (MGUS 0.5–2%/yr vs 1%/yr; smoldering 5–25%/yr vs 10–20%/yr); the ranges in brackets are from the earlier slides. Current IMWG criteria define plasma cell leukemia at ≥5% circulating plasma cells; the slide uses 20%.</p>
 <table class="tbl"><tr><th>Other dyscrasia</th><th>Key point</th></tr>
 <tr><td><b>Plasmacytoma</b></td><td>A "solid" plasma cell tumour. <span class="k">Solitary = good prognosis</span>; multiple = end-stage disease</td></tr>
@@ -417,7 +417,7 @@ secs:[
 <li>Flow cytometry (myeloma markers on plasma cells)</li>
 <li>Cytogenetics / FISH (risk mutations)</li>
 <li>Pathology (plasma cell infiltrate, amyloid)</li>
-<li>Skeletal survey, CT, PET/CT or MRI for lytic lesions</li></ul></div></div>
+<li><span class="k">Skeletal survey</span>, CT, PET/CT or MRI for lytic lesions</li></ul></div></div>
 <p><b>Protein electrophoresis</b> separates serum proteins by charge. Normal antibodies make a broad gamma hump; a clone makes a narrow <b>M-spike</b> in the gamma region. Immunofixation then names it (e.g. IgG kappa).</p>
 <table class="tbl"><tr><th></th><th>Example 1</th><th>Example 2</th></tr>
 <tr><td>Patient</td><td>75M, well</td><td>75M, dyspnea, fatigue, new back pain</td></tr>
@@ -513,7 +513,7 @@ secs:[
 <p><b>Daratumumab</b> kills myeloma cells by complement, antibody-dependent phagocytosis, ADCC and apoptosis. It also kills CD38+ immune-suppressing cells (Tregs, myeloid-derived suppressor cells) and lowers adenosine in the tumour, which relieves local immune anergy.</p>
 <p>Quiz answer: the diseases that benefit from monoclonal antibodies are <b>multiple myeloma, B-cell lymphoma and CLL</b>.</p>
 `},
-{t:"Checkpoint inhibitors and CAR-T", lo:[4], y:"M", h:`
+{t:"Checkpoint inhibitors and CAR-T", lo:[4], y:"H", h:`
 <p><b>Immune checkpoint inhibitors.</b> When <b>PD-1</b> on a T cell binds <b>PD-L1</b> on a tumour cell, the T cell switches off and the cancer escapes. <span class="k">Pembrolizumab and nivolumab</span> block PD-1, which "takes the brakes off" the immune system. Used in melanoma, lung cancer and <b>Hodgkin lymphoma with few options left</b>.</p>
 <p><b>Toxicities are immune attacks on normal organs</b> (&lt;5% of patients): colitis, pneumonitis, rash, hepatitis, hypophysitis, nephritis, thyroiditis, diabetes.</p>
 <p><b>CAR-T cells.</b> The patient's own T cells are engineered to carry a receptor that recognises a B-cell antigen, then re-infused. <b>Tisagenlecleucel</b>: first approved for relapsed pediatric ALL (under age 26), then relapsed DLBCL after ≥2 lines of therapy. <b>Axicabtagene ciloleucel</b> also approved. About <b>$500,000 per person</b>; saves about half of patients who previously would have died.</p>
@@ -529,8 +529,8 @@ secs:[
 <tr><td><b>FLT3 inhibitors</b></td><td>FLT3</td><td><span class="k">AML</span> (improve survival)</td><td>—</td></tr>
 <tr><td><b>Bortezomib</b> (proteasome inhibitor)</td><td>Proteasome</td><td><span class="k">Multiple myeloma</span> (one of two staples)</td><td>—</td></tr>
 <tr><td><b>Lenalidomide</b> (immunomodulatory drug)</td><td>Immune modulation</td><td>Multiple myeloma</td><td>—</td></tr>
-<tr><td><b>ATRA</b> (all-trans retinoic acid)</td><td><span class="k">PML-RARα</span> from t(15;17)</td><td><span class="k">Acute promyelocytic leukemia</span></td><td>—</td></tr></table>
-<p><b>CML logic:</b> t(9;22) fuses <i>BCR</i> and <i>ABL</i>; the BCR-ABL tyrosine kinase is <b>always on</b> (constitutively active) and drives division. Imatinib blocks it: <span class="k">89% 5-year survival</span>, replacing bone marrow transplant as standard care in the early 2000s.</p>
+<tr><td><b>ATRA</b> (all-trans retinoic acid)</td><td><span class="k">PML-RARα</span> from t(15;17)</td><td>Acute promyelocytic leukemia</td><td>—</td></tr></table>
+<p><b>CML logic:</b> t(9;22) fuses <i>BCR</i> and <i>ABL</i>; the BCR-ABL tyrosine kinase is <b>always on</b> (constitutively active) and drives division. Imatinib blocks it: 89% 5-year survival, replacing bone marrow transplant as standard care in the early 2000s.</p>
 <p><b>APL logic:</b> PML-RARα arrests myeloid maturation at the promyelocyte. ATRA releases the block so the cells mature into granulocytes.</p>
 <p class="small">The imatinib toxicity slide also lists pneumonia and encephalitis. Drug names for the BTK and FLT3 inhibitors (e.g. ibrutinib, midostaurin) aren't on the slides.</p>
 `}
@@ -542,7 +542,7 @@ cards:[["Role of surgery in lymphoma?","Diagnosis (biopsy) only."],["Three toxic
 big:"Radiation breaks DNA; splitting the dose into daily fractions lets normal tissue repair between doses while tumour cells don't, which is why it cures (and palliates) so well, but in young Hodgkin survivors the price is late heart disease and second cancers.",
 los:["Describe how radiation causes cellular damage","Explain fractionation and its effect on therapeutic efficacy, and list the 4 Rs","Appreciate the role of radiation in curative and palliative cancer therapy","Appreciate the role of radiation in Hodgkin lymphoma and the risk of late toxicities"],
 secs:[
-{t:"What radiation therapy is", lo:[1,3], y:"M", h:`
+{t:"What radiation therapy is", lo:[1,3], y:"H", h:`
 <p class="why">Up to 60% of cancer patients get radiation at some point.</p>
 <p>Radiation therapy uses <b>ionizing radiation</b> to treat tumours.</p>
 <ul><li><b>External beam (EBRT)</b>: X-ray (photon) or electron beams from outside. <span class="k">Most EBRT uses photons from a linear accelerator</span> (electrons hit a target and make X-rays).</li>
@@ -612,7 +612,7 @@ secs:[
 <tr><td><b>Late</b></td><td><span class="k">Hypothyroidism</span> (subclinical in 50%; replace thyroid hormone); herpes zoster (10%, in the field); infertility if gonads in the field; coronary artery disease, lung fibrosis, carotid stenosis; <span class="k">second malignancies</span></td></tr></table>
 <p><b>Second cancers</b> are linked to large fields, doses &gt;40 Gy and older techniques: mostly solid tumours (breast, lung), occasionally lymphoma, rarely AML. In a Dutch study of 3905 long-term HL survivors, second cancer incidence was <span class="k">4.6 times the general population</span>, with a 48.5% cumulative risk at 40 years. Women at 30 years: breast cancer 16.6%, lung cancer 8.3%. Smaller fields than the old "mantle" field reduced breast cancer but not lung cancer.</p>
 `},
-{t:"Modern delivery and the team", lo:[3], y:"L", h:`
+{t:"Modern delivery and the team", lo:[3], y:"M", h:`
 <ul><li><b>IMRT</b> (intensity-modulated RT) and image guidance "dose paint" the target while sparing normal tissue, to maximise the therapeutic ratio.</li>
 <li><b>SABR / radiosurgery</b>: very high doses in 1–5 treatments (Gamma Knife, CyberKnife).</li>
 <li><b>Brachytherapy</b>: low dose rate permanent implants (e.g. iodine seeds for prostate, half-life 60 days) or high dose rate temporary implants delivered over minutes.</li></ul>
