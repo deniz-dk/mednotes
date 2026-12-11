@@ -4,7 +4,7 @@ n:10, title:"Hemostasis, Bleeding & Clots",
 blurb:"How a clot forms and dissolves, how to work up and treat the bleeding patient, how to diagnose and treat a clot, and how to read the trials behind it.",
 groups:[
 {name:"1 · How blood clots", lectures:[
-{id:"w10-hemostasis", title:"Introduction to Hemostasis and Platelet Function", who:"Dr. Alejandro Lazo-Langner", y:2, mins:11,
+{id:"w10-hemostasis", title:"Introduction to Hemostasis and Platelet Function", who:"Dr. Alejandro Lazo-Langner", y:3, mins:11,
 big:"Hemostasis is a balance: platelets plug the hole (primary), coagulation factors build a fibrin mesh on top (secondary), natural anticoagulants keep it local, and plasmin removes it. Every bleeding or clotting disorder, and every antithrombotic drug, pushes on one part of that balance.",
 los:["Identify the changes in the hemostatic system that may lead to hemorrhagic complications","Identify the changes in the hemostatic system that may lead to thrombotic complications","Describe the mechanism of action of anticoagulant and thrombolytic drugs","Compare and contrast the intrinsic and extrinsic pathways in the classic coagulation cascade","Describe the structure of platelets","List the physiologic steps and key regulators of platelet activation","Describe the physiological targets of antiplatelet agents","List and describe defects in platelet function leading to hemorrhagic disorders","Summarize the management of patients with disorders of platelet function"],
 secs:[
@@ -64,7 +64,7 @@ secs:[
 <tr><td>Factors</td><td><span class="k">VII</span></td><td><span class="k">XII, XI, IX, VIII</span></td></tr>
 <tr><td>Its "Xase" (activates X)</td><td>Extrinsic Xase = TF + VIIa</td><td>Intrinsic Xase = IXa + VIIIa</td></tr>
 <tr><td>Lab test</td><td>PT / INR</td><td>aPTT</td></tr></table>
-<p><b>Common pathway</b>: both Xases make <b>Xa</b>. Xa + Va (+ Ca, PL) = the <b>prothrombinase</b> complex, which turns prothrombin (II) into thrombin (IIa). Thrombin cuts fibrinogen (I) into fibrin monomers, and <b>XIIIa</b> cross-links them into a stable fibrin polymer.</p>
+<p><b>Common pathway</b>: both Xases make <b>Xa</b>. Xa + Va (+ Ca, PL) = the <b>prothrombinase</b> complex, which turns prothrombin (II) into thrombin (IIa). Thrombin cuts fibrinogen (I) into fibrin monomers, and <span class="k"><b>XIIIa</b> cross-links them into a stable fibrin polymer</span>.</p>
 <p class="flow">X → Xa (+Va) → prothrombin → thrombin → fibrinogen → fibrin → (XIIIa) cross-linked fibrin</p>
 <p><b>The cascade isn't really a cascade.</b> In the body, TF–VIIa makes a small burst of thrombin (initiation). That thrombin activates V, VIII, XI and platelets (amplification), and the big thrombin burst then comes from the intrinsic Xase on the platelet surface (propagation). That's <b>why hemophiliacs bleed</b> even though their extrinsic pathway is intact: TF–VIIa is quickly shut off by TFPI, so sustained thrombin generation depends on IXa/VIIIa.</p>
 `},
@@ -119,7 +119,7 @@ secs:[
 {t:"Blood bank tests and informed consent", lo:[5,6], y:"H", h:`
 <p class="why">Three tests and a signature stand between the order and the bag. You'll be asked to define each one.</p>
 <table class="tbl"><tr><th>Test</th><th>What it does</th></tr>
-<tr><td><b>Blood group</b></td><td>Determines the patient's <b>ABO</b> and <b>RhD</b> type, to choose the donor group. Group O RhD-negative red cells are the "universal donor".</td></tr>
+<tr><td><b>Blood group</b></td><td>Determines the patient's <b>ABO</b> and <b>RhD</b> type, to choose the donor group. <span class="k">Group O RhD-negative red cells are the "universal donor"</span>.</td></tr>
 <tr><td><b>Antibody screen</b></td><td>Looks for antibodies in the patient's plasma against red cell antigens (formed after <b>transfusion or pregnancy</b>). They can cause acute or delayed hemolysis, so units must be matched to them.</td></tr>
 <tr><td><b>Crossmatch</b></td><td>Recipient–donor compatibility test: makes sure the <span class="k">patient's plasma doesn't agglutinate the donor red cells</span>.</td></tr></table>
 <p><b>Informed consent</b> before any transfusion: <span class="k">written</span>, after explaining the <span class="k">alternatives, risks and benefits</span>, from a <b>capable</b> patient (understands the reason, alternatives, risks and benefits, and appreciates the consequences of their decision), and <b>documented</b>.</p>
@@ -195,7 +195,7 @@ secs:[
 <li>Menstrual history: pad changes more often than every 2 h on heavy days, large clots, flooding</li>
 <li>Type (mucosal?), provoked vs spontaneous, <b>delayed bleeding (&gt;20 min after the injury)</b></li>
 <li>Family history and inheritance pattern; comorbidities (renal failure, DIC, vitamin K deficiency); medications (antiplatelets, anticoagulants)</li></ul>
-<p><b>Bleeding assessment tools (BATs)</b> such as the <span class="k">ISTH-BAT</span> score symptoms to improve diagnostic accuracy, describe severity and help communication. A <span class="k">normal bleeding score essentially rules out a mild bleeding disorder</span> (sensitivity and negative predictive value ≈99%). ISTH-BAT normal is <b>&lt;6</b>.</p>
+<p><b>Bleeding assessment tools (BATs)</b> such as the <span class="k">ISTH-BAT</span> (and the condensed MCMDM-1 VWD questionnaire) score symptoms to improve diagnostic accuracy, describe severity and help communication. A <span class="k">normal bleeding score essentially rules out a mild bleeding disorder</span> (sensitivity and negative predictive value ≈99%). ISTH-BAT normal is <b>&lt;6</b>.</p>
 <p class="small">Limitations: they don't describe severe disorders well, can't capture change over time, usually need an expert to administer, and were mostly studied in English.</p>
 <div class="case">32-year-old woman before hernia surgery: menorrhagia, post-partum bleed, bleeding after a dental extraction needing sutures, lifelong epistaxis affecting daily life, minor wounds bleeding &gt;20 min. ISTH-BAT = 8 → abnormal; investigate before surgery.</div>
 <p>At first presentation <b>as adults</b>, the likely causes are: mild–moderate congenital disorders (VWD, hemophilia, platelet disorders), congenital deficiencies whose lab results don't match the bleeding (FVII, FXI), and <b>acquired</b> disorders (acquired hemophilia A, acquired VWD, acquired platelet disorders).</p>
@@ -206,7 +206,7 @@ secs:[
 <tr><td>Site</td><td><span class="k">Mucocutaneous</span>: mouth, nose, uterus, skin</td><td><span class="k">Deep</span>: muscles, joints, excessive bleeding after trauma</td></tr>
 <tr><td>Lesions</td><td>Petechiae, wet purpura, ecchymoses</td><td>Hematomas, hemarthroses</td></tr>
 <tr><td>Onset after injury</td><td>Often immediate</td><td>Less immediate (delayed)</td></tr></table>
-<p><b>Petechiae</b> = pinpoint, non-blanching, &lt;2 mm. <b>Purpura</b> = 3–5 mm. <b>Ecchymoses</b> = common bruise, &gt;5 mm. <span class="k">"Wet" purpura</span> (blood blisters in the mouth) is a sinister sign associated with intracranial hemorrhage.</p>
+<p><span class="k"><b>Petechiae</b> = pinpoint, non-blanching, &lt;2 mm. <b>Purpura</b> = 3–5 mm. <b>Ecchymoses</b> = common bruise, &gt;5 mm.</span> <span class="k">"Wet" purpura</span> (blood blisters in the mouth) is a sinister sign associated with intracranial hemorrhage.</p>
 <p>Also look for: <b>temperature</b> (hypothermia worsens bleeding); localized (surgical cause?) vs systemic bleeding; signs of internal bleeding (peritoneal signs, flank hematoma = retroperitoneal bleed); hepatosplenomegaly (lymphoproliferative disorders).</p>
 `},
 {t:"Differential diagnosis of bleeding", lo:[4], y:"M", h:`
@@ -411,10 +411,10 @@ secs:[
 <p class="why">All three show <b>low platelets + hemolytic anemia with schistocytes</b>. What separates them: ADAMTS-13, the kidneys, and the coagulation tests.</p>
 <p>Thrombotic microangiopathies (TMAs, also called microangiopathic hemolytic anemias): tiny clots in small vessels use up platelets and shred red cells into fragments (<span class="k">schistocytes</span>).</p>
 <table class="tbl"><tr><th></th><th>TTP</th><th>HUS</th><th>DIC</th></tr>
-<tr><td>Cause</td><td><span class="k">Low ADAMTS-13</span> (autoimmune, congenital, pregnancy). Without it, ultra-large vWF multimers string platelets together. Secondary: drugs (quinine, ticlopidine, clopidogrel, cyclosporine, tacrolimus), pregnancy, infection, stem cell transplant</td><td><b>Shiga toxin</b> (e.g. <i>E. coli</i> O157:H7, "hamburger disease") damages glomerular endothelium → microthrombi in the kidney</td><td>Systemic activation of coagulation that <b>consumes</b> clotting factors and platelets. Triggers: <b>sepsis</b>, cancer (solid tumours, acute leukemia, especially <b>APL</b>), trauma, obstetric (abruption, amniotic fluid embolism)</td></tr>
+<tr><td>Cause</td><td><span class="k">Low ADAMTS-13</span> (autoimmune, congenital, pregnancy). Without it, ultra-large vWF multimers string platelets together. Secondary: drugs (quinine, ticlopidine, clopidogrel, cyclosporine, tacrolimus), pregnancy, infection, stem cell transplant</td><td><span class="k"><b>Shiga toxin</b></span> (e.g. <i>E. coli</i> O157:H7, "hamburger disease") damages glomerular endothelium → microthrombi in the kidney</td><td>Systemic activation of coagulation that <b>consumes</b> clotting factors and platelets. Triggers: <b>sepsis</b>, cancer (solid tumours, acute leukemia, especially <b>APL</b>), trauma, obstetric (abruption, amniotic fluid embolism)</td></tr>
 <tr><td>Who</td><td>4–5 per million per year</td><td>2.1 per 100,000 per year; peak age <b>6 months–4 years</b></td><td>Anyone with the trigger</td></tr>
 <tr><td>Picture</td><td>Very sick: thrombocytopenia, hemolysis, AKI ± neuro signs; platelets often &lt;10</td><td>Diarrheal illness then ↓ urine output, AKI; platelets moderate</td><td>Bleeding <b>and</b> thrombosis (arterial or venous)</td></tr>
-<tr><td>Key test</td><td>Schistocytes + clinical suspicion, confirmed by <span class="k">low ADAMTS-13</span></td><td>Schistocytes + AKI after diarrhea, <b>normal ADAMTS-13</b></td><td>ISTH score: underlying condition, platelets &lt;100, ↑ D-dimer, fibrinogen &lt;1 g/L, ↑ INR</td></tr>
+<tr><td>Key test</td><td>Schistocytes + clinical suspicion, confirmed by low ADAMTS-13</td><td>Schistocytes + AKI after diarrhea, <b>normal ADAMTS-13</b></td><td><span class="k">ISTH score: underlying condition, platelets &lt;100, ↑ D-dimer, fibrinogen &lt;1 g/L, ↑ INR</span></td></tr>
 <tr><td>Treatment</td><td><span class="k">Plasma exchange</span> (removes the antibody and big vWF multimers, replaces ADAMTS-13), steroids, rituximab. <b>No platelets</b></td><td>Supportive: monitoring, IV fluids; <b>avoid antibiotics</b> (some worsen it); avoid platelets; dialysis in some</td><td><b>Treat the cause</b>; supportive. If bleeding: cryo if fibrinogen &lt;1.0 g/L, platelets if &lt;50, FFP if INR &gt;1.5, RBC if Hb &lt;70–80 g/L</td></tr></table>
 <p class="small">The DIC plasma threshold here (INR &gt;1.5) differs from the massive bleeding lab's general plasma threshold (INR ≥1.8). Each is the lecturer's own rule for its setting.</p>
 `},
@@ -452,9 +452,9 @@ secs:[
 <li>Clinically important leg DVT is <b>proximal</b>: popliteal vein or higher (popliteal, femoral, iliac). Those clots travel through the right heart to the lungs.</li>
 <li><span class="k">&gt;50% of patients with PE have no DVT symptoms</span>.</li></ul>
 <table class="tbl"><tr><th>Virchow's triad</th><th>Examples</th></tr>
-<tr><td><b>Stasis</b></td><td>Immobility, bed rest, long travel</td></tr>
-<tr><td><b>Injury</b> (vessel wall)</td><td>Trauma, surgery, catheters, chemotherapy or contrast dye</td></tr>
-<tr><td><b>Hypercoagulability</b></td><td>Inherited (factor V Leiden, prothrombin gene, protein C/S/antithrombin deficiency), acquired (antiphospholipid antibodies), <b>cancer, pregnancy, hormones</b></td></tr></table>
+<tr><td><span class="k"><b>Stasis</b></span></td><td>Immobility, bed rest, long travel</td></tr>
+<tr><td><span class="k"><b>Injury</b></span> (vessel wall)</td><td>Trauma, surgery, catheters, chemotherapy or contrast dye</td></tr>
+<tr><td><span class="k"><b>Hypercoagulability</b></span></td><td>Inherited (factor V Leiden, prothrombin gene, protein C/S/antithrombin deficiency), acquired (antiphospholipid antibodies), <b>cancer, pregnancy, hormones</b></td></tr></table>
 `},
 {t:"Preventing VTE", lo:[2], y:"H", h:`
 <p class="why">Prophylaxis is ordered on nearly every admission; know who and with what.</p>
@@ -612,10 +612,10 @@ secs:[
 <tr><td>Bioavailability</td><td>100%</td><td>60–80%</td><td>60%</td><td>60–80%</td><td>6%</td></tr>
 <tr><td>Peak</td><td>4–5 days</td><td>2–4 h</td><td>1–2 h</td><td>1–3 h</td><td>1–3 h</td></tr>
 <tr><td>Half-life</td><td>40 h</td><td>7–11 h</td><td>12 h</td><td>7–11 h</td><td>8–15 h</td></tr>
-<tr><td>Renal clearance</td><td>0</td><td>33%</td><td>25%</td><td>50%</td><td><span class="k">80%</span></td></tr>
+<tr><td>Renal clearance</td><td>0</td><td>33%</td><td>25%</td><td>50%</td><td>80%</td></tr>
 <tr><td>Interactions</td><td>Numerous</td><td>3A4/P-gp</td><td>3A4/P-gp</td><td>3A4/P-gp</td><td>P-gp</td></tr></table>
 <div class="cmp"><div><h5>Pros</h5><ul><li>Rapid onset, predictable effect, fixed dose</li><li>Specific target, wide therapeutic window</li><li>No routine monitoring, few food/drug interactions</li><li>Short half-life</li></ul></div><div><h5>Cons</h5><ul><li>Renal elimination (dabigatran most)</li><li>Hard to monitor; potential overuse</li><li>High cost</li><li>Short half-life (missed doses matter)</li></ul></div></div>
-<p><b>Drug interactions</b>: <span class="k">P-gp or strong CYP3A4 inhibitors raise levels → bleeding</span> (amiodarone, verapamil, dronedarone, clarithromycin, azoles such as ketoconazole, ritonavir, cyclosporine, tacrolimus). <span class="k">Inducers lower levels → thrombosis</span> (rifampin, carbamazepine, phenytoin, phenobarbital, St. John's wort).</p>
+<p><b>Drug interactions</b>: <span class="k">P-gp or strong CYP3A4 inhibitors raise levels → bleeding</span> (amiodarone, verapamil, dronedarone, clarithromycin, azoles such as ketoconazole, ritonavir, cyclosporine, tacrolimus). Inducers lower levels → thrombosis (rifampin, carbamazepine, phenytoin, phenobarbital, St. John's wort).</p>
 <p><b>Antidotes</b>: <span class="k">idarucizumab</span> for dabigatran (IV, single 5 g dose as two 2.5 g vials, for uncontrollable bleeding or urgent surgery); <span class="k">andexanet alfa</span> (ANNEXA-A and ANNEXA-R trials, FDA approved) for Xa inhibitors. PCC is used where andexanet isn't available.</p>
 <p class="small">Dabigatran: GI upset, most renal accumulation, "least reversible" on the VTE lecture's slide (written before idarucizumab was widely available).</p>
 `},
@@ -683,7 +683,7 @@ secs:[
 <tr><td>Triple blind</td><td>Patient, investigators and analysts</td></tr>
 <tr><td>Unblinding</td><td>Allocation disclosed</td></tr></table>
 `},
-{t:"Trial phases, protocol and designs", lo:[2,3], y:"M", h:`
+{t:"Trial phases, protocol and designs", lo:[2,3], y:"H", h:`
 <table class="tbl"><tr><th>Phase</th><th>Objective</th><th>Usual number</th></tr>
 <tr><td>1</td><td>Safety (not efficacy); find a tolerated dose</td><td>10–30</td></tr>
 <tr><td>2</td><td>Efficacy and safety</td><td>50–100</td></tr>
@@ -695,17 +695,17 @@ secs:[
 <tr><td><b>Superiority</b></td><td>Better than the comparator</td></tr>
 <tr><td><b>Non-inferiority</b></td><td>Not worse by more than a pre-stated margin (<span class="k">delta</span>)</td></tr>
 <tr><td><b>Equivalence</b></td><td>Different only by a clinically unimportant amount: the true difference lies between a lower and upper margin</td></tr></table>
-<p>The <b>non-inferiority margin (delta)</b> must be <b>pre-specified</b>, based on clinical judgement and statistics. It is the most efficacy you are willing to give up. A positive non-inferiority trial means the new therapy is better than, or no worse than the control by more than delta.</p>
+<p>The <b>non-inferiority margin (delta)</b> must be <span class="k"><b>pre-specified</b></span>, based on clinical judgement and statistics. It is the most efficacy you are willing to give up. A positive non-inferiority trial means the new therapy is better than, or no worse than the control by more than delta.</p>
 `},
 {t:"Intention-to-treat vs per-protocol", lo:[3], y:"H", h:`
 <p class="why">"Analyse what you randomised" is the single most common appraisal question.</p>
 <div class="cmp"><div><h5>Intention-to-treat (ITT)</h5><ul><li>Analyse by the group <b>assigned</b>, not by treatment received (includes those who got the wrong drug, stopped, died or were lost)</li><li>De facto standard; required by most journals and regulators</li><li><b>Pros</b>: keeps the balance from randomisation; <span class="k">unbiased estimate</span> of effect; closer to the real world</li><li><b>Cons</b>: may be too conservative with non-adherence; hard to interpret if many cross over</li></ul></div>
 <div><h5>Per-protocol (PP)</h5><ul><li>Only patients who completed the assigned treatment</li><li>Usually gives a <b>larger</b> effect estimate</li><li><b>Concerns</b>: groups are no longer balanced (breaks randomisation); dropouts may differ (sicker patients excluded from the treated arm), making the drug look better; smaller sample, less power</li><li>Not real life: <span class="k">likely to exaggerate the effect</span></li></ul></div></div>
 `},
-{t:"Endpoints", lo:[4], y:"M", h:`
+{t:"Endpoints", lo:[4], y:"H", h:`
 <ul><li><b>Primary endpoint</b>: the main outcome. It drives the sample size and power. Ideally <b>one</b>, defined before the study starts; clinically relevant, biologically important and assessable without bias; frequent enough to give power; assessed over a sensible time frame.</li>
 <li>Usually <b>binary</b> ("success" or "failure"); groups are compared by the difference in event rates (P1 − P2). A superiority trial tests the <b>null hypothesis</b> H0: P1 − P2 = 0 against the alternative HA: P1 − P2 ≠ 0.</li>
-<li><b>Composite endpoint</b>: two or more binary events (common in cardiovascular trials); a patient with <b>any</b> component counts, and all components are weighted equally. Include the events of interest and "anything worse" such as death, to avoid competing-risk bias.</li></ul>
+<li><b>Composite endpoint</b>: two or more binary events (common in cardiovascular trials); a patient with <b>any</b> component counts, and <span class="k">all components are weighted equally</span>. Include the events of interest and "anything worse" such as death, to avoid competing-risk bias.</li></ul>
 <div class="cmp"><div><h5>Composite: advantage</h5><ul><li>More events → <b>smaller sample size</b> for the same power</li></ul></div><div><h5>Composite: disadvantages</h5><ul><li>Components treated as equal regardless of clinical importance</li><li><span class="k">Misleading if the effect is driven by a softer component</span></li><li>Hard to interpret if components move in opposite directions (bleeding vs ischemic)</li></ul></div></div>
 `},
 {t:"P-values, confidence intervals, error and power", lo:[4], y:"H", h:`

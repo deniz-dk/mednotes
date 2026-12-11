@@ -58,9 +58,9 @@ secs:[
 <p><b>Goals</b>: optimize performance, <span class="k">prevent school failure</span>, anticipate the need for remediation or special supports, advocate for the child, and prevent loss of self-esteem, poor motivation and behaviour problems.</p>
 <table class="tbl"><tr><th>Readiness</th><th>What it needs</th></tr>
 <tr><td><b>Physical health</b></td><td>Optimize <span class="k">hearing and vision</span>; for chronic conditions, avoid doses in school hours, explain the illness's effect to educators, coordinate the health team and community services</td></tr>
-<tr><td><b>Attitude and motivation</b></td><td>Knows school matters and is hard work; can <b>delay gratification</b> somewhat</td></tr>
+<tr><td><b>Attitude and motivation</b></td><td>Knows school matters and is hard work; can <span class="k">delay gratification</span> somewhat</td></tr>
 <tr><td><b>Attentional</b></td><td>Sit and attend; know when to interrupt (ask for help); listen without eye contact; take in verbal information while doing a task</td></tr>
-<tr><td><b>Emotional</b></td><td>Tolerate <b>separation</b> from a parent; accept correction; make friends</td></tr>
+<tr><td><b>Emotional</b></td><td>Tolerate <span class="k">separation</span> from a parent; accept correction; make friends</td></tr>
 <tr><td><b>Cognitive</b></td><td>Previous milestones achieved</td></tr>
 <tr><td><b>Cultural</b></td><td>Success is higher when the family values school and family and school are congruent</td></tr>
 <tr><td><b>Academic</b></td><td>Reading: ability to <span class="k">rhyme and isolate single phonemes</span> ("trail" without the t = "rail") predicts reading readiness. Writing: fine motor dexterity. Arithmetic: symbolic thinking, number concepts</td></tr></table>
@@ -83,7 +83,7 @@ cards:[["What age range is 'school age'?","About 6 to 12 years."],["Piaget's fou
 big:"ADHD is a neurodevelopmental syndrome of inattention and/or hyperactivity-impulsivity beyond what fits the child's developmental level, starting before 12, present in more than one setting and, above all, impairing function; it is diagnosed by history from several sources after excluding look-alikes, and treating it matters because the impairment follows people through life.",
 los:["Define ADHD and review how ADHD is diagnosed","Discuss the role of functional impairment in the diagnosis of ADHD","Summarize ADHD outcomes and the importance of diagnosis and treatment from a neurodevelopmental perspective"],
 secs:[
-{t:"What ADHD is", lo:[1], y:"M", h:`
+{t:"What ADHD is", lo:[1], y:"H", h:`
 <p class="why">ADHD is the course's first example of "abnormal" set against normal development; the definition already contains every criterion you'll use.</p>
 <p><b>ADHD</b> (DSM-5): <span class="k">a neurodevelopmental disorder defined by a persistent pattern of inattention and/or hyperactivity-impulsivity that interferes with functioning or development</span>.</p>
 <p>A <b>mental disorder</b> (DSM) is a syndrome of clinically significant disturbance in cognition, emotion regulation or behaviour reflecting a dysfunction in underlying psychological, biological or developmental processes, usually with <b>significant distress or disability</b>. An expectable or culturally approved response to a stressor or loss (such as grief) is not a mental disorder.</p>
@@ -201,12 +201,12 @@ secs:[
 <table class="tbl"><tr><th>Medical</th><th>Lifestyle</th><th>Living / social conditions</th></tr>
 <tr><td>Vision problem; learning disability; sleep problem; poor nutrition (iron deficiency)</td><td>Chooses not to read; shy, avoids other children; lets her sister read for her; Jay drinks to cope</td><td>Grandmother can't read English to help; just moved schools; Jay's longer shifts leave less time to read together; rushed mornings, expensive healthy snacks</td></tr></table>
 `},
-{t:"Latency, accumulation and pathways", lo:[3], y:"M", h:`
+{t:"Latency, accumulation and pathways", lo:[3], y:"H", h:`
 <p class="why">Explains why a child's early exposures still matter years later, and why the timing of help matters.</p>
 <ul><li>Three life-course mechanisms: <b>latency</b>, <b>accumulation</b>, <b>pathways</b>.</li>
 <li><b>Latency</b>: an exposure at one point has an effect <span class="k">years to decades later</span>, despite intervening experiences. Example: tobacco in pregnancy → low birth weight → more adverse health conditions.</li>
-<li><b>Accumulation</b>: social and material disadvantage adds up over the lifetime.</li>
-<li><b>Pathways</b>: one exposure sets a child on a trajectory that leads to later ones.</li></ul>
+<li><b>Accumulation</b>: social and material disadvantage <span class="k">adds up over the lifetime</span>.</li>
+<li><b>Pathways</b>: one exposure <span class="k">sets a child on a trajectory</span> that leads to later ones.</li></ul>
 <p>Children are especially susceptible because their brains are developing and they depend on adults for basic needs. They <b>start life at different levels of risk</b> depending on factors before birth. Why do some people with the same adversities do better? Partly biology, partly the <b>interventions, relationships and supports</b> they meet along the way: <span class="k">appropriately timed interventions are crucial</span> for changing the effects of ACEs.</p>
 <p class="small">Only the latency tab was visible in the module; accumulation and pathways are described here from the notes' wording ("effects that are latent, cumulative or pathway", "disadvantage... will accumulate over the lifetime").</p>
 `},
@@ -311,7 +311,7 @@ rr:["Well-child goals: growth, concerns, nutrition, safety advice, development, 
 cards:[["Six goals of the well-child assessment?","Assess growth, address concerns, nutrition, safety/injury advice, developmental milestones, normal physical development."],["Lecture's caveat about normal and abnormal?","You can't know what is abnormal until you know what is normal."],["Milk advice at 2–5 years?","Skim, 1% or 2% milk, about 500 mL per day."],["Medicine the Rourke form says to avoid in young children?","OTC cough and cold medicine."],["Social question built into the Rourke 'Family' section?","Difficulty making ends meet or food insecurity."],["What does a missing Rourke development item mean?","Consider further developmental assessment (items are set after typical acquisition)."],["Two Rourke items at 4 years?","Any of: 3-part directions, asks and answers many questions, stairs alternating feet, undoes buttons/zippers, comforts someone upset."],["Two Rourke items at 5 years?","Any of: counts to answer 'how many', clear sentences, throws and catches, hops on one foot, dresses with little help, retells a story, separates easily."],["Which growth charts are used in Canada?","WHO Growth Charts for Canada."],["Until when do you correct for prematurity on growth charts?","24–36 months, if born before 37 weeks."],["Best growth measure after age 10?","BMI (puberty timing varies; weight alone is not advised)."],["BMI formula on the chart?","Weight (kg) ÷ height (cm) ÷ height (cm) × 10,000."],["Two eye tests for strabismus at the 2–5 year visits?","Corneal light reflex and cover-uncover test."],["Why examine tonsil size?","Sleep-disordered breathing."],["Investigations done only if at risk at 2–5 years?","Anemia screening and blood lead."],["Ontario vaccines at 1 year?","MMR, Men-C-C, Pneu-C-13."],["Ontario vaccines at 4 years?","MMRV and Tdap-IPV."],["School-based grade 7 vaccines?","Hep B (2 doses), Men-C-ACYW, HPV-9 (2 doses)."],["Adolescent pertussis booster age?","14 years (Tdap)."],["Which oral vaccine is given at 2, 4 and 6 months?","Rotavirus (Rot-5)."],["Children 6 months–8 years getting influenza vaccine for the first time need?","2 doses at least 4 weeks apart."],["Five goals of the well-adolescent assessment?","Growth; patient concerns; sexual health; physical, social, mental and emotional health incl. risk behaviours; therapeutic relationship with confidentiality and its limits."],["When should sexual health be raised proactively?","By grade 9 (age 14–15), and any time it is appropriate."],["The 7 P's?","Partners, practices, protection from STIs, past STIs, prevention of pregnancy, permission (consent), personal (gender) identity."],["Why test for STIs without symptoms?","STIs are often asymptomatic."],["Can a 13-year-old consent to sex with a 16-year-old?","No: at 12–13 the age difference must not exceed 2 years."],["Age gap allowed for consent at 14–15?","Up to 5 years (non-exploitative)."],["What can no one under 18 consent to?","Exploitative sex: pornography, prostitution, sex with a person in a position of trust or authority."]]}
 ]},
 {name:"3 · Behaviour, disability and adolescence", lectures:[
-{id:"w4-behav", title:"Common Childhood Behaviours", who:"Dr. Farah Abdulsatar", y:2, mins:6,
+{id:"w4-behav", title:"Common Childhood Behaviours", who:"Dr. Farah Abdulsatar", y:3, mins:6,
 big:"The key question for any childhood behaviour is whether it is typical for the child's developmental age: if so, reassure and give anticipatory guidance; if not, assess further (OPQRSTAAA history, development, social and family history, full exam) and build a plan the family is ready and able to follow.",
 los:["Elicit the effect of behaviours on the function of a child and family","Describe the role of functional impairment in the diagnosis of neurodevelopmental disorders such as ADHD","Identify risk factors for developmental disability or mental health problems in the family, medical and social histories","Propose a management plan: anticipatory guidance, therapeutic and parenting referrals, community resources and follow-up"],
 secs:[
@@ -347,7 +347,7 @@ secs:[
 {t:"Infancy: colic, headbanging and self-stimulation", lo:[1,4], y:"H", h:`
 <p class="why">These are frequent, distressing reasons for parents to call; each has a short, specific answer.</p>
 <p><b>Infant colic</b></p>
-<ul><li>Affects <span class="k">up to 20%</span> of infants; a clinical diagnosis by <b>Rome IV</b>, <span class="k">all</span> of:
+<ul><li>Affects <span class="k">up to 20%</span> of infants; a clinical diagnosis by <b>Rome IV</b>, all of:
 <ol><li>Symptoms start and stop in an infant <span class="k">under 5 months</span></li>
 <li>Recurrent, prolonged crying, fussing or irritability, without obvious cause, that caregivers can't prevent or resolve</li>
 <li>No failure to thrive, fever or illness</li></ol></li>
@@ -367,7 +367,7 @@ secs:[
 <p>Points the lecture's material supports: tantrums with headbanging are common at 3 and typically used for attention or to avoid a request; giving in immediately rewards them; the uncle's disability was <span class="k">acquired from trauma, not inherited</span>, so it is not a family risk factor. Plan: anticipatory guidance, connect then redirect, a parenting program (Triple P, Incredible Years), check that he can see, hear and communicate.</p>
 <p class="small">The module's two case questions ("Is his behaviour typical?" and "What suggestions do you have?") were click-to-reveal and their answers were not captured; the points above are drawn from the handout.</p>
 `},
-{t:"Non-compliance and school avoidance", lo:[1,3,4], y:"M", h:`
+{t:"Non-compliance and school avoidance", lo:[1,3,4], y:"H", h:`
 <p class="why">Both look like defiance; the lecture's point is to look for a mismatch between demand and ability, or an anxiety driver.</p>
 <p><b>Non-compliance</b>: not following caregivers' or teachers' requests. First ask:</p>
 <ol class="steps"><li>Are the expectations <span class="k">appropriate for age and developmental stage</span>?</li><li>If yes, is there a <span class="k">skill deficit</span> keeping the child from meeting the request?</li></ol>
@@ -581,14 +581,14 @@ rr:["Well adolescent exam: medical, family, social (SSHADESS), allergies/meds/va
 cards:[["Five parts of the well adolescent exam framework?","Medical history; family history; social history (SSHADESS); allergies, medications, vaccines; physical exam with growth and BP."],["Vaccines to check in a teen?","Men C or ACYW-135, Hep B, HPV, varicella, dTap at 14–16, yearly flu, COVID."],["Growth measures in the teen exam?","Weight, height, BMI, BMI percentile, compared with earlier growth; plus blood pressure."],["Thinking style in early adolescence (11–14)?","Concrete, black-and-white; egocentric and self-conscious."],["Middle adolescence (14–17) caveat?","Can think abstractly but may lack the ability to apply it in the moment."],["Features of late adolescence?","More impulse control, better gauge of risks and rewards, values, stable relationships."],["By what age is cognitive development typically complete?","25 years."],["Define adolescent medicine.","A pediatric subspecialty managing complex health issues in the context of the biopsychosocial events of the transition to adulthood."],["SSHADESS stands for?","Strengths, School, Home, Activities, Drugs, Emotions/depression (and eating), Sexuality, Safety."],["Who created SSHADESS, and from what?","Kenneth Ginsburg, modifying the HEADSS interview."],["Why start with strengths?","Youth aren't viewed only through risk, and risk is set in a broader context, reducing shame."],["Why ask about school before home?","Home is intimate and may raise sensitive issues too early; school is safer and a marker of stress."],["Why screen a wider range of emotions?","Many teens who deny sadness or nervousness readily endorse stress."],["Under which SSHADESS letter is abuse asked?","Safety, not sexuality."],["Limits of teen confidentiality?","Suspected abuse in a youth under 16; serious concern for the health of the patient or another person; optionally driving under the influence."],["When are confidentiality limits usually explained?","At the start, with the parent present."],["Is disclosure the goal of SSHADESS?","No: you can come back later; the goal is a therapeutic relationship."],["Most-used substance in the 2023 Ontario student survey?","Alcohol (35%)."],["CRAFFT letters?","Car, Relax, Alone, Forget, Friends/family, Trouble."],["Counselling approach for substance use?","Motivational interviewing."],["Screens for mood, anxiety and suicide risk?","PHQ-9, GAD-7, C-SSRS."],["Why screen every teen visit for emotional health?","Youth in crisis may have a hidden agenda; 50% of youth who died by suicide saw primary care in the preceding month."],["SCOFF items and threshold?","Sick, Control, One stone in 3 months, Fat, Food dominates life; 2 or more suggests a possible eating disorder."],["Preferred language about weight?","Weight-neutral, body-positive (e.g. 'lives in a larger body'), focused on holistic health."],["Growth-chart red flag in the eating example?","Weight dropping across percentile lines (with periods stopping)."],["STI screening interval for sexually active teens?","Every year and with each new sexual partner."],["First contraception recommendation for egg-producing post-menarche teens?","IUD or contraceptive implant."],["14-year-old with unprotected sex with a 15-year-old: what to do?","STI screening, counsel on IUD, pregnancy test; no required disclosure to parents."],["Early sign of a controlling relationship?","Partner jealousy."],["Why praise the process, not the content?","Early praise is judgment and pushes teens toward prosocial answers."],["Why avoid yes/no questions?","They limit depth and invite a lie that is hard to take back."],["Does rapid full disclosure mean low risk?","No: isolated or vulnerable teens may over-disclose to bond."],["Three questions of the brief psychosocial screen?","How is school going? Pretty happy or stressed? When not happy, how do you handle it and who do you talk with?"]]}
 ]},
 {name:"4 · Immunity and vaccines", lectures:[
-{id:"w4-immuno", title:"Introduction to Immunology", who:"Dr. Ashley Geerlinks", y:2, mins:10,
+{id:"w4-immuno", title:"Introduction to Immunology", who:"Dr. Ashley Geerlinks", y:3, mins:10,
 big:"Innate immunity (barriers, phagocytes, complement, NK cells) acts within hours, the same way every time; adaptive immunity (T and B lymphocytes) takes days but is specific, diverse and remembers. T cells mature in the thymus and need antigen presented on MHC; B cells make antibodies, and help from CD4 T cells turns a weak IgM response into high-affinity IgG with memory, which is why conjugate vaccines beat polysaccharide ones.",
 los:["Describe the differences between innate and adaptive immune responses","Describe T cell production and responses","Describe antibody production and response"],
 secs:[
 {t:"Innate versus adaptive immunity", lo:[1], y:"H", h:`
 <p class="why">Every later idea in immunology and vaccination hangs on this split.</p>
 <p>The <b>immune response</b> is the coordinated response to anything perceived as foreign. Roles: defence against <b>infection</b> (deficiency → infections, e.g. AIDS; vaccination boosts defence) and <b>tumours</b>; control of tissue repair and scarring; but also <b>pathologic inflammation</b> (allergy, autoimmunity) and rejection of grafts and gene therapy.</p>
-<div class="cmp"><div><h5>Innate</h5><ul><li>Epithelial barriers, phagocytes, dendritic cells, complement, NK cells</li><li><span class="k">Always present</span>, acts in hours</li><li>Antigen-independent; relies on <b>patterns</b> (pattern-recognition receptors, e.g. Toll-like receptors)</li><li><span class="k">No memory</span>: same response each time</li><li>About 1000 molecular patterns; under 100 types of germline-encoded receptors; identical receptors on a whole lineage</li></ul></div>
+<div class="cmp"><div><h5>Innate</h5><ul><li>Epithelial barriers, phagocytes, dendritic cells, complement, NK cells</li><li><span class="k">Always present</span>, acts in hours</li><li>Antigen-independent; relies on <b>patterns</b> (<span class="k">pattern-recognition receptors</span>, e.g. Toll-like receptors)</li><li><span class="k">No memory</span>: same response each time</li><li>About 1000 molecular patterns; under 100 types of germline-encoded receptors; identical receptors on a whole lineage</li></ul></div>
 <div><h5>Adaptive</h5><ul><li>B and T lymphocytes</li><li><span class="k">Lag of days</span> to peak response</li><li>Antigen-dependent: <b>specificity, diversity, clonal expansion, memory, contraction, non-reactivity to self</b></li><li>Over 10<sup>7</sup> antigens; <span class="k">only 2 receptor types</span> (Ig and TCR), with millions of variants made by somatic recombination; clonal</li><li>Basis of immunization</li></ul></div></div>
 <p>Innate immunity uses cytokines to mobilize other defences and to <b>stimulate the adaptive response</b>; it has control mechanisms to limit damage.</p>
 `},
@@ -656,9 +656,9 @@ secs:[
 <p><b>T-dependent responses</b>: B cell responses to <b>protein</b> antigen need CD4 helper T cells (CD40L–CD40 plus cytokines), giving <span class="k">isotype switching, affinity maturation, plasma cells and memory cells</span>.</p>
 <div class="case"><b>Case 2</b>: a 30-year-old man with <b>asplenia</b> had pneumococcal polysaccharide Pneu-P-23 three years ago; now Pneu-C-20 is recommended. Why? Polysaccharide alone cross-links B cell receptors and gives a <b>T-cell-independent</b> IgM response with <span class="k">no memory</span> (and doesn't work under age 2). Linking the polysaccharide to a <b>protein carrier</b> (conjugate) brings in T cell help: <b>T-dependent</b> IgG and <span class="k">memory B cells</span>.</div>
 <table class="tbl"><tr><th>Ontario program (June 2024 transition)</th><th>Previous</th><th>Current</th></tr>
-<tr><td>Routine, 6 weeks to 4 years</td><td>Pneu-C-13</td><td><span class="k">Pneu-C-15</span></td></tr>
+<tr><td>Routine, 6 weeks to 4 years</td><td>Pneu-C-13</td><td>Pneu-C-15</td></tr>
 <tr><td>Routine, 65 and older</td><td>Pneu-P-23</td><td><span class="k">Pneu-C-20</span></td></tr>
-<tr><td>High risk, 6 weeks and older</td><td>Pneu-P-23 and Pneu-C-13</td><td><span class="k">Pneu-C-20</span></td></tr></table>
+<tr><td>High risk, 6 weeks and older</td><td>Pneu-P-23 and Pneu-C-13</td><td>Pneu-C-20</td></tr></table>
 `},
 {t:"When immunity goes wrong", lo:[1,2,3], y:"M", h:`
 <p class="why">Gives the map of immune disease the later blocks fill in.</p>
@@ -728,11 +728,11 @@ secs:[
 {t:"Measles and mumps", lo:[2,4], y:"H", h:`
 <p class="why">Measles is the most contagious disease in the course and Canada's current outbreak.</p>
 <p><b>Measles</b>: <span class="k">airborne</span>; one person infects up to <span class="k">18</span>; virus lives on surfaces for <b>2 hours</b>.</p>
-<ul><li>Prevention: <span class="k">2 doses, at 12–15 months and at 4 years</span>. Of 100 vaccinated people exposed, only 2–3 get measles; of 10 unvaccinated babies (too young for MMR before age 1) exposed, <span class="k">9</span> get it.</li>
+<ul><li>Prevention: <span class="k">2 doses, at 12–15 months and at 4 years</span>. Of 100 vaccinated people exposed, only 2–3 get measles; of 10 unvaccinated babies (too young for MMR before age 1) exposed, 9 get it.</li>
 <li>Course: 7–14 days after exposure, high fever, cough, runny nose, conjunctivitis; 2–3 days later <b>Koplik spots</b>; 3–5 days later rash starts on the face and spreads down.</li>
 <li>Complications in <b>3 of 10</b> (pneumonia, diarrhea, hearing loss); <b>1 in 4</b> hospitalized; <b>2 per 1000</b> die.</li></ul>
 <table class="tbl"><tr><th>Canada's outbreak</th><th>Figure</th></tr>
-<tr><td>2025 cases</td><td><span class="k">5,462</span></td></tr>
+<tr><td>2025 cases</td><td>5,462</td></tr>
 <tr><td>2026 cases (to Aug 22)</td><td>1,118</td></tr>
 <tr><td>Total in the outbreak</td><td>over 5,550</td></tr>
 <tr><td>Admitted to hospital</td><td>7%</td></tr>
@@ -793,7 +793,7 @@ secs:[
 `},
 {t:"Herd immunity and R0", lo:[1,4], y:"H", h:`
 <p class="why">R0 explains why measles needs near-universal coverage and why outbreaks follow small drops in uptake.</p>
-<ul><li><b>Vaccine efficacy</b> = protection in controlled studies; <b>effectiveness</b> = real-world protection.</li>
+<ul><li><b>Vaccine efficacy</b> = <span class="k">protection in controlled studies</span>; <b>effectiveness</b> = <span class="k">real-world protection</span>.</li>
 <li><b>Herd immunity</b>: a population's immunity to a disease, depending on the percentage immune and the chance an unprotected person is exposed. National programs give <b>indirect protection</b> to vulnerable people.</li>
 <li><span class="k">Transmissibility (R0) is the most important factor</span> in how much of the population must be immune. The threshold curve rises steeply then flattens (flu A ~50–75%; measles over 90%).</li>
 <li><b>Coverage</b> = the proportion of the population (overall or a risk group) immunized.</li>

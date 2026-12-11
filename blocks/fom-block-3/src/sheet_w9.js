@@ -12,7 +12,7 @@ x:"Film shapes are listed under each cause below."},
 ["Iron deficiency","Commonest anemia. Usually <span class='k'>blood loss</span> (menses; in men and postmenopausal women, GI loss until proven otherwise). High RDW, pencil cells, often high platelets. <span class='k'>Ferritin &lt;30 µg/L</span> = iron deficient."],
 ["Chronic inflammation","IL-6 → <span class='k'>hepcidin</span> → blocks ferroportin → iron trapped. Ferritin normal/high, TIBC low. Ferritin 30–100: need further tests; &gt;100 rules out iron deficiency."],
 ["Thalassemia trait","Microcytosis out of proportion to anemia, high RBC count, normal iron. Normal RDW. β-trait: <span class='k'>HbA2 &gt;3.5%</span>. α-trait: normal HPLC, needs gene studies. Don't give iron."],
-["Sideroblastic / lead","Heme synthesis defects. <span class='k'>Ring sideroblasts</span> in marrow; lead: <span class='k'>basophilic stippling</span>."]],
+["Sideroblastic / lead","Heme synthesis defects. <span class='k'>Ring sideroblasts</span> in marrow; lead: <span class='k'>basophilic stippling</span> and Pappenheimer bodies."]],
 x:"Treatment: oral vs IV iron, see 'Treating anemia'."},
 {t:"Normal-sized cells: is the marrow trying?",q:"With a normal MCV, does the reticulocyte count point to loss or to a failing factory?",img:"img/w9-normo-04-17.jpg",cap:"Normocytic anemia by reticulocyte response",n:[
 ["High retics","Marrow is fine: <span class='k'>bleeding or hemolysis</span> (high LDH, unconjugated bilirubin, low haptoglobin)."],

@@ -21,7 +21,7 @@ secs:[
 <li><b>Global developmental delay (GDD)</b> = <span class="k">significant delay in two or more domains</span>: gross motor, fine motor, speech/language, cognition, social/personal (and activities of daily living). Delay in one domain is a <b>specific</b> developmental delay; delay in height only is growth delay.</li></ul>
 <p><b>Biopsychosocial model:</b> biological (genetics, brain development, overall health), psychological (thoughts, emotions, behaviour, temperament) and social (environment, family, culture, relationships) factors are interconnected; no single factor acts alone.</p>
 <ul><li>About <span class="k">a quarter of brain development happens before birth</span>.</li>
-<li><b>Sensitive periods</b>: "use it or lose it". Stimulation strengthens neural circuits; without it they are eliminated.</li>
+<li><span class="k">Sensitive periods</span>: "use it or lose it". Stimulation strengthens neural circuits; without it they are eliminated.</li>
 <li>The <span class="k">first three years</span> are the foundational period for brain development.</li></ul>
 <p class="small">The study notes list five GDD domains; the knowledge-check feedback and the Developmental Milestones module add activities of daily living as a sixth.</p>
 `},
@@ -48,7 +48,7 @@ secs:[
 <p class="why">Prematurity questions are easy marks if you remember two rules: correct the age for growth (and development) until 2 years, but never for vaccines.</p>
 <ul><li>Canada uses the <span class="k">WHO Growth Charts</span>: based on healthy, breastfed infants from diverse ethnic backgrounds.</li>
 <li>For an infant born before 37 weeks, plot growth at the <b>corrected age</b>, because standard charts are built on term infants.</li></ul>
-<p class="flow"><b>Corrected age</b> = chronological age − weeks premature (40 − gestational age at birth), used <b>until 24 months</b> chronological age</p>
+<p class="flow"><b>Corrected age</b> = chronological age − weeks premature (40 − gestational age at birth), used <span class="k">until 24 months</span> chronological age</p>
 <div class="case"><b>Arun at his 6-month visit:</b> born at 32 weeks, so 40 − 32 = 8 weeks premature. 6 months ≈ 24 weeks; 24 − 8 = 16 weeks ≈ <b>4 months corrected</b>. Plot him at 4 months.</div>
 <p class="warn"><b>Immunizations follow chronological age</b> (the routine term schedule), as long as the infant is clinically stable. Do not delay vaccines for prematurity.</p>
 <p class="small">After 2 years most preterm infants have caught up, so chronological age is used.</p>
@@ -219,7 +219,7 @@ secs:[
 <tr><td><b>Penetrance</b></td><td><span class="k">Fraction of people carrying a variant who show the phenotype</span>. Complete or incomplete (some carriers are unaffected, so it can seem to skip a generation)</td><td>Retinoblastoma</td></tr>
 <tr><td><b>Expressivity</b></td><td>Variable expressivity: people with the same variant are affected to <b>different degrees</b></td><td>Neurofibromatosis type 1: a few café-au-lait macules in one person, many neurofibromas in another</td></tr>
 <tr><td><b>Anticipation</b></td><td>Symptoms appear at an <span class="k">earlier age with each generation</span></td><td><span class="k">Triplet repeat disorders</span>: fragile X syndrome, Huntington disease</td></tr>
-<tr><td><b>Imprinting</b></td><td>An epigenetic effect: a gene's expression depends on <b>which parent</b> it came from</td><td>Listed under non-mendelian inheritance</td></tr></table>
+<tr><td><b>Imprinting</b></td><td>An epigenetic effect: a gene's expression depends on <span class="k">which parent</span> it came from</td><td>Listed under non-mendelian inheritance</td></tr></table>
 <div class="mn">Penetrance is yes/no (affected at all?); expressivity is how much (how severe?).</div>
 <p class="small">The slides list imprinting but do not define it or give an example; the definition above is a one-line clarification.</p>
 `}
@@ -288,7 +288,7 @@ cards:[["How many generations should a family history cover?","Three."],["Pregna
 big:"Screening finds people at risk, not people with disease: Ontario screens every newborn for treatable conditions, offers carrier screening by ancestry, and offers every pregnancy non-invasive screening (eFTS, anatomy scan, NIPT for higher risk), with CVS or amniocentesis giving the definitive diagnosis.",
 los:["Describe the components of the Ontario Newborn Screening Program","State the principles of population-based screening programs","Cite the components of a comprehensive family history that are relevant in the context of prenatal care","Identify risk factors present in a pregnancy that could impact on mother or child health and well-being","State the routine prenatal screening options for a low risk pregnancy"],
 secs:[
-{t:"Clinical diagnosis: history, exam and biochemistry", lo:[1], y:"M", h:`
+{t:"Clinical diagnosis: history, exam and biochemistry", lo:[1], y:"H", h:`
 <p class="why">Screening and testing come after the bedside: a good history alone can make a metabolic diagnosis, and some conditions are diagnosed by criteria with no DNA test.</p>
 <p>Three ways to diagnose genetic disease: <b>clinical diagnosis</b>, <b>screening tests</b>, <b>diagnostic testing</b>.</p>
 <div class="case"><b>Take a good history.</b> A young hockey player had headaches for weeks, then confusion, nausea and vomiting, and died during training season. Ammonia was markedly high: a <span class="k">urea cycle disorder</span>, unmasked by the <b>protein supplements</b> he was taking.</div>
@@ -439,7 +439,7 @@ secs:[
 <p><b>A VUS</b> (e.g. a 305 kb deletion at 6q22.1 containing one brain-expressed gene not yet linked to disease, in an adult with autism): ask (1) are there OMIM disease genes in the region? (2) deletion or duplication (duplications less likely significant unless large)? (3) <b>was it inherited</b>? (4) how distinctive is the phenotype (delay is not specific)? <span class="k">Parental samples</span> are needed.</p>
 <p class="small">The slide defines a DNA microarray as measuring "expression levels of large numbers of genes"; that describes an expression array. The clinical chromosomal microarray (the SNP array in the slide's figure) measures DNA copy number.</p>
 `},
-{t:"QF-PCR for rapid aneuploidy", lo:[4], y:"M", h:`
+{t:"QF-PCR for rapid aneuploidy", lo:[4], y:"H", h:`
 <p class="why">When a quick answer matters (a prenatal sample, a sick newborn, ambiguous genitalia), QF-PCR answers in about 2 days, but it can't replace the karyotype.</p>
 <ul><li><b>Quantitative fluorescence PCR</b> amplifies polymorphic markers on <span class="k">chromosomes 13, 18, 21 and the sex chromosomes</span> and compares peak sizes.</li>
 <li>Normal (disomic): two peaks 1:1. Trisomic: <b>three peaks 1:1:1</b> or <b>two peaks 2:1</b>. One peak = uninformative.</li>
@@ -467,7 +467,7 @@ rr:["Acrocentric chromosomes: 13, 14, 15, 21, 22 (p arms only rDNA; losing them 
 cards:[["Which chromosomes are acrocentric?","13, 14, 15, 21 and 22."],["Why does losing the p arm of an acrocentric chromosome cause no disease?","It holds only repetitive ribosomal DNA, no unique genes."],["Numerical vs structural chromosome anomalies: mechanism?","Numerical: nondisjunction in meiosis (aneuploidy) or mitosis (mosaicism). Structural: recombination errors."],["Most common cause of trisomy 21?","Meiosis I nondisjunction."],["Three causes of trisomy 21 and their frequencies?","Nondisjunction 93%, Robertsonian translocation 5%, mosaicism 2%."],["Recurrence risk after nondisjunction trisomy 21?","At least 1% for any aneuploidy (higher after maternal age 40); parents need not be tested."],["What is a Robertsonian translocation?","Fusion of two acrocentric chromosomes (13, 14, 15, 21, 22) at the centromere."],["Karyotype of translocation trisomy 21 on the slide?","46,XY,der(14;21)(q10;q10),+21."],["Why karyotype the parents in translocation Down syndrome?","If one is a balanced carrier, recurrence risk is high."],["Read 46,XY[20]/47,XY,+21[10].","Mosaic trisomy 21: 20 normal cells and 10 trisomic cells."],["Hallmark of trisomy 13?","Midline defects (holoprosencephaly, omphalocele, heart), plus cleft lip/palate, polydactyly, cutis aplasia."],["Hand and foot signs of trisomy 18?","Overlapping (clenched) fingers and rocker-bottom feet."],["Turner syndrome: commonest karyotype and four features?","45,X; webbed neck, coarctation of the aorta, short stature, streak ovaries with infertility (normal intelligence)."],["Which Turner karyotype needs monitoring for gonadoblastoma?","45,X/46,XY mosaicism."],["Klinefelter karyotype and features?","47,XXY; tall, gynecomastia, small testes, infertility, possible learning disability."],["Four features of 22q11.2 deletion?","Cleft palate, congenital heart defect, hypocalcemia, immunodeficiency."],["How do interstitial deletions and duplications arise?","Unequal crossing over between two misaligned homologous chromosomes."],["Steps of a karyotype?","Heparin blood, PHA culture ~72 h, colchicine (metaphase), hypotonic and fixative, trypsin-Giemsa stain, microscopy."],["Four indications for chromosome studies?","Congenital anomalies, unexplained stillbirth or neonatal death, disorders of sex development, infertility or amenorrhea."],["Resolution of a karyotype?","About >5 Mb."],["Main limitation of FISH?","It detects changes only in the region the probe targets."],["Read 46,XY.ish del(22)(q11.2q11.2)(HIRA-).","Normal karyotype, but FISH shows a 22q11.2 deletion (DiGeorge)."],["Best genetic test for a child with developmental delay?","Chromosomal microarray."],["Read arr(1-22)x2,(XY)x1.","Normal male microarray: two copies of 1–22, one X, one Y."],["Read 17p11.2(16,590,716–20,441,358)x3.","3.8 Mb duplication of 17p11.2 (Potocki-Lupski syndrome)."],["Five ACMG classes?","Pathogenic, likely pathogenic, variant of uncertain significance, likely benign, benign."],["Four questions for a microarray VUS?","OMIM disease genes in the region? Deletion or duplication? Inherited? How distinctive is the phenotype?"],["What does QF-PCR test, and how fast?","Copy number of chromosomes 13, 18, 21, X and Y; about 48 hours."],["Next step after QF-PCR confirms trisomy 21?","G-band karyotype (to rule out a translocation and give recurrence risk)."],["What is a nonsense variant?","A codon changes to a stop codon, truncating the protein."],["What is a frameshift?","An insertion or deletion not in multiples of three that changes every amino acid downstream."],["What is the exome?","All exons, the protein-coding ~1% of the genome."],["Why doesn't a negative gene test rule out a disease?","Imperfect detection, another undiscovered gene, or a variant in an untested part of the gene."]]}
 ]},
 {name:"4 · Feeding and nutrition", lectures:[
-{id:"w3-nutrition", title:"Introduction to Nutrition", who:"", y:1, mins:6,
+{id:"w3-nutrition", title:"Introduction to Nutrition", who:"", y:2, mins:6,
 big:"Macronutrients (carbohydrate, protein, fat) give energy at 4, 4 and 9 kcal/g; micronutrients (16 minerals, 13 vitamins) give none but run the chemistry; population needs are set as DRIs (EAR for half the population, RDA = EAR + 2 SD for 97.5%), and Canada's 2019 Food Guide gives principles rather than servings.",
 los:["Understand general concepts in nutrition, including macronutrients and micronutrients","Know the basic metabolism and functions of macronutrients and micronutrients","Understand key nutrition recommendations in Canada's Food Guide","Consider the complexities of healthy food choices and current dietary trends"],
 secs:[
@@ -597,7 +597,7 @@ cards:[["CPS/WHO breastfeeding recommendation?","Exclusive breastfeeding to 6 mo
 big:"Most infants who don't grow aren't getting enough in, but the history sorts the rest into higher needs, losses or malabsorption, and altered growth potential; measure properly, read weight-for-length and velocity, remember wasting is reversible and stunting isn't, and look for the usual hidden culprits: iron and vitamin D.",
 los:["Assess growth using a standardized tool and propose appropriate anticipatory guidance","Identify abnormal findings, create a problem list, propose and interpret investigations, interventions and follow-up","Identify the most common nutritional deficiencies associated with undernutrition in an infant with growth failure, and develop a diagnostic pathway for evaluating them","Describe the symptoms of common nutritional deficiencies and when and in whom they are likely to occur"],
 secs:[
-{t:"Defining undernutrition", lo:[3], y:"M", h:`
+{t:"Defining undernutrition", lo:[3], y:"H", h:`
 <p class="why">Wasting, stunting and underweight are different measurements with different meanings; mixing them up is a classic error.</p>
 <table class="tbl"><tr><th>Term</th><th>Meaning</th></tr>
 <tr><td>Malnutrition</td><td>Deficiency, excess or imbalance of energy or nutrients: includes undernutrition, micronutrient lack, overweight and obesity</td></tr>
@@ -605,7 +605,7 @@ secs:[
 <tr><td><span class="k">Wasting</span></td><td><b>Low weight-for-height</b>: usually recent, severe weight loss (acute starvation or disease)</td></tr>
 <tr><td><span class="k">Stunting</span></td><td><b>Low height-for-age</b>: failure to reach linear growth potential (chronic)</td></tr>
 <tr><td>Underweight</td><td>Low weight-for-age: a composite of stunting and/or wasting, hard to interpret alone</td></tr>
-<tr><td>Failure to thrive</td><td>Children not growing as expected</td></tr>
+<tr><td>Failure to thrive</td><td><span class="k">Children not growing as expected</span></td></tr>
 <tr><td>Faltering growth</td><td>Fall in z-score (e.g. <span class="k">&gt;1 SD</span>) of a measurement</td></tr>
 <tr><td>Cachexia</td><td>Ongoing loss of muscle mass, only partly reversible with nutrition</td></tr></table>
 `},

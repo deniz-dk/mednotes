@@ -54,9 +54,9 @@ secs:[
 <p>Proteins are chains of <b>20 or 21 amino acids</b>, folded at four levels:</p>
 <ol class="steps"><li><b>Primary</b>: the amino acid sequence.</li><li><b>Secondary</b>: regular local shapes (α helix, β sheet).</li><li><b>Tertiary</b>: the whole 3-D fold.</li><li><b>Quaternary</b>: several protein chains in one complex.</li></ol>
 <table class="tbl"><tr><th>Function</th><th>Examples on the slide</th></tr>
-<tr><td>Structure and mechanics</td><td>Actin, myosin, troponin</td></tr>
-<tr><td>Enzymes</td><td>Trypsin, pepsin, DNA polymerase</td></tr>
-<tr><td>Hormones</td><td>Insulin, glucagon, gastrin</td></tr>
+<tr><td><span class="k">Structure and mechanics</span></td><td>Actin, myosin, troponin</td></tr>
+<tr><td><span class="k">Enzymes</span></td><td>Trypsin, pepsin, DNA polymerase</td></tr>
+<tr><td><span class="k">Hormones</span></td><td>Insulin, glucagon, gastrin</td></tr>
 <tr><td>Signalling</td><td>Adenylate cyclase</td></tr>
 <tr><td>Antibodies</td><td>Immunoglobulins</td></tr>
 <tr><td>Fluid and acid-base balance</td><td>Albumin, vasopressin; plasma proteins</td></tr>
@@ -103,8 +103,8 @@ secs:[
 {t:"Passive transport: diffusion and what sets its rate", lo:[3,4], y:"H", h:`
 <p class="why">The rate factors explain real disease: emphysema destroys alveolar surface area, so less O₂ diffuses into the blood.</p>
 <p><b>Diffusion</b> = net movement down a concentration gradient until evenly spread; no ATP.</p>
-<ul><li><b>Simple diffusion</b>: small non-polar molecules straight through the bilayer; small ions through <b>channel proteins</b>.</li>
-<li><b>Facilitated diffusion</b>: polar molecules (sugars, amino acids) bind a <b>carrier protein</b> that changes shape to release them on the other side.</li></ul>
+<ul><li><b>Simple diffusion</b>: <span class="k">small non-polar molecules</span> straight through the bilayer; small ions through <b>channel proteins</b>.</li>
+<li><b>Facilitated diffusion</b>: polar molecules (sugars, amino acids) bind a <span class="k">carrier protein</span> that changes shape to release them on the other side.</li></ul>
 <table class="tbl"><tr><th>Factor</th><th>Effect on net flux</th></tr>
 <tr><td>Concentration gradient</td><td>Bigger difference → more flux</td></tr>
 <tr><td>Electrical gradient</td><td>Charge difference across the membrane pushes or pulls ions</td></tr>
@@ -121,8 +121,8 @@ secs:[
 <p><b>Active transport</b> uses energy (<span class="k">ATP</span>) to move a substance <span class="k">against its concentration gradient</span>, like bailing water out of a boat.</p>
 <table class="tbl"><tr><th>Carrier type</th><th>Moves</th><th>Slide example</th></tr>
 <tr><td><b>Uniport</b></td><td>One kind of substrate</td><td>Glucose (GLUT)</td></tr>
-<tr><td><b>Symport</b> (cotransporter)</td><td>Two or more substrates, same direction</td><td>Na⁺ with glucose (SGLT)</td></tr>
-<tr><td><b>Antiport</b> (cotransporter)</td><td>Substrates in opposite directions</td><td>Na⁺/K⁺-ATPase</td></tr></table>
+<tr><td><b>Symport</b> (cotransporter)</td><td>Two or more substrates, <span class="k">same direction</span></td><td>Na⁺ with glucose (SGLT)</td></tr>
+<tr><td><b>Antiport</b> (cotransporter)</td><td>Substrates in <span class="k">opposite directions</span></td><td>Na⁺/K⁺-ATPase</td></tr></table>
 <p><b>Na⁺/K⁺ pump cycle:</b> 3 Na⁺ bind from inside → ATP phosphorylates the pump → shape change releases Na⁺ outside → K⁺ binds from outside → phosphate released → pump returns to its shape and releases K⁺ inside.</p>
 <p><b>Secondary active transport</b> uses the Na⁺ gradient made by the Na⁺/K⁺-ATPase instead of ATP directly:</p>
 <ul><li><b>Proximal tubule</b>: apical <b>SGLT</b> carries Na⁺ and glucose into the cell (symport); basolateral Na⁺/K⁺-ATPase pumps Na⁺ out; glucose leaves to the blood by <b>GLUT</b> (facilitated).</li>
@@ -148,7 +148,7 @@ cards:[["Define physiology.","The study of body systems and their normal functio
 big:"A cell's shape, organelles and surface are built for its job, and epithelial cells are tied together by four junctions (tight, adherens, desmosome, gap) into sheets that are named by layers and top-cell shape.",
 los:["Describe the general organization of a cell and how its compartmentalization is related to function","Using examples, explain how cell structure is customized for specific functions in tissues","Describe the four basic types of junctional complexes found between epithelial cells","Explain how epithelia are characterized and named","List at least four types of epithelia, and name their main functions"],
 secs:[
-{t:"Seeing tissue: H&E and microscopy", lo:[1], y:"M", h:`
+{t:"Seeing tissue: H&E and microscopy", lo:[1], y:"H", h:`
 <p class="why">Every histology image this week is H&E; knowing what is blue and what is pink lets you read any slide.</p>
 <ol class="steps"><li>Embed tissue in <b>paraffin</b> (or quick-freeze) and cut thin sections.</li>
 <li><b>Hematoxylin</b> = a <span class="k">basic</span> stain that colours <span class="k">acids blue</span> (DNA, so nuclei).</li>
@@ -326,7 +326,7 @@ secs:[
 <li><b>Matrix synthesis and formation</b>: osteoblasts fill the pit with new bone, then the surface rests again.</li></ol>
 <p>Remodeling is <span class="k">a balance between osteoclast and osteoblast activity</span>; on a micrograph you can see osteoblasts on one trabecular surface and an osteoclast in its resorption bay on another.</p>
 `},
-{t:"How bone forms: two routes", lo:[1,4], y:"M", h:`
+{t:"How bone forms: two routes", lo:[1,4], y:"H", h:`
 <p class="why">Achondroplasia shows the difference: only bones built on a cartilage template are short.</p>
 <div class="cmp"><div><h5>Intramembranous ossification</h5><p><span class="k">Without</span> a cartilage template. Skull, maxilla, mandible, pelvis, clavicle, subperiosteal surface of long bones.</p></div>
 <div><h5>Endochondral ossification</h5><p><span class="k">Replaces</span> a cartilage template. Length of long bones, vertebrae, pelvis, base of skull.</p></div></div>
@@ -424,8 +424,8 @@ secs:[
 <tr><td><span class="k">Endoneurium</span></td><td>Each nerve fibre</td></tr></table>
 <p>Nervous tissue has two kinds of cell: <b>neurons</b> (about 80–100 billion; receive and conduct electrical signals) and <b>supporting cells</b> (Schwann cells, oligodendrocytes, astrocytes), which are non-conducting and <b>nourish, protect and insulate</b> nerve fibres.</p>
 <table class="tbl"><tr><th>Type</th><th>Shape</th><th>Carries</th></tr>
-<tr><td><b>Motor</b></td><td><span class="k">Multipolar</span></td><td>Brain, cord, ganglia → effector cells (muscle, glands): <span class="k">efferent</span></td></tr>
-<tr><td><b>Sensory</b></td><td><span class="k">Pseudo-unipolar or bipolar</span>, cell body in ganglia</td><td>Receptors → CNS: <span class="k">afferent</span></td></tr>
+<tr><td><b>Motor</b></td><td>Multipolar</td><td>Brain, cord, ganglia → effector cells (muscle, glands): <span class="k">efferent</span></td></tr>
+<tr><td><b>Sensory</b></td><td>Pseudo-unipolar or bipolar, cell body in ganglia</td><td>Receptors → CNS: <span class="k">afferent</span></td></tr>
 <tr><td><b>Integrative</b> (interneurons)</td><td>Multipolar</td><td>Networks between sensory and motor neurons; <span class="k">99% of all neurons</span></td></tr></table>
 <p>The sciatic nerve carries <b>both motor and sensory</b> fibres, and <b>both myelinated and unmyelinated</b> ones (most nerves are mixed), which is why the boy has pain, tingling and weakness together. Sciatica usually settles with rest, physical therapy and medication; surgery is occasionally needed.</p>
 `},
@@ -450,8 +450,8 @@ secs:[
 <p class="why">Myelin is how axons conduct fast, and the Schwann cell rules (one cell, one axon segment) are the classic true/false trap.</p>
 <div class="cmp"><div><h5>Unmyelinated fibres</h5><p>Axons sit in pockets of <b>Schwann cell cytoplasm</b> ("ensheathing"). <span class="k">One Schwann cell can engulf many axons.</span> The fold of membrane leading into each pocket is the <b>mesaxon</b>.</p></div>
 <div><h5>Myelinated fibres</h5><p>The Schwann cell wraps its membrane round the axon <b>&gt;150 times</b>, squeezing out its cytoplasm. <span class="k">Each Schwann cell myelinates only one axon</span> (a segment of it); <span class="k">one axon is myelinated by many Schwann cells</span>.</p></div></div>
-<ul><li>The <b>myelin sheath</b> = concentric layers of lipid membrane plus proteins (<b>myelin basic protein</b>) that <span class="k">insulate the axon</span>. Thick (dense) lines form where the <b>inner leaflets of the bilayer fuse</b>.</li>
-<li><span class="k">Schmidt-Lantermann clefts</span>: pockets of Schwann cell cytoplasm that cross the compact myelin. Here <b>connexin 32 (Cx32)</b> channels let small molecules pass <i>within</i> the Schwann cell, needed for myelin health.</li>
+<ul><li>The <b>myelin sheath</b> = concentric layers of lipid membrane plus proteins (<b>myelin basic protein</b>) that insulate the axon. Thick (dense) lines form where the <b>inner leaflets of the bilayer fuse</b>.</li>
+<li><b>Schmidt-Lantermann clefts</b>: pockets of Schwann cell cytoplasm that cross the compact myelin. Here <b>connexin 32 (Cx32)</b> channels let small molecules pass <i>within</i> the Schwann cell, needed for myelin health.</li>
 <li><span class="k">Charcot-Marie-Tooth disease</span>: Cx32 mutations at the clefts. The slide quiz stresses that this is <b>not</b> a failure of gap junctions <i>between</i> Schwann cells.</li></ul>
 <p class="small">The slide titled "Schmidt-Lantermann Cleft" mostly shows the one-cell, one-axon rule and the chain of Schwann cells, with satellite cells around the sensory cell body in its ganglion.</p>
 `},
@@ -462,7 +462,7 @@ secs:[
 <li>Demyelinating disease causes severe neurological disorders: <span class="k">multiple sclerosis = loss of myelination in the CNS</span>.</li></ul>
 <table class="tbl"><tr><th></th><th>Schwann cell</th><th>Oligodendrocyte</th></tr>
 <tr><td>Where</td><td>PNS</td><td>CNS</td></tr>
-<tr><td>Axons myelinated per cell</td><td><span class="k">One</span> (a single segment)</td><td><span class="k">Many</span> (40–50 segments)</td></tr>
+<tr><td>Axons myelinated per cell</td><td>One (a single segment)</td><td>Many (40–50 segments)</td></tr>
 <tr><td>Unmyelinated axons</td><td>Ensheathes many</td><td></td></tr>
 <tr><td>After injury</td><td>Proliferates, guides regrowth</td><td>Does not proliferate</td></tr></table>
 `},
@@ -543,9 +543,9 @@ secs:[
 {t:"From muscle to myofilament", lo:[2], y:"H", h:`
 <p class="why">You need the parts list (fibre, SR, T-tubules, actin, troponin, tropomyosin, myosin) before the contraction steps make sense; the histology lecture gave the bands, this gives the molecules.</p>
 <p><b>Whole muscle → fascicle → muscle cell (fibre) → myofibril → sarcomere → myofilaments</b> (thick and thin).</p>
-<p><b>The muscle fibre:</b> <span class="k">sarcolemma</span> (cell membrane), <span class="k">transverse (T) tubules</span> dipping in from it, <span class="k">sarcoplasmic reticulum (SR)</span> wrapped round each myofibril with <b>lateral sacs</b> beside the T-tubules, and mitochondria.</p>
+<p><b>The muscle fibre:</b> <b>sarcolemma</b> (cell membrane), <span class="k">transverse (T) tubules</span> dipping in from it, <span class="k">sarcoplasmic reticulum (SR)</span> wrapped round each myofibril with <b>lateral sacs</b> beside the T-tubules, and mitochondria.</p>
 <div class="cmp"><div><h5>Thin myofilament</h5><ul><li>Twisted double strand of <span class="k">G-actin</span> beads, each with a <b>myosin-binding site</b>.</li><li><span class="k">Tropomyosin</span> strands lie along the actin.</li><li><span class="k">Troponin</span> complexes sit on tropomyosin.</li><li>Anchored at the Z line.</li></ul></div>
-<div><h5>Thick myofilament</h5><ul><li>Made of many <span class="k">myosin</span> molecules.</li><li>Each myosin = <span class="k">2 long polypeptide chains</span>, each forming part of the <b>tail</b> and one <b>head</b>.</li><li>Each head has an <span class="k">actin-binding site</span> and an <span class="k">ATP-binding site (ATPase)</span>; the head pivots in the <b>powerstroke</b>.</li></ul></div></div>
+<div><h5>Thick myofilament</h5><ul><li>Made of many <b>myosin</b> molecules.</li><li>Each myosin = 2 long polypeptide chains, each forming part of the <b>tail</b> and one <b>head</b>.</li><li>Each head has an <span class="k">actin-binding site</span> and an <span class="k">ATP-binding site (ATPase)</span>; the head pivots in the <b>powerstroke</b>.</li></ul></div></div>
 <p><b>Titin</b> runs from the Z line through the thick filaments.</p>
 `},
 {t:"Sliding filament theory", lo:[3], y:"H", h:`
@@ -622,13 +622,13 @@ secs:[
 {t:"Surface landmarks: neck and thorax", lo:[3], y:"H", h:`
 <p class="why">These are the landmarks you will put your hands on in every chest and neck exam.</p>
 <p><b>Neck:</b></p>
-<ul><li><span class="k">Sternocleidomastoid</span>: runs obliquely from behind the ear down to the sternum and clavicle.</li>
-<li><span class="k">Thyroid cartilage</span> (Adam's apple), with the <span class="k">cricoid cartilage</span> just below it; the <b>thyroid gland</b> wraps the trachea below that.</li>
+<ul><li><b>Sternocleidomastoid</b>: runs obliquely from behind the ear down to the sternum and clavicle.</li>
+<li><span class="k">Thyroid cartilage</span> (Adam's apple), with the <b>cricoid cartilage</b> just below it; the <b>thyroid gland</b> wraps the trachea below that.</li>
 <li><span class="k">Jugular notch</span>: the V at the top of the sternum.</li>
 <li><span class="k">C7 spinous process</span>: the prominent bump at the back of the base of the neck.</li></ul>
 <p><b>Thorax:</b></p>
 <ul><li><b>Jugular notch</b> at the top of the <b>sternum</b>; the <span class="k">sternal angle</span> a little below it.</li>
-<li><span class="k">Anterior median line</span>: vertical line down the middle of the sternum. <span class="k">Midclavicular line</span>: vertical line through the middle of the clavicle.</li>
+<li><b>Anterior median line</b>: vertical line down the middle of the sternum. <span class="k">Midclavicular line</span>: vertical line through the middle of the clavicle.</li>
 <li><span class="k">Costal margin</span>: the curved lower edge of the rib cage.</li>
 <li><b>Axilla</b> (armpit), bounded by the <b>anterior and posterior axillary folds</b>; on the side of the chest the <b>anterior axillary, midaxillary and posterior axillary lines</b>.</li></ul>
 `},
@@ -636,13 +636,13 @@ secs:[
 <p class="why">The abdominal landmarks set up the quadrants and regions in the next lecture; the limb names correct everyday words ("leg" means below the knee).</p>
 <p><b>Abdomen:</b> diaphragm (dome), costal margin, <span class="k">umbilicus</span>, <span class="k">anterior superior iliac spine (ASIS)</span> at the front of the iliac crest, and the <span class="k">inguinal ligament</span> running from the ASIS toward the pubis.</p>
 <table class="tbl"><tr><th>Region</th><th>Correct term</th></tr>
-<tr><td>Hip to knee</td><td><span class="k">Thigh</span></td></tr>
+<tr><td>Hip to knee</td><td>Thigh</td></tr>
 <tr><td>Knee to ankle</td><td><span class="k">Leg</span></td></tr>
-<tr><td>Hollow behind the knee</td><td><span class="k">Popliteal fossa</span></td></tr>
+<tr><td>Hollow behind the knee</td><td>Popliteal fossa</td></tr>
 <tr><td>Buttock</td><td>Gluteal region</td></tr>
 <tr><td>Shoulder to elbow</td><td><span class="k">Arm (brachium)</span></td></tr>
-<tr><td>Elbow to wrist</td><td><span class="k">Forearm (antebrachium)</span></td></tr>
-<tr><td>Hollow in front of the elbow</td><td><span class="k">Cubital fossa</span></td></tr>
+<tr><td>Elbow to wrist</td><td>Forearm (antebrachium)</td></tr>
+<tr><td>Hollow in front of the elbow</td><td>Cubital fossa</td></tr>
 <tr><td>Armpit</td><td>Axilla</td></tr></table>
 `}
 ],
@@ -727,7 +727,7 @@ secs:[
 <li><b>Sympathetic</b>: mobilizes during activity</li>
 <li><b>Parasympathetic</b>: conserves energy, housekeeping at rest</li></ul></li></ul></li></ul></li></ul>
 <p>A spinal nerve supplies a strip of skin (<span class="k">dermatome</span>) and a group of muscles (<span class="k">myotome</span>).</p>
-<p><b>Classification exercise:</b> pain from skin = <span class="k">somatic sensory</span>; efferent to a gland = <span class="k">autonomic motor</span>; efferent to gluteus maximus = <span class="k">somatic motor</span>; stomachache = <span class="k">visceral sensory</span>.</p>
+<p><b>Classification exercise:</b> pain from skin = somatic sensory; efferent to a gland = autonomic motor; efferent to gluteus maximus = somatic motor; stomachache = visceral sensory.</p>
 `}
 ],
 
@@ -740,13 +740,13 @@ los:["Demonstrate a basic awareness of conventional radiography (plain films), C
 secs:[
 {t:"Conventional radiography: shadows of density", lo:[1,3], y:"H", h:`
 <p class="why">Plain films are the first image ordered for most problems, and reading them means knowing why each tissue is a particular shade of grey.</p>
-<p>The patient sits between an X-ray source and a detector. Tissue that blocks (absorbs) X-rays casts a "shadow"; the <span class="k">differential absorption</span> recorded on the detector is the image.</p>
+<p>The patient sits between an X-ray source and a detector. Tissue that blocks (absorbs) X-rays casts a "shadow"; the <b>differential absorption</b> recorded on the detector is the image.</p>
 <table class="tbl"><tr><th>Opacity</th><th>Appears</th></tr>
 <tr><td><span class="k">Air</span> (least dense, absorbs least)</td><td><b>Black</b></td></tr>
 <tr><td>Fat, soft tissue, liquid</td><td>Shades of grey (darker)</td></tr>
 <tr><td><span class="k">Bone</span> (dense)</td><td>Light grey to white</td></tr>
-<tr><td><span class="k">Metal</span> (absorbs all)</td><td><b>White</b></td></tr></table>
-<p><span class="k">Thickness matters too</span>: a thicker piece of the same tissue looks whiter, because the beam passes through more of it.</p>
+<tr><td>Metal (absorbs all)</td><td><b>White</b></td></tr></table>
+<p><b>Thickness matters too</b>: a thicker piece of the same tissue looks whiter, because the beam passes through more of it.</p>
 <ul><li><span class="k">Silhouetting</span>: a structure is seen only where it borders a different opacity (the heart's soft-tissue outline shows against the air-filled lungs). Neighbours of the same tissue blur together, so <b>muscles and tendons can't be told apart</b> and the <b>brain and internal joint structures aren't seen</b>.</li>
 <li><span class="k">Summation (superimposition)</span>: 3-D anatomy is flattened to 2-D, so structures overlap and can mimic disease. Hence <span class="k">at least two views at right angles</span>.</li>
 <li><b>Risk:</b> X-rays are <span class="k">ionizing</span> (they knock electrons off atoms), which can break DNA and cause cell death or mutation; dose-dependent, and low risk at diagnostic doses.</li></ul>
@@ -804,15 +804,15 @@ rr:["Radiograph = differential absorption: air black, fat/soft tissue/fluid grey
 cards:[["How is a radiograph formed?","X-rays pass through the patient; tissues absorb different amounts; the detector records what gets through (differential absorption)."],["Colour of air and metal on a radiograph?","Air black; metal white."],["Why does a thicker structure look whiter?","The beam passes through more tissue, so more radiation is absorbed."],["What is silhouetting?","A structure is visible only where it borders a different opacity (heart against lung air)."],["What can't plain films show?","Muscle vs tendon, the brain, internal joint structures."],["What is summation?","Overlap of structures in a 2-D projection that can mimic abnormality."],["Minimum number of radiographic views?","Two, at right angles."],["Why are X-rays a risk?","They are ionizing: they can break DNA, causing cell death or mutation (dose-dependent)."],["What is a voxel?","A small 3-D volume element; CT and MRI images are matrices of voxels."],["Main advantage of CT over plain film?","No superimposition, better contrast; detects small lesions and subtle fractures."],["CT appearance of bone, soft tissue, air?","Bone white, soft tissue grey, air black."],["Why avoid CT in pregnancy?","Much larger dose of ionizing radiation."],["Does MRI use ionizing radiation?","No: a magnet and radio waves."],["T1-weighted TE and TR?","Short TE, short TR; shows fat best."],["T2-weighted TE and TR?","Long TE, long TR; fluid bright, shows pathology."],["Proton density weighting?","Short TE, long TR; shows dense tissue (cartilage, tendon)."],["Why is T2 good for injury?","Fluid builds up around damaged tissue and is bright on T2."],["Three MRI safety concerns?","Pacemakers, cochlear implants, ferromagnetic metal implants."],["Most expensive and slowest modality?","MRI (30–60 minutes)."],["How does an ultrasound transducer work?","Piezoelectric crystals emit sound pressure waves and convert returning echoes to electrical signals."],["Fluid on ultrasound?","Black (few or no echoes)."],["Cheapest modality with no ionizing radiation?","Ultrasound."],["How are AP radiographs viewed?","As if facing the patient in anatomical position."],["How are axial CT/MRI images viewed?","From the supine patient's feet looking toward the head; patient's right on viewer's left."],["Ultrasound orientation rules?","Top of screen = nearest the probe; screen left = probe's indicator side."]]}
 ]},
 {name:"5 · Evidence-based medicine", lectures:[
-{id:"w2-ebm", title:"Introduction to Evidence-Based Medicine", who:"Katie Holmes, Maren Goodman (Western Libraries) and Ashley McKeown", y:2, mins:12,
+{id:"w2-ebm", title:"Introduction to Evidence-Based Medicine", who:"Katie Holmes, Maren Goodman (Western Libraries) and Ashley McKeown", y:3, mins:12,
 big:"EBM integrates research evidence, clinical expertise and patient values through five steps (Ask, Acquire, Appraise, Apply, Assess); you ask with PICO, acquire with databases and Boolean search strings, and appraise for validity and bias, remembering that the evidence pyramid itself leaves out some people and some ways of knowing.",
 los:["Define evidence-based medicine (EBM)","Identify the standard steps to develop a question and define evidence using an EBM model","Recognize levels of evidence and study designs within academic research","Recognize the biases and limitations in an evidence-based approach","Consider how epistemic injustice impacts medicine and the implications for your future professional practice","Identify relevant databases for medical research available through Western Libraries","Use and refine your search strategy using the PICO method, Boolean operators, inclusive keywords and terminology, and diverse forms of knowledge","Identify common sources of study bias in academic research","Explore traditional and anti-racist approaches to critical appraisal"],
 secs:[
 {t:"What EBM is: three circles and five A's", lo:[1,2], y:"H", h:`
 <p class="why">The definition (three overlapping circles) and the five steps are the backbone of the module and of the in-class safe infant sleep case.</p>
-<p><span class="k">Evidence-based medicine</span> is an approach to clinical decision-making that sits at the overlap of three circles:</p>
+<p><b>Evidence-based medicine</b> is an approach to clinical decision-making that sits at the overlap of three circles:</p>
 <ul><li><span class="k">Research evidence</span></li><li><span class="k">Clinical expertise</span></li><li><span class="k">Patient values and preferences</span></li></ul>
-<p>It is tied to <b>empiricism</b> (understanding reality through direct observation, measurement or experience), which is <i>one</i> way of knowing. The term was first used in <span class="k">1991 by the Canadian physician Gordon Guyatt</span>; weighing evidence was not new, but EBM made it a formal, rigorous process.</p>
+<p>It is tied to <b>empiricism</b> (understanding reality through direct observation, measurement or experience), which is <i>one</i> way of knowing. The term was first used in 1991 by the Canadian physician Gordon Guyatt; weighing evidence was not new, but EBM made it a formal, rigorous process.</p>
 <table class="tbl"><tr><th>Step</th><th>What you do</th></tr>
 <tr><td><span class="k">Ask</span></td><td>Turn the need for information into an answerable question</td></tr>
 <tr><td><span class="k">Acquire</span></td><td>Find the evidence</td></tr>
@@ -838,10 +838,10 @@ secs:[
 <p>Rigour rises toward the top; the <span class="k">quantity of evidence falls</span> toward the top.</p>
 <table class="tbl"><tr><th>Level (top to bottom)</th><th>What it is</th></tr>
 <tr><td><b>Clinical practice guidelines</b></td><td>Recommendations informed by a systematic review of evidence</td></tr>
-<tr><td><b>Systematic review / meta-analysis</b> (secondary, pre-appraised, filtered)</td><td>Reviews all relevant studies on a question; a meta-analysis combines their data into one conclusion</td></tr>
+<tr><td><b>Systematic review / meta-analysis</b> (secondary, pre-appraised, filtered)</td><td>Reviews all relevant studies on a question; a meta-analysis <span class="k">combines their data into one conclusion</span></td></tr>
 <tr><td><b>Randomized controlled trial</b></td><td>Participants randomly put in experimental or control groups; prospective, tests treatment</td></tr>
 <tr><td><b>Cohort study</b> (observational)</td><td>Follows an exposed group over time for the outcome (prospective)</td></tr>
-<tr><td><b>Case-control study</b> (observational)</td><td>Compares people with the outcome (cases) and without (controls), looking back for risk factors; no intervention</td></tr>
+<tr><td><b>Case-control study</b> (observational)</td><td>Compares people with the outcome (cases) and without (controls), <span class="k">looking back</span> for risk factors; no intervention</td></tr>
 <tr><td><b>Case report/series, narrative reviews, expert opinion, editorials</b></td><td>No design; single patients told as a story</td></tr>
 <tr><td><b>Animal and laboratory studies</b></td><td>No humans involved</td></tr></table>
 <p>If no systematic review exists, move down the pyramid to the next best form.</p>
@@ -901,6 +901,6 @@ secs:[
 ],
 
 rr:["EBM = research evidence + clinical expertise + patient values and preferences; term coined 1991 by Gordon Guyatt (Canadian).","Five A's: Ask, Acquire, Appraise, Apply, Assess.","Question types: therapy (most common), prevention, diagnosis, prognosis, etiology.","PICO: population, intervention, comparison, outcome.","Pyramid (top down): guidelines, SR/meta-analysis, RCT, cohort, case-control, case reports/opinion, animal/lab. Rigour up, quantity down.","Best design: therapy RCT; prognosis cohort; etiology RCT, cohort or case-control.","Epistemic injustice = injustice related to knowledge; positionality shapes research; evidence gaps and epistemicide.","DynaMed (point of care), Cochrane (systematic reviews), PubMed (4500+ journals), Scopus, AccessMedicine.","Boolean: OR widens, AND narrows, NOT excludes; quotes, brackets, truncation*.","Internal vs external validity (generalizability); biases: selection, allocation, observation, confirmation, confounding, recall, attrition. Naicker's antiracism tool; Two-Eyed Seeing."],
-cards:[["Three components of EBM?","Research evidence, clinical expertise, patient values and preferences."],["Who coined 'evidence-based medicine', and when?","Gordon Guyatt, a Canadian physician, in 1991."],["Philosophy EBM is tied to?","Empiricism: knowledge through observation, measurement, experience."],["The five A's of EBM?","Ask, Acquire, Appraise, Apply, Assess."],["What does the Apply step integrate?","The appraised evidence with clinical expertise and the patient's values and preferences."],["Most frequently asked question type?","Therapy (treatment)."],["What must prevention questions weigh?","Harms as well as benefits."],["What does PICO stand for?","Population/patient/problem, Intervention, Comparison/control, Outcome."],["Exercise vs diet to prevent heart attacks in heart disease: question type?","Prevention."],["Top of the evidence pyramid (as shown)?","Clinical practice guidelines, then systematic reviews/meta-analyses."],["What happens to quantity of evidence higher in the pyramid?","It decreases."],["Systematic review vs meta-analysis?","SR comprehensively reviews all relevant studies; a meta-analysis is a subset that combines their data into one conclusion."],["Cohort vs case-control?","Cohort follows an exposed group forward for the outcome; case-control compares those with and without the outcome, looking back for risk factors."],["Optimal design for a therapy question?","RCT."],["Optimal design for a prognosis question?","Cohort study."],["Define epistemic injustice.","Injustice related to knowledge: devaluing or dismissing people in their capacity as knowers."],["What is positionality?","The values, views and location in time and space that shape how one understands the world."],["Example of epistemicide by researchers on the module?","Nutritional experiments on residential school children; 'Maslow's' hierarchy taken from Blackfoot teaching."],["Database of Cochrane Reviews contains?","Systematic reviews and meta-analyses."],["Point-of-care clinical summary tool?","DynaMed."],["How many journals does PubMed index?","Over 4500 biomedical journals."],["Boolean OR vs AND?","OR widens (synonyms); AND narrows (combines concepts)."],["What does truncation (*) do?","Finds all word endings (diet* → diet, diets, dietary)."],["Define external validity.","Generalizability to other people, settings and measures."],["Define internal validity.","Whether the study measured what it set out to, without other explanations."],["Attrition bias?","Loss of participants leaving systematic differences between groups."],["Confounding bias?","Factors other than the intervention influence the results."],["Observation bias?","Participants change behaviour because they know they are observed."],["What does Naicker's tool add?","Questions to identify racial bias, used alongside standard appraisal tools."],["What is Two-Eyed Seeing (Etuaptmumk)?","Seeing with Indigenous and Western ways of knowing together; gifted by Mi'kmaw Elder Albert Marshall."]]}
+cards:[["Three components of EBM?","Research evidence, clinical expertise, patient values and preferences."],["Who coined 'evidence-based medicine', and when?","Gordon Guyatt, a Canadian physician, in 1991."],["Philosophy EBM is tied to?","Empiricism: knowledge through observation, measurement, experience."],["The five A's of EBM?","Ask, Acquire, Appraise, Apply, Assess."],["What does the Apply step integrate?","The appraised evidence with clinical expertise and the patient's values and preferences."],["Most frequently asked question type?","Therapy (treatment)."],["What must prevention questions weigh?","Harms as well as benefits."],["What does PICO stand for?","Population/patient/problem, Intervention, Comparison/control, Outcome."],["Exercise vs diet to prevent heart attacks in heart disease: question type?","Prevention."],["Top of the evidence pyramid (as shown)?","Clinical practice guidelines, then systematic reviews/meta-analyses."],["What happens to quantity of evidence higher in the pyramid?","It decreases."],["Systematic review vs meta-analysis?","SR comprehensively reviews all relevant studies; a meta-analysis is a subset that combines their data into one conclusion."],["Cohort vs case-control?","Cohort follows an exposed group forward for the outcome; case-control compares those with and without the outcome, looking back for risk factors."],["Optimal design for a therapy question?","RCT."],["Optimal design for a prognosis question?","Cohort study."],["Define epistemic injustice.","Injustice related to knowledge: devaluing or dismissing people in their capacity as knowers."],["What is positionality?","The values, views and location in time and space that shape how one understands the world."],["Example of epistemicide by researchers on the module?","Nutritional experiments on residential school children; 'Maslow's' hierarchy taken from Blackfoot teaching."],["Database of Cochrane Reviews contains?","Systematic reviews and meta-analyses."],["Point-of-care clinical summary tool?","DynaMed."],["Define critical appraisal.","Carefully and systematically examining research to judge its trustworthiness, value and relevance in a particular context."],["Boolean OR vs AND?","OR widens (synonyms); AND narrows (combines concepts)."],["What does truncation (*) do?","Finds all word endings (diet* → diet, diets, dietary)."],["Define external validity.","Generalizability to other people, settings and measures."],["Define internal validity.","Whether the study measured what it set out to, without other explanations."],["Attrition bias?","Loss of participants leaving systematic differences between groups."],["Confounding bias?","Factors other than the intervention influence the results."],["Observation bias?","Participants change behaviour because they know they are observed."],["What does Naicker's tool add?","Questions to identify racial bias, used alongside standard appraisal tools."],["What is Two-Eyed Seeing (Etuaptmumk)?","Seeing with Indigenous and Western ways of knowing together; gifted by Mi'kmaw Elder Albert Marshall."]]}
 ]}
 ]});

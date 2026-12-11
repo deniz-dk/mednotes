@@ -1,7 +1,7 @@
 // Week 9 · Red Cells & Anemia (Oct 26–29, 2026)
 BK.weeks.push({n:9, title:"Red Cells & Anemia", blurb:"How the marrow makes blood, how to read a CBC and film, and how to sort anemia by red cell size into iron, globin, marrow, vitamin and destruction problems, then treat it.", groups:[
 {name:"1 · Making blood and reading the CBC", lectures:[
-{id:"w9-hemato", title:"Introduction to Hematopoiesis", who:"Dr. Nikhil Sangle", y:2, mins:6,
+{id:"w9-hemato", title:"Introduction to Hematopoiesis", who:"Dr. Nikhil Sangle", y:3, mins:6,
 big:"One rare, self-renewing stem cell in the marrow makes every blood cell through stepwise maturation, so the marrow holds every stage while normal blood shows only the finished products.",
 los:["Describe the steps of normal hematopoiesis in the fetus, newborn and adult","List factors affecting differentiation, maturation and proliferation of all hematopoietic cell lines","Under normal conditions, compare and contrast hematopoietic cells in the peripheral blood and bone marrow","Explain why bone marrow samples are taken at specific sites"],
 secs:[
@@ -39,10 +39,10 @@ secs:[
 <tr><td><span class="k">Thrombopoietin (TPO)</span></td><td>Platelets; <span class="k">made in the liver</span></td></tr></table>
 <p><b>Stroma</b>: vascular sinuses (endothelium with a thin basement membrane; they control release of mature cells into blood), reticular/adventitial cells, fat (also promotes hematopoiesis), bone cells (osteoblasts make growth factors) and extracellular matrix (fibronectin, collagens, proteoglycans) that anchors developing cells.</p>
 `},
-{t:"Maturation sequences", lo:[1,3], y:"M", h:`
+{t:"Maturation sequences", lo:[1,3], y:"H", h:`
 <p class="why">You need the order of stages to read a smear: a stage that belongs in the marrow showing up in blood is abnormal.</p>
 <table class="tbl"><tr><th>Line</th><th>Stages (youngest → oldest)</th></tr>
-<tr><td>Granulocytes</td><td>Myeloblast → promyelocyte → myelocyte → metamyelocyte → band → <span class="k">segmented neutrophil</span></td></tr>
+<tr><td>Granulocytes</td><td>Myeloblast → promyelocyte → myelocyte → metamyelocyte → band → segmented neutrophil</td></tr>
 <tr><td>Red cells</td><td>Proerythroblast → basophilic → polychromatic → orthochromatic erythroblast (nucleated RBC) → <span class="k">reticulocyte</span> → mature RBC</td></tr>
 <tr><td>Platelets</td><td>Megakaryoblast → promegakaryocyte → megakaryocyte sheds platelets</td></tr>
 <tr><td>Monocytes</td><td>Monoblast → promonocyte → monocyte</td></tr></table>
@@ -50,7 +50,7 @@ secs:[
 <p><b>Leukemia as a stuck assembly line:</b></p>
 <ul><li>Arrest at the <span class="k">myeloblast</span> → acute myeloid leukemia (AML)</li>
 <li>Arrest at the <span class="k">promyelocyte</span> → acute promyelocytic leukemia (APL)</li>
-<li>No arrest, just far too many mature myeloid cells → chronic myeloid leukemia (CML)</li></ul>
+<li><span class="k">No arrest</span>, just far too many mature myeloid cells → chronic myeloid leukemia (CML)</li></ul>
 `},
 {t:"Marrow vs blood: what's normal where", lo:[3], y:"H", h:`
 <p class="why">If a "marrow-only" cell turns up on a blood film, something is pushing immature cells out (marrow infiltration, severe stress, leukemia).</p>
@@ -88,11 +88,11 @@ secs:[
 <tr><td>MCV</td><td>Mean cell volume: average red cell size</td><td>79.0–97.0 fL</td></tr>
 <tr><td>RDW</td><td>Red cell distribution width: spread of sizes</td><td>12.0–15.0</td></tr>
 <tr><td>MPV / Thrombocytes</td><td>Mean platelet volume / platelet count</td><td>7.1–11.1 fL / 150–400 ×10⁹/L</td></tr></table>
-<p><b>Reference ranges</b> are set by each lab from its own reagents and healthy people, as the <span class="k">mean ± 2 standard deviations</span> (covers 95% of the "normal" population). So 5% of healthy people fall outside, and ranges differ between labs and between men and women.</p>
+<p><b>Reference ranges</b> are set by each lab from its own reagents and healthy people, as the <span class="k">mean ± 2 standard deviations</span> (covers 95% of the "normal" population). So <span class="k">5% of healthy people fall outside</span>, and ranges differ between labs and between men and women.</p>
 <p>The CBC does <b>not</b> include kidney, liver or thyroid function, glucose, cholesterol, calcium or electrolytes.</p>
 <div class="case">The lab's example: WBC 0.9, Hb 83, MCV 86.2, platelets &lt;10, neutrophils 0.3. All three lines are low (<b>pancytopenia</b>) with a normal MCV.</div>
 `},
-{t:"The Coulter counter", lo:[2], y:"L", h:`
+{t:"The Coulter counter", lo:[2], y:"M", h:`
 <p class="why">Explains where the MCV and RDW come from: the machine measures each cell's volume one at a time.</p>
 <ol class="steps"><li><b>Setup</b>: a tube with a tiny aperture in its wall sits in a beaker of cells suspended in a weak electrolyte.</li>
 <li><b>Electrodes</b>: one inside the tube, one outside; a current flows through the electrolyte across the aperture.</li>
@@ -177,7 +177,7 @@ secs:[
 <tr><td>Film</td><td>Hypochromic microcytes, anisocytosis (size variation), poikilocytosis (shape variation: target cells, elliptocytes/"pencil" cells)</td></tr>
 <tr><td><span class="k">Ferritin</span> (best single test)</td><td><b>Low</b>. Cut-offs: &lt;15 is specific but misses many; <span class="k">&lt;30 µg/L: sensitivity 92%, specificity 98%</span>; &lt;41: sensitivity 98%, specificity 98%</td></tr>
 <tr><td>Serum iron</td><td>Low</td></tr>
-<tr><td>Transferrin / TIBC</td><td><b>High</b> (the body makes more carrier to grab scarce iron)</td></tr>
+<tr><td>Transferrin / TIBC</td><td><span class="k"><b>High</b></span> (the body makes more carrier to grab scarce iron)</td></tr>
 <tr><td>Transferrin saturation (iron ÷ TIBC × 100)</td><td>Low</td></tr>
 <tr><td>Soluble transferrin receptor</td><td>High (rises with more red cell production and with less tissue iron)</td></tr>
 <tr><td>Zinc protoporphyrin</td><td>High (zinc goes into the porphyrin ring when iron isn't there)</td></tr></table>
@@ -194,7 +194,7 @@ secs:[
 <p><b>Management:</b> treat the underlying disease; transfusion seldom needed; EPO in severe cases.</p>
 <table class="tbl"><tr><th></th><th>Iron deficiency</th><th>Chronic inflammation</th><th>Both</th></tr>
 <tr><td>Serum iron</td><td>↓</td><td>↓</td><td>↓</td></tr>
-<tr><td>Transferrin (TIBC)</td><td><span class="k">↑</span></td><td>↓ to normal</td><td>↓</td></tr>
+<tr><td>Transferrin (TIBC)</td><td>↑</td><td>↓ to normal</td><td>↓</td></tr>
 <tr><td>Transferrin saturation</td><td>↓</td><td>↓</td><td>↓</td></tr>
 <tr><td>Ferritin</td><td><span class="k">↓</span></td><td><span class="k">Normal to ↑</span></td><td>↓ to normal</td></tr>
 <tr><td>Soluble transferrin receptor</td><td>↑</td><td>Normal</td><td>Normal to ↑</td></tr>
@@ -202,14 +202,14 @@ secs:[
 <p>The slide's algorithm (anemia + inflammation + transferrin saturation &lt;16%): ferritin <b>&lt;30</b> → iron deficiency; <b>&gt;100</b> → anemia of chronic disease; <b>30–100</b> → check soluble transferrin receptor (ratio &gt;2 = chronic disease with true iron deficiency, &lt;1 = chronic disease alone).</p>
 <p class="small">Ferritin rises with inflammation (it's an acute phase reactant), so a "normal" ferritin in an inflamed patient doesn't exclude iron deficiency. The algorithm uses ng/mL, which equals µg/L.</p>
 `},
-{t:"Sideroblastic anemia and lead poisoning", lo:[4], y:"M", h:`
+{t:"Sideroblastic anemia and lead poisoning", lo:[4], y:"H", h:`
 <p class="why">Rare, but the film and marrow findings are classic recognition items.</p>
 <p>Heme synthesis happens partly in mitochondria. When it fails, iron that has been brought in can't be used and piles up in the mitochondria, which sit around the nucleus. On an iron stain this forms a ring: the <span class="k">ring sideroblast</span> (pathognomonic, seen in the marrow).</p>
 <table class="tbl"><tr><th>Type</th><th>Causes</th></tr>
 <tr><td>Congenital</td><td><span class="k">X-linked (most common)</span>, autosomal recessive</td></tr>
 <tr><td>Acquired</td><td>Myelodysplastic syndrome; toxins (<span class="k">alcohol, lead</span>); drugs (anti-TB drugs, prior alkylator chemotherapy); <span class="k">vitamin B6 (pyridoxine) deficiency</span></td></tr></table>
 <p><b>History:</b> family history (rare), alcohol, drugs, lead exposure (old house or paint, industrial work, ingestion, non-prescribed remedies). <b>Exam:</b> no severe effects of anemia; splenomegaly uncommon; signs of the cause.</p>
-<p><b>Labs:</b> mild to moderate microcytic, hypochromic anemia; <b>basophilic stippling</b> (blue dots of RNA precipitate in the red cell, classic in lead); <b>Pappenheimer bodies</b> (iron granules); ring sideroblasts in the marrow; iron stores normal (slide).</p>
+<p><b>Labs:</b> mild to moderate microcytic, hypochromic anemia; <b>basophilic stippling</b> (blue dots of RNA precipitate in the red cell, classic in lead); <span class="k"><b>Pappenheimer bodies</b></span> (iron granules); ring sideroblasts in the marrow; iron stores normal (slide).</p>
 <p><b>Management:</b> remove the toxin (<b>chelation for lead</b>, avoid the chemical); pyridoxine helps only occasionally; transfusion sometimes; marrow transplant rarely.</p>
 `},
 {t:"Thalassemias: too little globin", lo:[5], y:"H", h:`
@@ -227,7 +227,7 @@ secs:[
 <p class="small">The slide lists Hb Barts (γ₄) under β-thalassemia; standard teaching places Hb Barts in α-thalassemia, where excess fetal γ chains form tetramers (the hemoglobin of hydrops fetalis).</p>
 `}
 ],
-rr:["Anemia: Hb <135 g/L (men), <115 g/L (women). Microcytic: MCV <80 fL.","Microcytic = too little heme (iron deficiency, chronic inflammation, sideroblastic/lead) or too little globin (thalassemia): TAILS.","Iron deficiency: low RBC, high RDW, high platelets; hypochromic microcytes, pencil/target cells. Ferritin <30 = sens 92%, spec 98%.","Iron deficiency iron studies: ferritin ↓, iron ↓, TIBC ↑, saturation ↓, sTfR ↑, zinc protoporphyrin ↑. Treat iron AND find the cause (GI loss, menses, celiac).","Chronic inflammation: IL-6 → hepcidin → blocks ferroportin → functional iron deficiency. Ferritin normal/high, TIBC low-normal, MCV rarely <75.","Ferritin <30 → IDA; >100 → ACI; 30–100 → soluble transferrin receptor/log ferritin.","Sideroblastic: ring sideroblasts in marrow; X-linked congenital; acquired from MDS, alcohol, lead, drugs, B6 deficiency. Lead: basophilic stippling; chelate.","α-thal: 4 genes (chr 16), HbH = β4, 4 deleted = hydrops; HPLC normal. β-thal: 2 genes (chr 11), HbA2 high on HPLC.","Thal vs IDA: thal has higher RBC count, normal RDW, normal platelets."],
+rr:["Anemia: Hb <135 g/L (men), <115 g/L (women). Microcytic: MCV <80 fL.","Microcytic = too little heme (iron deficiency, chronic inflammation, sideroblastic/lead) or too little globin (thalassemia): TAILS.","Iron deficiency: low RBC, high RDW, high platelets; hypochromic microcytes, pencil/target cells. Ferritin <30 = sens 92%, spec 98%.","Iron deficiency iron studies: ferritin ↓, iron ↓, TIBC ↑, saturation ↓, sTfR ↑, zinc protoporphyrin ↑. Treat iron AND find the cause (GI loss, menses, celiac).","Chronic inflammation: IL-6 → hepcidin → blocks ferroportin → functional iron deficiency. Ferritin normal/high, TIBC low-normal, MCV rarely <75.","Ferritin <30 → IDA; >100 → ACI; 30–100 → soluble transferrin receptor/log ferritin.","Sideroblastic: ring sideroblasts in marrow; X-linked congenital; acquired from MDS, alcohol, lead, drugs, B6 deficiency. Film: basophilic stippling (classic in lead) and Pappenheimer bodies; chelate lead.","α-thal: 4 genes (chr 16), HbH = β4, 4 deleted = hydrops; HPLC normal. β-thal: 2 genes (chr 11), HbA2 high on HPLC.","Thal vs IDA: thal has higher RBC count, normal RDW, normal platelets."],
 cards:[["Hb cut-offs for anemia (men, women)?","<135 g/L in men, <115 g/L in women."],["MCV cut-off for microcytosis?","<80 fL (in a non-transfused person)."],["Why are red cells small when hemoglobin synthesis fails?","Precursors keep dividing on schedule while Hb lags, so extra divisions make smaller cells."],["TAILS?","Thalassemia, Anemia of chronic inflammation, Iron deficiency, Lead, Sideroblastic."],["Iron depletion vs iron deficiency anemia?","Depletion = low stores without anemia; stores empty before the Hb falls."],["During iron treatment, what normalises first: Hb or stores?","Hb; stores refill later."],["Where is iron absorbed, and what does absorption need?","Duodenum and jejunum; needs gastric acid."],["CBC pattern of iron deficiency?","Low RBC count, high RDW, high platelets, low MCV."],["Best first test to confirm iron deficiency?","Serum ferritin."],["Ferritin <30: sensitivity and specificity for iron deficiency?","92% sensitive, 98% specific."],["TIBC in iron deficiency vs chronic inflammation?","High in iron deficiency; low to normal in chronic inflammation."],["Key mediator of anemia of chronic inflammation?","Hepcidin (induced by IL-6), which blocks ferroportin."],["Ferritin in anemia of chronic inflammation?","Normal to high (iron trapped in macrophages)."],["How low does the MCV go in anemia of chronic inflammation?","Rarely below 75 fL."],["Pathognomonic marrow finding of sideroblastic anemia?","Ring sideroblasts (iron-laden mitochondria around the nucleus)."],["Most common congenital sideroblastic anemia inheritance?","X-linked."],["Vitamin deficiency causing sideroblastic anemia?","B6 (pyridoxine)."],["Blood film clue to lead poisoning?","Basophilic stippling."],["Number and location of α-globin genes?","4 genes, 2 on each chromosome 16."],["What is HbH?","A tetramer of β chains (β4), formed in α-thalassemia."],["Result of deleting all 4 α genes?","Hydrops fetalis (stillbirth)."],["HPLC finding in β-thalassemia trait?","Raised HbA2."],["Can a normal HPLC rule out α-thalassemia?","No; order α-globin gene studies or an HbH inclusion test."],["RBC count and RDW: thalassemia vs iron deficiency?","Thal: higher RBC count, normal RDW. IDA: low RBC count, high RDW."]]}
 ,
 {id:"w9-normo", title:"Approach to Normocytic Anemia", who:"Dr. Selay Lam", y:3, mins:8,
@@ -262,7 +262,7 @@ secs:[
 <tr><td>Treatment</td><td>Treat the cause</td><td>Blood products, antibiotics for neutropenic fever; <span class="k">immunosuppression (ATG, cyclosporine, steroids)</span>; <span class="k">marrow transplant</span> if eligible</td></tr></table>
 <p class="small">Why immunosuppression works in aplastic anemia: most acquired cases are thought to be T cells attacking the stem cells (standard context, not on the slide).</p>
 `},
-{t:"Abnormal or replaced marrow: MDS and myelophthisis", lo:[1,3,4], y:"M", h:`
+{t:"Abnormal or replaced marrow: MDS and myelophthisis", lo:[1,3,4], y:"H", h:`
 <p class="why">A blood film with immature cells points to a marrow being crowded out.</p>
 <p><b>Myelodysplastic syndrome (MDS)</b>: an abnormal clone makes too few, ineffective cells. Common in older people, often a slight <b>macrocytic</b> anemia early, later any cytopenia or pancytopenia. Ask about past radiation, toxins and chemotherapy. Details in Myelodysplastic Syndrome.</p>
 <p><b>Myelophthisis</b> = the marrow is <b>replaced</b> by something else:</p>
@@ -339,7 +339,7 @@ secs:[
 <tr><td><b>Liver disease</b></td><td>Extra cholesterol and phospholipid move from plasma lipoproteins into the membrane</td><td><span class="k">Target cells</span> (the cell's most efficient shape); short survival from hypersplenism. Treat the liver disease.</td></tr>
 <tr><td><b>Alcohol</b></td><td>Direct toxicity to the marrow</td><td><span class="k">MCV usually 100–110 fL</span>; may have low platelets. Often mixed with liver disease, nutritional deficiency, iron deficiency from GI bleeding, sideroblastic changes. Stop alcohol, replace nutrients.</td></tr>
 <tr><td><b>Reticulocytosis</b></td><td>Reticulocytes are larger than mature cells</td><td>Find the loss: bleeding vs hemolysis (↑ bilirubin, ↑ LDH, hemosiderinuria, ↓ haptoglobin)</td></tr>
-<tr><td><b>Pseudomacrocytosis</b></td><td>Clumped red cells counted as one big cell</td><td>Multiple myeloma, cold agglutinin disease</td></tr>
+<tr><td><b>Pseudomacrocytosis</b></td><td>Clumped red cells counted as one big cell</td><td><span class="k">Multiple myeloma, cold agglutinin disease</span></td></tr>
 <tr><td><b>MDS</b></td><td>Abnormal DNA synthesis</td><td>Older patient, slight macrocytic anemia, later any cytopenia; <b>pseudo-Pelger-Huët</b> (bilobed) neutrophils. Needs marrow morphology and cytogenetics. Transfusion, EPO, chemotherapy, transplant.</td></tr>
 <tr><td><b>Hypothyroidism</b></td><td>Not always macrocytic</td><td>Cold intolerance, depression, weight gain, hair loss, constipation, low BP and heart rate. Can coexist with <b>pernicious anemia</b> (both autoimmune). Treat with thyroid replacement.</td></tr></table>
 <p class="small">MDS appears in both columns: it is megaloblastic-looking in the marrow but isn't a vitamin problem. More in Myelodysplastic Syndrome.</p>
@@ -391,7 +391,7 @@ secs:[
 {t:"G6PD deficiency", lo:[1,4], y:"H", h:`
 <p class="why">The classic "hemolysis after a drug or infection" vignette, with bite cells on the film.</p>
 <p>Red cells have no nucleus and can't replace damaged proteins, so they rely on <b>glutathione (GSH)</b> to neutralise oxidants. G6PD makes the NADPH (via the hexose monophosphate shunt) that keeps glutathione working. Without it, oxidants damage hemoglobin.</p>
-<p class="flow">Oxidant stress → Hb sulfhydryl groups oxidised → Hb precipitates as <b>Heinz bodies</b> → spleen bites them out → <b>bite and blister cells</b></p>
+<p class="flow">Oxidant stress → Hb sulfhydryl groups oxidised → Hb precipitates as <span class="k"><b>Heinz bodies</b></span> → spleen bites them out → <b>bite and blister cells</b></p>
 <ul><li>The <span class="k">most common red cell enzyme defect</span>. <span class="k">X-linked recessive</span>, so mostly males; &gt;400 variants, most don't cause hemolysis. Common in Mediterranean, Asian and African ancestry.</li>
 <li><b>Triggers:</b> <span class="k">infections</span> (phagocytes release H₂O₂), <span class="k">drugs</span> (antimalarials such as primaquine, sulfonamides, high-dose ASA).</li>
 <li>Older red cells have less enzyme, so they lyse first. Hemolysis is both intra- and extravascular.</li>
@@ -420,8 +420,8 @@ secs:[
 <p class="small">A positive DAT doesn't always mean significant hemolysis. For cold antibodies, binding below 30 °C isn't clinically significant; titres and thermal amplitude are measured.</p>
 <p><b>Alloimmune hemolysis</b> (antibodies against someone else's red cells):</p>
 <ul><li><b>Hemolytic disease of the newborn</b>: an Rh− mother sensitised to Rh makes anti-Rh IgG, which crosses the placenta and lyses the Rh+ fetus's red cells.</li>
-<li><b>Immediate hemolytic transfusion reaction</b>: mismatch (ABO, Kell, Duffy) → pre-existing IgM fixes complement → <span class="k">intravascular</span> hemolysis.</li>
-<li><b>Delayed hemolytic transfusion reaction</b>: hemolysis <span class="k">5–10 days</span> after transfusion, from a memory (anamnestic) response in someone sensitised before; the antibody screen was negative because titres were low.</li></ul>
+<li><b>Immediate hemolytic transfusion reaction</b>: mismatch (ABO, Kell, Duffy) → pre-existing IgM fixes complement → intravascular hemolysis.</li>
+<li><b>Delayed hemolytic transfusion reaction</b>: hemolysis 5–10 days after transfusion, from a memory (anamnestic) response in someone sensitised before; the antibody screen was negative because titres were low.</li></ul>
 `},
 {t:"Infection, mechanical, thermal and PNH", lo:[1,4], y:"M", h:`
 <p class="why">The non-immune acquired causes, each with a tell-tale film or test.</p>
@@ -442,7 +442,7 @@ cards:[["Four lab markers of hemolysis?","↑ Reticulocytes, ↑ unconjugated bi
 big:"Hemoglobinopathies are either the wrong globin (sickle cell disease: HbS polymerises when deoxygenated and blocks vessels) or too little globin (thalassemia: the unpaired chains damage red cells); the number of genes hit sets the severity.",
 los:["Discuss a general overview of hemoglobinopathies","Discuss the pathophysiology, clinical features and management of sickle cell disease","Discuss the pathophysiology, clinical features and management of thalassemias"],
 secs:[
-{t:"Hemoglobin genes and the fetal-to-adult switch", lo:[1], y:"M", h:`
+{t:"Hemoglobin genes and the fetal-to-adult switch", lo:[1], y:"H", h:`
 <p class="why">Explains why β-chain diseases (sickle cell, β-thalassemia) only show up a few months after birth, and what an electrophoresis report is measuring.</p>
 <ul><li>Hemoglobin is a tetramer of two α-like and two β-like chains ("a dimer of dimers").</li>
 <li><b>α genes</b>: on <span class="k">chromosome 16</span>, two per chromosome, so <b>4 in total</b>. <b>β-like genes</b> (ε, γ, δ, β): on <span class="k">chromosome 11</span>, so 2 β genes in total.</li></ul>
@@ -455,7 +455,7 @@ secs:[
 `},
 {t:"Sickle cell disease: genetics and mechanism", lo:[2], y:"H", h:`
 <p class="why">The most common serious hemoglobinopathy in Canada. Everything that goes wrong flows from one event: HbS polymerising.</p>
-<ul><li>Autosomal recessive disorder of the β-globin gene. <span class="k">HbS: glutamate replaced by valine</span> (a single nucleotide substitution). <b>HbC</b>: glutamate replaced by lysine. Over 475 Hb variants exist.</li>
+<ul><li>Autosomal recessive disorder of the β-globin gene. <span class="k">HbS: glutamate replaced by valine</span> (a single nucleotide substitution). <b>HbC</b>: <span class="k">glutamate replaced by lysine</span>. Over 475 Hb variants exist.</li>
 <li><span class="k">Deoxygenated HbS polymerises</span> into long fibres that bend the cell into a sickle. That is the primary event; it drives inflammation and cells sticking to vessel walls, which blocks small vessels.</li></ul>
 <table class="tbl"><tr><th>Genotype</th><th>What it means</th></tr>
 <tr><td><b>SS</b> (homozygous)</td><td>Two HbS genes: sickle cell disease</td></tr>
@@ -581,8 +581,8 @@ secs:[
 <table class="tbl"><tr><th></th><th>Lower risk (lower IPSS)</th><th>Higher risk (higher IPSS)</th></tr>
 <tr><td>Goal</td><td>Quality of life, improve anemia and reduce transfusions, manage iron overload</td><td>Alter the course of disease, slow progression, improve survival or cure</td></tr>
 <tr><td>Options</td><td>Supportive transfusions and antibiotics; <span class="k">growth factors: EPO ± G-CSF</span>; iron chelation; <b>lenalidomide</b> for del(5q)</td><td>Supportive care; <span class="k">hypomethylating agents (azacitidine, decitabine)</span>; high-dose (AML-type) chemotherapy; <span class="k">stem cell transplant</span></td></tr></table>
-<p><b>Transfusion</b> is the backbone: anemia is the most frequent cytopenia, 60% develop severe anemia, and for <span class="k">40% of patients transfusion is the only treatment</span>. There is no single threshold; it depends on the patient and symptoms (most recently about Hb &lt;70 g/L). It relieves fatigue and improves quality of life.</p>
-<p><b>Iron overload</b>: suspect after <span class="k">&gt;20 units of red cells</span>. Iron damages liver, heart, pancreas, brain, joints and endocrine glands and raises mortality. Monitor <b>ferritin</b> (and liver MRI). Start chelation in transfusion-dependent patients with iron-related organ damage or <span class="k">ferritin &gt;1000 µg/L</span>: <b>deferoxamine</b> (Desferal, injection) or <b>deferasirox</b> (Exjade, oral).</p>
+<p><b>Transfusion</b> is the backbone: anemia is the most frequent cytopenia, 60% develop severe anemia, and for 40% of patients transfusion is the only treatment. There is no single threshold; it depends on the patient and symptoms (most recently about <span class="k">Hb &lt;70 g/L</span>). It relieves fatigue and improves quality of life.</p>
+<p><b>Iron overload</b>: suspect after &gt;20 units of red cells. Iron damages liver, heart, pancreas, brain, joints and endocrine glands and raises mortality. Monitor <b>ferritin</b> (and liver MRI). Start chelation in transfusion-dependent patients with iron-related organ damage or <span class="k">ferritin &gt;1000 µg/L</span>: <b>deferoxamine</b> (Desferal, injection) or <b>deferasirox</b> (Exjade, oral).</p>
 <p><b>MDS with isolated del(5q)</b>: &lt;10% of MDS, more often women, median age about 65, macrocytic anemia with <b>normal or high platelets</b>. Good survival (about 12 years) and responds to oral <span class="k">lenalidomide</span> (Revlimid).</p>
 <p><b>Azacitidine</b> improves survival and quality of life, reduces transfusions and delays transformation to AML. <b>Stem cell transplant</b> in selected younger, fit patients (generally up to 70) is the only potential cure. Despite these, most patients need ongoing supportive care and die of their disease.</p>
 <p class="small">The notes describe del(5q) as "loss of the short arm of chromosome 5"; 5q is the long arm (p = short, q = long). The azacitidine benefit list is marked "not specifically examined".</p>
@@ -617,12 +617,12 @@ secs:[
 <table class="tbl"><tr><th>Oral preparation</th><th>Tablet (mg)</th><th>Elemental iron (mg)</th></tr>
 <tr><td>Ferrous gluconate</td><td>300–325</td><td>30–36</td></tr>
 <tr><td>Ferrous sulfate</td><td>300–325</td><td>60–66</td></tr>
-<tr><td>Ferrous fumarate</td><td>300</td><td><span class="k">90–100</span></td></tr>
+<tr><td>Ferrous fumarate</td><td>300</td><td>90–100</td></tr>
 <tr><td>Iron polysaccharide (Niferex, Feramax)</td><td>150</td><td>150</td></tr>
 <tr><td>Heme iron polypeptide (Proferrin)</td><td>11</td><td>11 (heme iron)</td></tr></table>
 <p>About 50–100 mg of iron is incorporated into hemoglobin per day. <span class="k">Avoid sustained-release or enteric-coated iron</span> (it passes the duodenum before dissolving).</p>
 <p><b>Side effects:</b> <span class="k">common and dose-related, mostly GI</span>: nausea, epigastric pain, constipation or diarrhea. <span class="k">Overdose is acutely toxic and can be lethal</span>, especially in children: keep it in childproof containers.</p>
-<p><b>IV iron</b> when the patient <span class="k">can't tolerate oral iron, can't absorb it</span>, or is losing more than oral iron can replace.</p>
+<p><b>IV iron</b> when the patient can't tolerate oral iron, can't absorb it, or is losing more than oral iron can replace.</p>
 <p><b>What happens after iron starts (PB and marrow changes):</b></p>
 <ol class="steps"><li>Marrow red cell precursors take up the iron for erythropoiesis</li>
 <li><span class="k">Reticulocytosis in 5–7 days</span> (about 1 week)</li>
