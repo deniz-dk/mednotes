@@ -1,0 +1,289 @@
+[
+[
+"w9-hemato",
+"The stem cell and its two lineages",
+"2026-10-26_01_Introduction-to-Hematopoiesis.pdf",
+14,
+[
+0.26,
+0.17,
+0.765,
+0.68
+],
+"The hematopoietic hierarchy: one stem cell, a myeloid and a lymphoid branch, and the mature cells each makes."
+],
+[
+"w9-hemato",
+"Maturation sequences",
+"2026-10-26_01_Introduction-to-Hematopoiesis.pdf",
+16,
+null,
+"Red cell maturation in the marrow: the nucleus condenses and is expelled before the reticulocyte enters the blood."
+],
+[
+"w9-hemato",
+"Getting a marrow sample",
+"2026-10-26_01_Introduction-to-Hematopoiesis.pdf",
+19,
+null,
+"Bone marrow aspirate and core biopsy, usually from the posterior iliac crest."
+],
+[
+"w9-fatigue",
+"The Coulter counter",
+"2026-10-26_02_Approach-to-Fatigue-Bloody-Online-Lab_NOTES.pdf",
+12,
+[
+0.12,
+0.05,
+0.88,
+0.44
+],
+"Coulter principle: each cell crossing the aperture makes a pulse; a large cell (C) gives a taller pulse than a small one (D)."
+],
+[
+"w9-fatigue",
+"Anemia and the MCV differential",
+"2026-10-26_02_Approach-to-Fatigue-Bloody-Online-Lab_NOTES.pdf",
+29,
+[
+0.1,
+0.08,
+0.89,
+0.66
+],
+"The lab's anemia differential sorted by MCV (LHSC range 79–97 fL)."
+],
+[
+"w9-fatigue",
+"Red cell shapes from membrane and hemoglobin changes",
+"2026-10-26_02_Approach-to-Fatigue-Bloody-Online-Lab_NOTES.pdf",
+38,
+[
+0.18,
+0.09,
+0.82,
+0.55
+],
+"Spherocytes (arrows): small, dense, no central pallor. Seen in hereditary spherocytosis and warm AIHA."
+],
+[
+"w9-fatigue",
+"Fragments, teardrops, stacks and clumps",
+"2026-10-26_02_Approach-to-Fatigue-Bloody-Online-Lab_NOTES.pdf",
+37,
+[
+0.11,
+0.3,
+0.88,
+0.54
+],
+"Schistocytes (arrows) in microangiopathic hemolysis, with computer-arranged examples on the right."
+],
+[
+"w9-micro",
+"Iron deficiency: diagnosis and management",
+"2026-10-26_03_Approach-to-Microcytic-Anemia.pdf",
+22,
+"img",
+"Iron deficiency film: hypochromic microcytes with pencil cells."
+],
+[
+"w9-micro",
+"Anemia of chronic inflammation",
+"2026-10-26_03_Approach-to-Microcytic-Anemia.pdf",
+31,
+null,
+"Separating iron deficiency from anemia of chronic inflammation with ferritin and iron studies."
+],
+[
+"w9-micro",
+"Sideroblastic anemia and lead poisoning",
+"2026-10-26_03_Approach-to-Microcytic-Anemia.pdf",
+38,
+"img",
+"Ring sideroblast on marrow iron stain: blue iron granules around the nucleus of a red cell precursor."
+],
+[
+"w9-micro",
+"Thalassemias: too little globin",
+"2026-10-26_03_Approach-to-Microcytic-Anemia.pdf",
+51,
+"img",
+"Thalassemia film: microcytes and target cells."
+],
+[
+"w9-normo",
+"The normocytic differential",
+"2026-10-26_04_Approach-to-Normocytic-Anemia.pdf",
+17,
+null,
+"Normocytic anemia sorted by the reticulocyte count."
+],
+[
+"w9-normo",
+"Empty marrow: red cell aplasia and aplastic anemia",
+"2026-10-26_04_Approach-to-Normocytic-Anemia.pdf",
+26,
+null,
+"Aplastic anemia: a fatty, empty marrow biopsy compared with normal cellularity."
+],
+[
+"w9-normo",
+"Abnormal or replaced marrow: MDS and myelophthisis",
+"2026-10-26_04_Approach-to-Normocytic-Anemia.pdf",
+31,
+null,
+"Myelophthisis: teardrop cells and a leucoerythroblastic film."
+],
+[
+"w9-macro",
+"What a megaloblast is",
+"2026-10-26_05_Approach-to-Macrocytic-Anemia.pdf",
+8,
+null,
+"Normoblastic vs megaloblastic maturation: in megaloblasts the nucleus lags behind the cytoplasm."
+],
+[
+"w9-macro",
+"Working up megaloblastic anemia",
+"2026-10-26_05_Approach-to-Macrocytic-Anemia.pdf",
+23,
+"img",
+"Hypersegmented neutrophil, a clue to B12 or folate deficiency."
+],
+[
+"w9-macro",
+"Non-megaloblastic causes",
+"2026-10-26_05_Approach-to-Macrocytic-Anemia.pdf",
+39,
+"img",
+"Pseudo-Pelger-Huët (bilobed) neutrophil, pointing to MDS."
+],
+[
+"w9-hemolytic",
+"The two-step approach: DAT, then film",
+"2026-10-28_06_Approach-to-Hemolytic-Anemia.pdf",
+19,
+null,
+"After a negative DAT, the blood film points to the cause of hemolysis."
+],
+[
+"w9-hemolytic",
+"G6PD deficiency",
+"2026-10-28_06_Approach-to-Hemolytic-Anemia.pdf",
+26,
+null,
+"G6PD deficiency: bite cells on the film and Heinz bodies on supravital stain."
+],
+[
+"w9-hemolytic",
+"Hereditary spherocytosis",
+"2026-10-28_06_Approach-to-Hemolytic-Anemia.pdf",
+30,
+null,
+"Hereditary spherocytosis: defects in the membrane skeleton proteins that tie the bilayer down."
+],
+[
+"w9-hemolytic",
+"Infection, mechanical, thermal and PNH",
+"2026-10-28_06_Approach-to-Hemolytic-Anemia.pdf",
+50,
+"img",
+"Schistocytes from mechanical red cell damage."
+],
+[
+"w9-hgbopathy",
+"Sickle cell disease: genetics and mechanism",
+"2026-10-28_07_Hemoglobinopathy_NOTES.pdf",
+6,
+[
+0.12,
+0.09,
+0.88,
+0.49
+],
+"Peripheral smear with sickle cells (arrows)."
+],
+[
+"w9-hgbopathy",
+"Diagnosing hemoglobinopathies",
+"2026-10-28_07_Hemoglobinopathy_NOTES.pdf",
+17,
+[
+0.11,
+0.53,
+0.95,
+0.93
+],
+"Hemoglobin electrophoresis patterns: normal, β-thalassemia minor, sickle trait and sickle-β+ thalassemia."
+],
+[
+"w9-hgbopathy",
+"β-thalassemia",
+"2026-10-28_07_Hemoglobinopathy_NOTES.pdf",
+28,
+[
+0.11,
+0.32,
+0.95,
+0.62
+],
+"β-thalassemia major film: target cells, a nucleated red cell, microcytosis and hypochromia."
+],
+[
+"w9-hgbopathy",
+"α-thalassemia: counting genes",
+"2026-10-28_07_Hemoglobinopathy_NOTES.pdf",
+32,
+[
+0.08,
+0.06,
+0.92,
+0.43
+],
+"α-thalassemia by number of genes lost, with Hb Barts at birth and HbH in adults."
+],
+[
+"w9-mds",
+"What MDS is",
+"2026-10-28_08_Myelodysplastic-Syndrome_NOTES.pdf",
+4,
+[
+0.11,
+0.06,
+0.88,
+0.4
+],
+"In MDS the blast stem cell fails to produce normal red cells, white cells and platelets."
+],
+[
+"w9-mds",
+"Diagnosis and the differential",
+"2026-10-28_08_Myelodysplastic-Syndrome_NOTES.pdf",
+8,
+[
+0.13,
+0.1,
+0.95,
+0.53
+],
+"Dysplasia in each line: pseudo-Pelger-Huët neutrophils, nuclear bridging in erythroblasts, micromegakaryocytes (not specifically examined)."
+],
+[
+"w9-pharm",
+"Iron physiology that guides treatment",
+"2026-10-28_09_Pharmacological-Treatment-of-Anemias.pdf",
+13,
+null,
+"Iron bioavailability: heme iron is absorbed best; acid and vitamin C help, phytates hinder."
+],
+[
+"w9-pharm",
+"B12 and folate: absorption and the key distinction",
+"2026-10-28_09_Pharmacological-Treatment-of-Anemias.pdf",
+29,
+null,
+"The B12 absorption pathway from stomach to terminal ileum."
+]
+]

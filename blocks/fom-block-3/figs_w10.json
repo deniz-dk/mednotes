@@ -1,0 +1,274 @@
+[
+[
+"w10-hemostasis",
+"Antiplatelet drugs and platelet function disorders",
+"2026-11-02_11_Hemostasis.pdf",
+22,
+[
+0.206,
+0.122,
+0.794,
+0.463
+],
+"Where antiplatelet drugs act: aspirin on cyclooxygenase, clopidogrel on the ADP receptor, abciximab on GP IIb/IIIa."
+],
+[
+"w10-hemostasis",
+"Coagulation factors and the classic cascade",
+"2026-11-02_11_Hemostasis.pdf",
+26,
+[
+0.206,
+0.537,
+0.794,
+0.878
+],
+"The classic cascade: extrinsic (TF–VIIa), intrinsic (XII, XI, IX, VIII) and common (X, V, II, fibrinogen) pathways."
+],
+[
+"w10-hemostasis",
+"The brakes: natural anticoagulants",
+"2026-11-02_11_Hemostasis.pdf",
+32,
+[
+0.206,
+0.122,
+0.794,
+0.463
+],
+"Protein C pathway: thrombin bound to thrombomodulin activates protein C, which with protein S inactivates Va and VIIIa."
+],
+[
+"w10-hemostasis",
+"Fibrinolysis: removing the clot",
+"2026-11-02_11_Hemostasis.pdf",
+34,
+[
+0.206,
+0.537,
+0.794,
+0.878
+],
+"Plasmin breaks cross-linked fibrin into degradation products, including D-dimer."
+],
+[
+"w10-massive",
+"Approach to bleeding",
+"2026-11-02_12_Approach-to-Massively-Bleeding-Patient_NOTES.pdf",
+6,
+"img",
+"Primary vs secondary hemostasis: platelet plug versus fibrin clot."
+],
+[
+"w10-massive",
+"Blood bank tests and informed consent",
+"2026-11-02_12_Approach-to-Massively-Bleeding-Patient_NOTES.pdf",
+13,
+"img",
+"ABO red cell compatibility: which donor groups each recipient can receive."
+],
+[
+"w10-massive",
+"Risks of transfusion",
+"2026-11-02_12_Approach-to-Massively-Bleeding-Patient_NOTES.pdf",
+36,
+"img",
+"Non-infectious transfusion reactions grouped by presenting sign."
+],
+[
+"w10-coagadult",
+"The coagulation tests: PT/INR, aPTT, TT, fibrinogen",
+"2026-11-02_13_Approach-to-Coagulopathy-in-Adults.pdf",
+8,
+null,
+"Memorising the cascade: which factors the PTT and the INR measure."
+],
+[
+"w10-coagadult",
+"Physical exam: platelet plug vs fibrin clot",
+"2026-11-02_13_Approach-to-Coagulopathy-in-Adults.pdf",
+29,
+null,
+"Primary vs secondary bleeding: site, lesions and timing."
+],
+[
+"w10-coagadult",
+"Interpreting the pattern (and the mixing study)",
+"2026-11-02_13_Approach-to-Coagulopathy-in-Adults.pdf",
+12,
+null,
+"Differential diagnosis of an isolated long PTT, an isolated high INR, or both."
+],
+[
+"w10-coagpeds",
+"Where the child bleeds points to the disorder",
+"2026-11-02_14_Coagulopathy-in-Children.pdf",
+6,
+null,
+"Types of bleeding and the disorders they suggest in children."
+],
+[
+"w10-coagpeds",
+"Labs, and why newborns have long clotting times",
+"2026-11-02_14_Coagulopathy-in-Children.pdf",
+17,
+null,
+"Lab findings in congenital factor deficiency, DIC, vitamin K deficiency and liver disease."
+],
+[
+"w10-coagpeds",
+"Scenario 2: hemophilia",
+"2026-11-02_14_Coagulopathy-in-Children.pdf",
+26,
+null,
+"Hemophilia severity by factor level, with the X-linked inheritance pattern."
+],
+[
+"w10-coagpeds",
+"Scenario 3: von Willebrand disease",
+"2026-11-02_14_Coagulopathy-in-Children.pdf",
+38,
+null,
+"Types of von Willebrand disease: defect, frequency and inheritance."
+],
+[
+"w10-thrombocytopenia",
+"Confirm it, grade it, find the mechanism",
+"2026-11-04_15_Approach-to-Thrombocytopenia.pdf",
+11,
+null,
+"Causes of thrombocytopenia by mechanism: production, destruction, sequestration, other."
+],
+[
+"w10-thrombocytopenia",
+"Increased destruction: the comparison table",
+"2026-11-04_15_Approach-to-Thrombocytopenia.pdf",
+57,
+null,
+"Summary: onset, severity and key features of ITP, TTP, HUS, DIC, HIT, splenomegaly and marrow disease."
+],
+[
+"w10-thrombocytopenia",
+"Thrombotic microangiopathies: TTP, HUS, DIC",
+"2026-11-04_15_Approach-to-Thrombocytopenia.pdf",
+36,
+null,
+"ADAMTS-13 cleaves ultra-large vWF multimers; without it, platelets string together in TTP."
+],
+[
+"w10-thrombocytopenia",
+"Heparin-induced thrombocytopenia (HIT)",
+"2026-11-04_15_Approach-to-Thrombocytopenia.pdf",
+52,
+null,
+"The 4T score for estimating the probability of HIT."
+],
+[
+"w10-thrombosis",
+"Diagnosing DVT",
+"2026-11-04_16_Thrombosis.pdf",
+12,
+null,
+"DVT algorithm: Wells probability, D-dimer and compression ultrasound."
+],
+[
+"w10-thrombosis",
+"Diagnosing PE",
+"2026-11-04_16_Thrombosis.pdf",
+17,
+null,
+"PE algorithm: pre-test probability, D-dimer, V/Q or CTPA, and leg ultrasound."
+],
+[
+"w10-thrombosis",
+"How long to anticoagulate",
+"2026-11-04_16_Thrombosis.pdf",
+23,
+null,
+"Duration of anticoagulation by risk of recurrence."
+],
+[
+"w10-anticoag",
+"Who gets anticoagulated, and the trade-off",
+"2026-11-04_17_Pharmacology-and-Reversal-of-Anticoagulant.pdf",
+30,
+null,
+"Where each anticoagulant acts in the cascade."
+],
+[
+"w10-anticoag",
+"Low molecular weight heparin (LMWH)",
+"2026-11-04_17_Pharmacology-and-Reversal-of-Anticoagulant.pdf",
+14,
+null,
+"How heparin and LMWH act through antithrombin on thrombin and factor Xa."
+],
+[
+"w10-anticoag",
+"Warfarin (vitamin K antagonist)",
+"2026-11-04_17_Pharmacology-and-Reversal-of-Anticoagulant.pdf",
+28,
+null,
+"Managing a high INR or bleeding on warfarin."
+],
+[
+"w10-anticoag",
+"Direct oral anticoagulants (DOACs)",
+"2026-11-04_17_Pharmacology-and-Reversal-of-Anticoagulant.pdf",
+33,
+null,
+"Comparison of warfarin and the DOACs: target, dosing, half-life, renal clearance, interactions."
+],
+[
+"w10-appraisal",
+"Evidence-based medicine and study designs",
+"2026-11-05_18_Clinical-Epidemiology-Critical-Appraisal.pdf",
+3,
+[
+0.082,
+0.088,
+0.918,
+0.451
+],
+"Research designs: descriptive vs analytical, observational vs experimental."
+],
+[
+"w10-appraisal",
+"Trial phases, protocol and designs",
+"2026-11-05_18_Clinical-Epidemiology-Critical-Appraisal.pdf",
+19,
+[
+0.082,
+0.088,
+0.918,
+0.451
+],
+"CONSORT flow diagram: enrolment, allocation, follow-up and analysis."
+],
+[
+"w10-appraisal",
+"P-values, confidence intervals, error and power",
+"2026-11-05_18_Clinical-Epidemiology-Critical-Appraisal.pdf",
+24,
+[
+0.082,
+0.088,
+0.918,
+0.451
+],
+"Confidence intervals for a difference: superiority shown when the interval excludes zero."
+],
+[
+"w10-appraisal",
+"Quantifying treatment effects: ARR, RRR, NNT",
+"2026-11-05_18_Clinical-Epidemiology-Critical-Appraisal.pdf",
+41,
+[
+0.082,
+0.088,
+0.918,
+0.451
+],
+"Worked example: ARR, RR, RRR and NNT for stroke prevention."
+]
+]

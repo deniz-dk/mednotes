@@ -7,7 +7,8 @@ Personal study site built from Schulich MD lecture slides.
 ```
 Courses
 ├── Foundations of Medicine
-│   ├── Block 1–3, 5   (placeholders)
+│   ├── Block 1–2, 5   (placeholders)
+│   ├── Block 3: Hematology   (live, 32 lectures)
 │   └── Block 4: Immunity & Infection   (live, 26 lectures)
 ├── Principles of Medicine 1   (placeholder)
 ├── Principles of Medicine 2   (placeholder)
