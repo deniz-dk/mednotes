@@ -1,0 +1,19 @@
+[
+["c2-mech","Reentry: refractoriness and the circuit","10_p18.jpg","How re-entry starts: a sinus beat conducts down both limbs; a premature beat blocks in the longer-refractory β limb, creeps down the slow α limb and, if slowed enough, returns up β to start re-entry."],
+["c2-mech","Reentry circuits in the clinic","10_p22.jpg","VT in healed MI: the circuit winds slowly through the peri-infarct zone between islands of infarcted myocardium and returns through healthy muscle."],
+["c2-mech","Triggered activity, long QT and torsades","10_p28.jpg","An early afterdepolarization (EAD) on a prolonged action potential, and the torsade de pointes it can trigger."],
+["c2-brady","AV block: first and second degree","11_p32.jpg","AV block summary: 1st degree (long PR, no drop), Mobitz I (PR lengthens, then a drop), Mobitz II (constant PR, sudden drop), 3rd degree (P waves and QRSs march independently)."],
+["c2-brady","Complete (3rd degree) AV block","11_p29.jpg","Complete AV block: block in the AV node gives a narrow escape above 40 bpm (top); block below it gives a slower wide escape below 40 bpm (bottom)."],
+["c2-brady","Bundle branch and fascicular block","11_p35.jpg","Left bundle branch block: delayed LV depolarization gives a wide, deep negative QRS in V1 and a broad R in V6."],
+["c2-syncope","Causes and prognosis","12_p11.jpg","Survival after syncope (Soteriades 2002): cardiac syncope has the worst survival; vasovagal syncope tracks people with no syncope."],
+["c2-syncope","Vasovagal syncope: presentation and mechanism","12_p21.jpg","The vasovagal reflex: standing lowers venous return and output, sympathetic drive rises, then a vagal surge drops heart rate, SVR and BP."],
+["c2-svtvt","Narrow vs wide: why the distinction matters","13_p7.jpg","Wide complex tachycardia (VT): broad, regular QRS complexes with no clear P waves."],
+["c2-svtvt","Types of SVT: AV node independent or dependent","13_p14.jpg","Blocking the AV node: in atrial tachycardia (top) atrial waves keep coming through the block (arrows); in junctional re-entry (bottom) the tachycardia stops."],
+["c2-svtvt","Wide complex tachycardia: VT or SVT with aberrancy","13_p32.jpg","Accessory pathway rhythms: A down the AV node and up the pathway (narrow); B the same with BBB (wide); C down the pathway (wide); D AF down both routes (irregular, wide)."],
+["c2-af","Recognising AF on the ECG","14_p8.jpg","Atrial flutter (top): regular organized flutter waves. Atrial fibrillation (bottom): no P waves and irregularly irregular QRSs."],
+["c2-af","Three consequences of AF","14_p16.jpg","Mechanism of stroke in AF: slow-moving blood pools in the left atrium and clots in the left atrial appendage, then embolizes to the brain."],
+["c2-af","Stroke prevention: CHADS-65","14_p20.jpg","The CCS CHADS-65 pathway for non-valvular AF: age ≥65 or any CHADS2 factor → oral anticoagulant (DOAC preferred); CAD/PAD only → ASA 81 mg; otherwise none."],
+["c2-antiarr","The action potential and where drugs act","15_p5.jpg","Ventricular action potential phases 0-4 against the ECG: a slower phase 0 widens the QRS; a longer plateau prolongs the QT."],
+["c2-antiarr","Principles of therapy","15_p20.jpg","CAST: survival after MI was lower with encainide or flecainide than with placebo, showing that suppressing PVCs can be harmful."],
+["c2-antiarr","Cases: stable, unstable or dead","15_p60.jpg","ACLS adult tachycardia with a pulse: unstable → synchronized cardioversion; stable wide QRS → adenosine only if regular and monomorphic, antiarrhythmic infusion; stable narrow → vagal manoeuvres, adenosine, beta-blocker or CCB."]
+]

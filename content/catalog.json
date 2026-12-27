@@ -13,7 +13,10 @@
       ]
     },
     {"slug": "principles-of-medicine-1", "title": "Principles of Medicine 1", "short": "PoM 1", "color": "pom1",
-     "blurb": "Placeholder — blocks will be added as the course runs.", "blocks": []},
+     "blurb": "Year 1 system blocks, starting with Cardiology. More blocks will be added as the course runs.",
+     "blocks": [
+        {"slug": "cardiology", "title": "Cardiology", "subtitle": "Heart structure, rhythm, valves, ischemia & heart failure", "weeks": "Weeks 1–5", "lectures": 42, "status": "live", "app": "pom-cardiology"}
+     ]},
     {"slug": "principles-of-medicine-2", "title": "Principles of Medicine 2", "short": "PoM 2", "color": "pom2",
      "blurb": "Placeholder — blocks will be added as the course runs.", "blocks": []},
     {"slug": "transition-to-clerkship", "title": "Transition to Clerkship", "short": "TtC", "color": "ttc",
