@@ -6,7 +6,7 @@ c3xperi:['Pericarditis, tamponade or constriction?','Choose a syndrome. The draw
 });
 SIDE.add('c3xperi');
 
-const c3cl=(v,a,z)=>Math.min(z,Math.max(a,isNaN(v)?a:v));
+const c3xcl=(v,a,z)=>Math.min(z,Math.max(a,isNaN(v)?a:v));
 
 /* ---- diagnostic pathway for hypertension ---- */
 V.c3xdx=el=>{
@@ -61,10 +61,10 @@ V.c3xdx=el=>{
  };
  b.querySelectorAll('.pm .pill').forEach(p=>p.onclick=()=>{m=+p.dataset.i;setPills(b.querySelector('.pm'),m);draw();});
  b.querySelectorAll('.po .pill').forEach(p=>p.onclick=()=>{o=+p.dataset.i;setPills(b.querySelector('.po'),o);draw();});
- b.querySelector('.ros').oninput=e=>{os=c3cl(+e.target.value,110,200);draw();};
- b.querySelector('.rod').oninput=e=>{od=c3cl(+e.target.value,60,125);draw();};
- b.querySelector('.rxs').oninput=e=>{xs=c3cl(+e.target.value,100,190);draw();};
- b.querySelector('.rxd').oninput=e=>{xd=c3cl(+e.target.value,55,120);draw();};
+ b.querySelector('.ros').oninput=e=>{os=c3xcl(+e.target.value,110,200);draw();};
+ b.querySelector('.rod').oninput=e=>{od=c3xcl(+e.target.value,60,125);draw();};
+ b.querySelector('.rxs').oninput=e=>{xs=c3xcl(+e.target.value,100,190);draw();};
+ b.querySelector('.rxd').oninput=e=>{xd=c3xcl(+e.target.value,55,120);draw();};
  draw();
 };
 
