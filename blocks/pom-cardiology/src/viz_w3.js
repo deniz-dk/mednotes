@@ -1,8 +1,8 @@
 /* ================= WEEK 3 VISUALS: heart sounds and valve lesions ================= */
 Object.assign(VTXT,{
-c3timing:['Where each murmur sits in the cardiac cycle','Pick a sound or a lesion: the phonocardiogram shows S1, S2, any extra sound and the murmur across two beats, with a playhead. Press Listen for a rough synthetic version (turn the volume down first). "Compare four" stacks AS, MR, AR and MS.','Systolic murmurs sit between S1 and S2 (AS rises and falls, MR fills all of systole, MVP starts after a click); diastolic murmurs sit after S2 (AR is a high-pitched decrescendo, MS a low rumble after an opening snap). S3 follows S2; S4 comes just before S1.'],
-c3schema:['Name the murmur in four steps','Step 1: choose when the murmur happens. Step 2: tap where it is loudest on the chest. Step 3: the three possibilities appear. Step 4: tap the findings you have; lesions that do not fit fade out.','When → where → three possibilities → one clue. Inspiration separates TR at the border, the S2 separates AS and ASD at the base, the click and character separate MR and MVP at the apex, and location, pitch and opening snap separate AR from MS.'],
-c3as:['Grading aortic stenosis','Drag the valve area. The pressure tracing shows the LV-aortic gradient (grey), the phonocardiogram shows the murmur peak and A2, and the panel gives the echo grade. Then pick a symptom to see the prognosis and plan.','As the valve narrows the gradient grows, the murmur peaks later and A2 fades. Severe AS is a valve area under 1.0 cm² or a mean gradient over 40 mmHg. Symptoms, not numbers alone, set the clock: 50% survival 5 years with angina, 3 with syncope, 2 with dyspnea, so symptomatic severe AS needs valve replacement.']
+c3timing:['Where each murmur sits in the cardiac cycle','Pick a sound or a lesion, or Compare four to stack AS, MR, AR and MS. The phonocardiogram shows S1, S2, any extra sound and the murmur across two beats with a playhead; press Listen for a rough synthetic version (turn the volume down first).','Systolic murmurs sit between S1 and S2 (AS rises and falls, MR fills all of systole, MVP starts after a click); diastolic murmurs sit after S2 (AR is a high-pitched decrescendo, MS a low rumble after an opening snap). S3 follows S2; S4 comes just before S1.'],
+c3schema:['Name the murmur in four steps','Pick when the murmur happens (1), then tap where it is loudest on the chest (2) to see the three possibilities (3). Tap the findings you have (4) and lesions that do not fit fade out.','When → where → three possibilities → one clue. Inspiration separates TR at the border, the S2 separates AS and ASD at the base, the click and character separate MR and MVP at the apex, and location, pitch and opening snap separate AR from MS.'],
+c3as:['Grading aortic stenosis','Pick a symptom, then drag the valve area. The pressure tracing shows the LV-aortic gradient (grey), the phonocardiogram the murmur peak and A2, and the panel the echo grade, prognosis and plan.','As the valve narrows the gradient grows, the murmur peaks later and A2 fades. Severe AS is a valve area under 1.0 cm² or a mean gradient over 40 mmHg. Symptoms, not numbers alone, set the clock: 50% survival 5 years with angina, 3 with syncope, 2 with dyspnea, so symptomatic severe AS needs valve replacement.']
 });
 SIDE.add('c3schema');
 
@@ -43,21 +43,21 @@ V.c3timing=el=>{
  const tri=(p,a,pk,z)=>p<a||p>z?0:(p<pk?(p-a)/(pk-a):(z-p)/(z-pk));
  // each entry: n name, s sounds [[phase,height,label,freq,gain]], m(phase)→amp, f pitch, c colour, tx info
  const L=[
-  {n:'Normal',s:[[0,1,'S1',110,1],[S2,0.85,'S2',140,0.85]],m:()=>0,f:0,c:'var(--mute)',tx:'<b>Normal:</b> S1 (mitral and tricuspid close) starts systole; S2 (aortic and pulmonary close) ends it. Diastole is the longer gap.'},
-  {n:'S3',s:[[0,1,'S1',110,1],[S2,0.85,'S2',140,0.85],[0.49,0.55,'S3',75,0.7]],m:()=>0,f:0,c:'var(--sky)',tx:'<b>S3 ("Ken-tuc-ky"):</b> early diastole, just after S2. <b>Volume-loaded ventricle</b>; in the schema with MR and AR (AR once in CHF).'},
-  {n:'S4',s:[[0.93,0.55,'S4',75,0.7],[0,1,'S1',110,1],[S2,0.85,'S2',140,0.85]],m:()=>0,f:0,c:'var(--sky)',tx:'<b>S4 ("Ten-nes-see"):</b> late diastole, just before S1. <b>Stiff, non-compliant ventricle</b>; with AS and HCM.'},
-  {n:'AS',s:[[0,1,'S1',110,1],[S2,0.45,'S2 soft',140,0.4],[0.93,0.5,'S4',75,0.6]],m:p=>0.95*tri(p,0.04,0.2,0.35),f:320,c:'var(--bad)',tx:'<b>Aortic stenosis:</b> systolic <b>ejection (crescendo-decrescendo)</b> murmur at the base, radiating to the <b>carotids</b>; S2 soft or single; ± S4; sustained apex; pulsus parvus et tardus. The later it peaks, the more severe.'},
-  {n:'MR',s:[[0,0.9,'S1',110,0.9],[S2,0.85,'S2',140,0.85],[0.49,0.55,'S3',75,0.7]],m:p=>p>0.02&&p<S2?0.7:0,f:520,c:'var(--vio)',tx:'<b>Mitral regurgitation:</b> <b>holosystolic</b>, high-pitched, blowing murmur at the <b>apex</b>, radiating to the <b>axilla</b>; ± S3; displaced apex; normal carotid upstroke. Loudest in left lateral decubitus.'},
-  {n:'MVP',s:[[0,1,'S1',110,1],[0.19,0.5,'click',320,0.55],[S2,0.85,'S2',140,0.85]],m:p=>p>0.21&&p<S2?0.25+0.6*(p-0.21)/(S2-0.21):0,f:480,c:'var(--vio)',tx:'<b>Mitral valve prolapse:</b> <b>mid-systolic click</b> then a <b>late-peaking</b> systolic murmur at the apex (± axilla); normal apex beat.'},
-  {n:'AR',s:[[0,1,'S1',110,1],[S2,0.85,'S2',140,0.85]],m:p=>p>S2+0.01&&p<0.78?0.75*Math.pow(1-(p-S2-0.01)/(0.78-S2-0.01),1.3):0,f:650,c:'var(--saf)',tx:'<b>Aortic regurgitation:</b> soft, <b>high-pitched decrescendo diastolic</b> murmur starting at S2, at the <b>border</b> (3rd ICS), best leaning forward at end-expiration; displaced apex; ± S3. Its <b>length</b>, not loudness, tracks severity.'},
-  {n:'MS',s:[[0,1.15,'S1 loud',110,1.2],[S2,0.95,'S2 (P2)',150,0.95],[0.46,0.55,'OS',260,0.6]],m:p=>p>0.48&&p<0.88?0.55*(1-0.55*(p-0.48)/0.4):0,f:85,c:'var(--ok)',tx:'<b>Mitral stenosis:</b> <b>opening snap</b> after S2, then a low-pitched diastolic <b>rumble</b> at the <b>apex</b>; S1 loud early; loud P2 with pulmonary hypertension; apex hard to feel.'},
-  {n:'Rub',s:[[0,0.8,'S1',110,0.8],[S2,0.7,'S2',140,0.7]],m:p=>tri(p,0.05,0.18,0.32)*0.6+tri(p,0.43,0.52,0.62)*0.5+tri(p,0.8,0.88,0.97)*0.5,f:900,c:'var(--iod)',tx:'<b>Pericardial rub:</b> <b>triphasic, scratchy</b> sound in both systole and diastole, loudest at the <b>border</b>.'}
+  {n:'Normal',s:[[0,1,'S1',110,1],[S2,0.85,'S2',140,0.85]],m:()=>0,f:0,c:'var(--mute)',tx:'<b>Normal.</b> S1 (mitral and tricuspid close) starts systole; S2 (aortic and pulmonary close) ends it. Diastole is the longer gap.'},
+  {n:'S3',s:[[0,1,'S1',110,1],[S2,0.85,'S2',140,0.85],[0.49,0.55,'S3',75,0.7]],m:()=>0,f:0,c:'var(--sky)',tx:'<b>S3 ("Ken-tuc-ky").</b> early diastole, just after S2. <b>Volume-loaded ventricle</b>; in the schema with MR and AR (AR once in CHF).'},
+  {n:'S4',s:[[0.93,0.55,'S4',75,0.7],[0,1,'S1',110,1],[S2,0.85,'S2',140,0.85]],m:()=>0,f:0,c:'var(--sky)',tx:'<b>S4 ("Ten-nes-see").</b> late diastole, just before S1. <b>Stiff, non-compliant ventricle</b>; with AS and HCM.'},
+  {n:'AS',s:[[0,1,'S1',110,1],[S2,0.45,'S2 soft',140,0.4],[0.93,0.5,'S4',75,0.6]],m:p=>0.95*tri(p,0.04,0.2,0.35),f:320,c:'var(--bad)',tx:'<b>Aortic stenosis.</b> systolic <b>ejection (crescendo-decrescendo)</b> murmur at the base, radiating to the <b>carotids</b>; S2 soft or single; ± S4; sustained apex; pulsus parvus et tardus. The later it peaks, the more severe.'},
+  {n:'MR',s:[[0,0.9,'S1',110,0.9],[S2,0.85,'S2',140,0.85],[0.49,0.55,'S3',75,0.7]],m:p=>p>0.02&&p<S2?0.7:0,f:520,c:'var(--vio)',tx:'<b>Mitral regurgitation.</b> <b>holosystolic</b>, high-pitched, blowing murmur at the <b>apex</b>, radiating to the <b>axilla</b>; ± S3; displaced apex; normal carotid upstroke. Loudest in left lateral decubitus.'},
+  {n:'MVP',s:[[0,1,'S1',110,1],[0.19,0.5,'click',320,0.55],[S2,0.85,'S2',140,0.85]],m:p=>p>0.21&&p<S2?0.25+0.6*(p-0.21)/(S2-0.21):0,f:480,c:'var(--vio)',tx:'<b>Mitral valve prolapse.</b> <b>mid-systolic click</b> then a <b>late-peaking</b> systolic murmur at the apex (± axilla); normal apex beat.'},
+  {n:'AR',s:[[0,1,'S1',110,1],[S2,0.85,'S2',140,0.85]],m:p=>p>S2+0.01&&p<0.78?0.75*Math.pow(1-(p-S2-0.01)/(0.78-S2-0.01),1.3):0,f:650,c:'var(--saf)',tx:'<b>Aortic regurgitation.</b> soft, <b>high-pitched decrescendo diastolic</b> murmur starting at S2, at the <b>border</b> (3rd ICS), best leaning forward at end-expiration; displaced apex; ± S3. Its <b>length</b>, not loudness, tracks severity.'},
+  {n:'MS',s:[[0,1.15,'S1 loud',110,1.2],[S2,0.95,'S2 (P2)',150,0.95],[0.46,0.55,'OS',260,0.6]],m:p=>p>0.48&&p<0.88?0.55*(1-0.55*(p-0.48)/0.4):0,f:85,c:'var(--ok)',tx:'<b>Mitral stenosis.</b> <b>opening snap</b> after S2, then a low-pitched diastolic <b>rumble</b> at the <b>apex</b>; S1 loud early; loud P2 with pulmonary hypertension; apex hard to feel.'},
+  {n:'Rub',s:[[0,0.8,'S1',110,0.8],[S2,0.7,'S2',140,0.7]],m:p=>tri(p,0.05,0.18,0.32)*0.6+tri(p,0.43,0.52,0.62)*0.5+tri(p,0.8,0.88,0.97)*0.5,f:900,c:'var(--iod)',tx:'<b>Pericardial rub.</b> <b>triphasic, scratchy</b> sound in both systole and diastole, loudest at the <b>border</b>.'}
  ];
  const CMP=[3,4,6,7];
  let cur=3,cmp=false;
- b.innerHTML=`<div class="pills pk">${L.map((x,i)=>`<button class="pill ${i===cur?'on':''}" data-i="${i}">${x.n}</button>`).join('')}<button class="pill cm" data-i="99">Compare four</button></div>
- <svg viewBox="0 0 480 230" class="vz"></svg>
- <div class="vctl"><button class="pill lis" aria-label="Play synthetic heart sounds">▶ Listen</button></div><div class="vinfo"></div>`;
+ b.innerHTML=`<div class="vctl">${pills(L.map(x=>x.n).concat(['Compare four']),cur,'pk')}</div>
+ <div class="vctl"><button class="pill lis" aria-label="Play synthetic heart sounds">▶ Listen</button></div>
+ <svg viewBox="0 0 480 230" class="vz"></svg><div class="vinfo"></div>`;
  const sv=b.querySelector('svg'),info=b.querySelector('.vinfo');
  const x0=30,W=430,BEATS=2,PX=p=>x0+p/BEATS*W;
  const row=(Lx,y0,h,lab)=>{
@@ -69,26 +69,26 @@ V.c3timing=el=>{
    for(const [p,ht,lb] of Lx.s){const x=PX(k+p),hh=ht*h;g+=`<rect x="${(x-3).toFixed(1)}" y="${(y0-hh).toFixed(1)}" width="6" height="${(hh+4).toFixed(1)}" rx="1.5" fill="var(--ink)"/>`;if(k===0)g+=T(x,y0+18,lb,{a:'middle',s:10.5,w:700,c:'var(--mute)'});}
   }
   g+=`<line x1="${x0}" x2="${x0+W}" y1="${y0+4}" y2="${y0+4}" stroke="var(--line)"/>`;
-  if(lab)g+=T(x0-4,y0-h/2,lab,{a:'end',s:11,w:800,c:Lx.c});
+  if(lab)g+=T(x0-4,y0-h/2,lab,{a:'end',s:10.5,w:800,c:Lx.c});
   return g;
  };
  let ph=0;
  const draw=()=>{
   let g='';
   if(!cmp){
-   g+=T(PX(S2/2),16,'systole',{a:'middle',s:11,c:'var(--mute)'})+T(PX(S2+(1-S2)/2),16,'diastole',{a:'middle',s:11,c:'var(--mute)'});
+   g+=T(PX(S2/2),16,'Systole',{a:'middle',s:11.5,w:700})+T(PX(S2+(1-S2)/2),16,'Diastole',{a:'middle',s:11.5,w:700});
    g+=row(L[cur],150,95,'');
    info.innerHTML=L[cur].tx;
   }else{
    CMP.forEach((ix,j)=>{g+=row(L[ix],58+j*50,30,L[ix].n);});
-   g+=T(PX(S2/2),14,'systole',{a:'middle',s:11,c:'var(--mute)'})+T(PX(S2+(1-S2)/2),14,'diastole',{a:'middle',s:11,c:'var(--mute)'});
-   info.innerHTML='<b>Compare:</b> <span style="color:var(--bad)">AS</span> rises and falls in systole; <span style="color:var(--vio)">MR</span> fills all of systole; <span style="color:var(--saf)">AR</span> falls away after S2; <span style="color:var(--ok)">MS</span> rumbles after the opening snap. Systolic lesions: AS (base) and MR (apex). Diastolic: AR (border) and MS (apex).';
+   g+=T(PX(S2/2),16,'Systole',{a:'middle',s:11.5,w:700})+T(PX(S2+(1-S2)/2),16,'Diastole',{a:'middle',s:11.5,w:700});
+   info.innerHTML='<b>Compare four.</b> <span style="color:var(--bad)">AS</span> rises and falls in systole; <span style="color:var(--vio)">MR</span> fills all of systole; <span style="color:var(--saf)">AR</span> falls away after S2; <span style="color:var(--ok)">MS</span> rumbles after the opening snap. Systolic lesions: AS (base) and MR (apex). Diastolic: AR (border) and MS (apex).';
   }
   g+=`<line class="ph" x1="${PX(ph)}" x2="${PX(ph)}" y1="24" y2="222" stroke="var(--vio)" stroke-width="1.5" opacity=".7"/>`;
   sv.innerHTML=g;
  };
  loop(el,t=>{ph=(t%BEATS);const l=sv.querySelector('.ph');if(l){const x=PX(ph).toFixed(1);l.setAttribute('x1',x);l.setAttribute('x2',x);}});
- b.querySelectorAll('.pk .pill').forEach(p=>p.onclick=()=>{const i=+p.dataset.i;if(i===99){cmp=true;b.querySelectorAll('.pk .pill').forEach(q=>q.classList.toggle('on',q===p));}else{cmp=false;cur=i;b.querySelectorAll('.pk .pill').forEach(q=>q.classList.toggle('on',+q.dataset.i===i));}draw();});
+ b.querySelectorAll('.pk .pill').forEach(p=>p.onclick=()=>{const i=+p.dataset.i;if(i===L.length){cmp=true;}else{cmp=false;cur=i;}setPills(b.querySelector('.pk'),i);draw();});
  b.querySelector('.lis').onclick=()=>{
   const Lx=cmp?L[3]:L[cur];
   const ok=c3play(p=>({amp:Lx.m(p),f:Lx.f||300}),Lx.s.map(s=>[s[0],s[4],s[3]]),4);
@@ -109,15 +109,15 @@ V.c3schema=el=>{
  };
  const WHEN=['Systolic','Diastolic','Systolic + diastolic'];
  let w=0,site='base',pick={};
- b.innerHTML=`<div class="pills pw">${WHEN.map((x,i)=>`<button class="pill ${i===w?'on':''}" data-i="${i}">1 · ${x}</button>`).join('')}</div>
+ b.innerHTML=`<div class="vctl"><span class="small">1 · When:</span>${pills(WHEN,w,'pw')}</div>
  <svg viewBox="0 0 220 180" class="vz chest" style="max-height:190px"></svg><div class="tblw"></div><div class="vinfo"></div>`;
  const sv=b.querySelector('.chest'),tw=b.querySelector('.tblw'),info=b.querySelector('.vinfo');
  const SPOT={base:[96,52,'Base'],border:[104,100,'Border'],apex:[150,128,'Apex']};
  const drawChest=()=>{
   let g=`<path d="M40 20 Q110 0 180 20 L190 170 L30 170 Z" fill="var(--panel)" stroke="var(--line)" stroke-width="2"/><rect x="100" y="22" width="20" height="110" rx="6" fill="var(--soft)" stroke="var(--line)"/>`;
-  g+=T(110,16,'2 · tap where it is loudest',{a:'middle',s:10.5,c:'var(--mute)'});
+  g+=T(110,16,'2 · Tap where it is loudest',{a:'middle',s:11.5,w:700});
   if(w===0){Object.entries(SPOT).forEach(([k,[x,y,lb]])=>{const on=k===site;g+=`<g class="spot" data-k="${k}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="${on?13:10}" fill="${on?'var(--vio)':'var(--vio-bg)'}" stroke="var(--vio)" stroke-width="2"/>${T(x+(k==='apex'?0:-18),y+(k==='apex'?28:4),lb,{a:k==='apex'?'middle':'end',s:11,w:800,c:on?'var(--vio)':'var(--ink)',h:1})}</g>`;});}
-  else g+=T(110,95,w===1?'AR at the border, MS at the apex':'Rub: loudest at the border',{a:'middle',s:11,w:700,c:'var(--mute)',h:1});
+  else g+=T(110,95,w===1?'AR at the border, MS at the apex':'Rub: loudest at the border',{a:'middle',s:10.5,w:700,c:'var(--mute)',h:1});
   sv.innerHTML=g;
   sv.querySelectorAll('.spot').forEach(s=>s.onclick=()=>{site=s.dataset.k;pick={};render();});
  };
@@ -148,9 +148,9 @@ V.c3as=el=>{
   {n:'Syncope',tx:'Exertional syncope: <b>50% survival at 3 years</b>. Severe AS with symptoms → <b>valve replacement</b>.'},
   {n:'Dyspnea (CHF)',tx:'Dyspnea / heart failure: <b>50% survival at 2 years</b>, the worst prognosis. Severe AS with symptoms → <b>valve replacement</b>.'}];
  let area=1.2,sy=0;
- b.innerHTML=`<svg viewBox="0 0 480 236" class="vz"></svg>
- <div><label class="small" style="display:block;margin-top:4px">Aortic valve area: <b class="av"></b> cm²</label><input type="range" min="0.5" max="4" step="0.05" value="${area}" class="rng2 ra" aria-label="Aortic valve area"></div>
- <div class="vctl"><span class="small">Symptoms:</span>${pills(SYM.map(s=>s.n),sy,'ps')}</div><div class="vinfo"></div>`;
+ b.innerHTML=`<div class="vctl"><span class="small">Symptoms:</span>${pills(SYM.map(s=>s.n),sy,'ps')}</div>
+ <div class="vctl" style="flex-direction:column;align-items:stretch;gap:0"><label class="small">Aortic valve area: <b class="av"></b> cm²</label><input type="range" min="0.5" max="4" step="0.05" value="${area}" class="rng2 ra" aria-label="Aortic valve area"></div>
+ <svg viewBox="0 0 480 236" class="vz"></svg><div class="vinfo"></div>`;
  const sv=b.querySelector('svg'),info=b.querySelector('.vinfo');
  const draw=()=>{
   const g0=grad(area),gm=Math.round(g0);
@@ -168,11 +168,11 @@ V.c3as=el=>{
   for(let i=0;i<=160;i++){const p=i/160,[l,o]=P(p),x=(x0+p*w).toFixed(1);lvPk=Math.max(lvPk,l);
    lv+=(i?'L':'M')+x+' '+Y(l).toFixed(1);ao+=(i?'L':'M')+x+' '+Y(o).toFixed(1);
    if(p>=E0&&p<=E1){up.push(x+' '+Y(l).toFixed(1));dn.unshift(x+' '+Y(o).toFixed(1));}}
-  let g=T(x0,12,'Pressure (mmHg)',{s:11.5,w:700})+T(x0+w,12,`LV peak ≈ ${Math.round(lvPk)}, aortic peak ≈ 120`,{a:'end',s:11,c:'var(--mute)'});
-  [0,100,200].forEach(v=>{g+=`<line x1="${x0}" x2="${x0+w}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/>`+T(x0-5,Y(v)+4,v,{a:'end',s:10,c:'var(--mute)'});});
+  let g=T(x0,12,'Pressure (mmHg)',{s:11.5,w:700})+T(x0+w,12,`LV peak ≈ ${Math.round(lvPk)}, aortic peak ≈ 120`,{a:'end',s:10.5,c:'var(--mute)'});
+  [0,100,200].forEach(v=>{g+=`<line x1="${x0}" x2="${x0+w}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/>`+T(x0-5,Y(v)+4,v,{a:'end',s:9.5,c:'var(--mute)'});});
   if(up.length)g+=`<path d="M${up.join(' L')} L${dn.join(' L')} Z" fill="var(--mute)" opacity=".28"/>`;
   g+=`<path d="${lv}" fill="none" stroke="var(--bad)" stroke-width="2.2"/><path d="${ao}" fill="none" stroke="var(--ok)" stroke-width="2.2"/>`;
-  g+=T(x0+w*0.22,Y(Math.min(lvPk,230))+2,'LV',{a:'end',s:11,w:800,c:'var(--bad)',h:1})+T(x0+w*0.75,Y(90)-6,'Aorta',{a:'middle',s:11,w:800,c:'var(--ok)',h:1});
+  g+=T(x0+w*0.22,Y(Math.min(lvPk,230))+2,'LV',{a:'end',s:10.5,w:700,c:'var(--bad)',h:1})+T(x0+w*0.75,Y(90)-6,'Aorta',{a:'middle',s:10.5,w:700,c:'var(--ok)',h:1});
   // phonocardiogram (bottom): peak later as area falls; A2 softer and later
   const sev=c3cl((3.0-area)/2.5,0,1),pk=0.3+0.45*sev,y0=212,h=48;
   const PX=p=>x0+p*w;
@@ -184,7 +184,7 @@ V.c3as=el=>{
   g+=T(a2x+(sev>0.5?8:-8),y0+16,'A2',{a:sev>0.5?'start':'end',s:10.5,w:800,c:'var(--saf)'})+T(p2x+(sev>0.5?-6:6),y0+16,'P2',{a:sev>0.5?'end':'start',s:10.5,w:800,c:'var(--sky)'});
   g+=`<line x1="${x0}" x2="${x0+w}" y1="${y0+4}" y2="${y0+4}" stroke="var(--line)"/>`;
   sv.innerHTML=g;
-  info.innerHTML=`<b style="color:${cat[1]}">${cat[0]} AS</b>: valve area ${area.toFixed(2)} cm², mean gradient about ${gm} mmHg (illustrative, at normal flow).<br>Cut-offs: mild &gt; 1.5 cm² / &lt; 25 mmHg; moderate 1.0-1.5 / 25-40; <b>severe &lt; 1.0 / &gt; 40</b>; critical &lt; 0.6 cm².<div class="rx">${SYM[sy].tx}${sy>0&&area>=1.0?' (Valve replacement is for severe AS; this valve is not yet severe, so look for another cause and follow closely.)':''}</div>`;
+  info.innerHTML=`<b style="color:${cat[1]}">${cat[0]} AS.</b> Valve area ${area.toFixed(2)} cm², mean gradient about ${gm} mmHg (illustrative, at normal flow).<br>Cut-offs: mild &gt; 1.5 cm² / &lt; 25 mmHg; moderate 1.0-1.5 / 25-40; <b>severe &lt; 1.0 / &gt; 40</b>; critical &lt; 0.6 cm².<div class="rx">${SYM[sy].tx}${sy>0&&area>=1.0?' (Valve replacement is for severe AS; this valve is not yet severe, so look for another cause and follow closely.)':''}</div>`;
  };
  b.querySelector('.ra').oninput=e=>{area=c3cl(+e.target.value,0.5,4);draw();};
  b.querySelectorAll('.ps .pill').forEach(p=>p.onclick=()=>{sy=+p.dataset.i;setPills(b.querySelector('.ps'),sy);draw();});

@@ -1,7 +1,7 @@
 /* ================= WEEK 4 VISUALS (first half): ischemia and MI ================= */
 Object.assign(VTXT,{
-c4ecg:['STEMI territory map: leads to arteries','Pick an infarct territory. The 12-lead (plus posterior V7-V9 and right-sided V4R) shows which leads lift the ST segment (red) and which show ST depression (blue); the LV cross-section lights up the wall and names the artery.','Contiguous leads look at one wall: II, III, aVF = inferior (RCA); V1-V3 = anterior (LAD); I, aVL, V4-V6 = lateral (circumflex). The posterior wall has no standard lead, so a posterior STEMI shows as tall R waves and ST depression in V1-V2; confirm with V7-V9. An inferior MI should prompt V4R for RV involvement.'],
-c4trop:['After the artery blocks: biomarkers, ECG and the value of reperfusion','Drag the time since onset (or tap a preset). Read the troponin and CK-MB curves (shapes read from the lecture graph), the ECG stage, the benefit of reperfusion at that moment and what the muscle looks like.','Biomarkers are not detectable for several hours, so STEMI is diagnosed from the history and ECG and treated without waiting. Troponin stays raised for about a week; CK-MB is back near baseline by about day 3. Reperfusion within 1 hour may abort the infarct; after 24 hours there is generally no benefit.'],
+c4ecg:['STEMI territory map: leads to arteries','Pick an infarct territory. The 12-lead (plus posterior V7-V9 and right-sided V4R) shows which leads lift the ST segment (red) and which show ST depression (teal); the LV cross-section lights up the wall and names the artery.','Contiguous leads look at one wall: II, III, aVF = inferior (RCA); V1-V3 = anterior (LAD); I, aVL, V4-V6 = lateral (circumflex). The posterior wall has no standard lead, so a posterior STEMI shows as tall R waves and ST depression in V1-V2; confirm with V7-V9. An inferior MI should prompt V4R for RV involvement.'],
+c4trop:['After the artery blocks: biomarkers, ECG and the value of reperfusion','Pick a time since onset, or drag the slider. Read the troponin and CK-MB curves (shapes read from the lecture graph), the ECG stage, the benefit of reperfusion at that moment and what the muscle looks like.','Biomarkers are not detectable for several hours, so STEMI is diagnosed from the history and ECG and treated without waiting. Troponin stays raised for about a week; CK-MB is back near baseline by about day 3. Reperfusion within 1 hour may abort the infarct; after 24 hours there is generally no benefit.'],
 c4comp:['MI complications by site and timing','Pick an infarct type to light up the complications it predicts, then tap any complication for its clue, test and treatment. Early complications are on the left, late ones on the right.','Inferior MI (RCA): RV infarct, bradycardia and reversible AV block, acute MR from the posteromedial papillary muscle. Anterior MI (LAD): pump failure and shock, Mobitz II needing a pacemaker, LV aneurysm. Large transmural MI with late presentation: the ruptures (septum, free wall, pseudoaneurysm).']
 });
 SIDE.add('c4comp');
@@ -41,7 +41,7 @@ V.c4ecg=el=>{
    g+=T(x+5,y+13,ld,{s:10.5,w:700,c:on?'var(--ink)':'var(--mute)'});
    g+=beat(x+4,y+32,cw-12,t);
   }));
-  g+=T(x0,y0+3*ch+6,'Extra leads (15-lead ECG and right-sided):',{s:10,c:'var(--mute)'});
+  g+=T(x0,y0+3*ch+6,'Extra leads (15-lead ECG and right-sided):',{s:10.5,c:'var(--mute)'});
   // LV cross-section (short axis): segments as arcs
   const cx=380,cy=112,ro=58,ri=34;
   const seg=(a0,a1,col,sw)=>{const P=(a,r)=>[cx+r*Math.cos(a*Math.PI/180),cy+r*Math.sin(a*Math.PI/180)];const [x1,y1]=P(a0,ro),[x2,y2]=P(a1,ro),[x3,y3]=P(a1,ri),[x4,y4]=P(a0,ri);const L=(a1-a0)>180?1:0;return `<path d="M${x1} ${y1} A${ro} ${ro} 0 ${L} 1 ${x2} ${y2} L${x3} ${y3} A${ri} ${ri} 0 ${L} 0 ${x4} ${y4}Z" fill="${col}" stroke="var(--panel)" stroke-width="${sw}"/>`;};
@@ -51,10 +51,10 @@ V.c4ecg=el=>{
   // RV crescent on the left
   g+=`<path d="M${cx-48} ${cy-48} Q${cx-104} ${cy} ${cx-48} ${cy+48} Q${cx-74} ${cy} ${cx-48} ${cy-48}Z" fill="${X.wall==='rv'?'var(--bad)':'var(--rose-bg)'}" stroke="var(--rose)" class="tr"/>`;
   Object.entries(W).forEach(([w,[a0,a1]])=>{g+=seg(a0,a1,w===hot?'var(--bad)':'var(--rose-bg)',2);});
-  g+=T(cx,cy-ro-6,'anterior',{a:'middle',s:10.5,c:'var(--mute)'})+T(cx+ro+4,cy+4,'lateral',{s:10.5,c:'var(--mute)'})+T(cx,cy+ro+14,X.wall==='post'?'posterior':'inferior/posterior',{a:'middle',s:10.5,c:'var(--mute)'})+T(cx-ro+2,cy+4,'septal',{s:10,c:'var(--mute)',a:'start',h:1});
+  g+=T(cx,cy-ro-6,'anterior',{a:'middle',s:10.5,c:'var(--mute)'})+T(cx+ro+4,cy+4,'lateral',{s:10.5,c:'var(--mute)'})+T(cx,cy+ro+14,X.wall==='post'?'posterior':'inferior/posterior',{a:'middle',s:10.5,c:'var(--mute)'})+T(cx-ro+2,cy+4,'septal',{s:10.5,c:'var(--mute)',a:'start',h:1});
   g+=T(cx-92,cy+4,'RV',{s:10.5,w:700,c:'var(--mute)'});
   g+=T(cx,cy+4,X.art,{a:'middle',s:12.5,w:800,c:'var(--bad)'});
-  g+=`<g font-size="10">${T(300,236,'■ ST elevation',{s:10.5,c:'var(--bad)'})}${T(392,236,'■ ST depression',{s:10.5,c:'var(--sky)'})}</g>`;
+  g+=T(300,236,'■ ST elevation',{s:10.5,w:700,c:'var(--bad)'})+T(392,236,'■ ST depression',{s:10.5,w:700,c:'var(--sky)'});
   sv.innerHTML=g;
   info.innerHTML=`<b>${X.n} STEMI → ${X.art}.</b> ${X.tx}<div class="rx">STEMI criteria: ≥1 mm ST elevation in 2 contiguous leads (2 mm in V2-V3), or new LBBB, with an ACS presentation.</div>`;
  };
@@ -73,9 +73,9 @@ V.c4trop=el=>{
  const lerp=(P,d)=>{if(d<=P[0][0])return P[0][1];for(let i=1;i<P.length;i++)if(d<=P[i][0]){const [a,va]=P[i-1],[z,vz]=P[i];const f=(d-a)/(z-a);return Math.exp(Math.log(va)+(Math.log(vz)-Math.log(va))*f);}return P[P.length-1][1];};
  const PRE=[['1 h',1],['6 h',6],['12 h',12],['1 day',24],['2 days',48],['4 days',96],['1 week',168]];
  let h=6;
- b.innerHTML=`<svg viewBox="0 0 480 220" class="vz" role="img" aria-label="Troponin and CK-MB over time"></svg>
- <div><label class="small" style="display:block;margin-top:4px">Time since onset: <b class="hv"></b></label><input type="range" min="0" max="192" step="1" value="${h}" class="rng2 rh" aria-label="Hours since onset"></div>
- <div class="vctl">${pills(PRE.map(x=>x[0]),1,'pp')}</div><div class="vinfo"></div>`;
+ b.innerHTML=`<div class="vctl"><span class="small">Preset:</span>${pills(PRE.map(x=>x[0]),1,'pp')}</div>
+ <div class="vctl" style="flex-direction:column;align-items:stretch;gap:0"><label class="small">Time since onset: <b class="hv"></b></label><input type="range" min="0" max="192" step="1" value="${h}" class="rng2 rh" aria-label="Hours since onset"></div>
+ <svg viewBox="0 0 480 220" class="vz" role="img" aria-label="Troponin and CK-MB over time"></svg><div class="vinfo"></div>`;
  const sv=b.querySelector('svg'),info=b.querySelector('.vinfo');
  const x0=46,w=330,y0=186,hgt=160,LMIN=Math.log(0.05),LMAX=Math.log(60);
  const X=d=>x0+d/8*w,Y=v=>y0-(Math.log(Math.max(v,0.05))-LMIN)/(LMAX-LMIN)*hgt;
@@ -90,19 +90,19 @@ V.c4trop=el=>{
   [0.1,0.5,1,2,5,10,20,50].forEach(v=>{g+=`<line x1="${x0}" x2="${x0+w}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/>`+T(x0-5,Y(v)+4,v,{a:'end',s:9.5,c:'var(--mute)'});});
   for(let i=0;i<=8;i++)g+=T(X(i),y0+14,i,{a:'middle',s:9.5,c:'var(--mute)'});
   g+=T(x0+w/2,y0+28,'Days after onset',{a:'middle',s:10.5,c:'var(--mute)'});
-  g+=`<line x1="${x0}" x2="${x0+w}" y1="${Y(CUT)}" y2="${Y(CUT)}" stroke="var(--mute)" stroke-dasharray="5 4"/>`+T(x0+w+4,Y(CUT)+4,'99th %ile',{s:9.5,c:'var(--mute)'});
+  g+=`<line x1="${x0}" x2="${x0+w}" y1="${Y(CUT)}" y2="${Y(CUT)}" stroke="var(--mute)" stroke-dasharray="5 4"/>`+T(x0+w+4,Y(CUT)+4,'99th %ile',{s:10.5,c:'var(--mute)'});
   g+=`<path d="${path(TL)}" fill="none" stroke="var(--bad)" stroke-width="2.4"/><path d="${path(CK)}" fill="none" stroke="var(--sky)" stroke-width="2.2"/><path d="${path(TS)}" fill="none" stroke="var(--vio)" stroke-width="2" stroke-dasharray="2 3"/>`;
-  g+=T(X(1.7),Y(40),'Troponin (large MI)',{s:10.5,w:700,c:'var(--bad)',h:1})+T(X(1.15),Y(3.6),'CK-MB',{s:10.5,w:700,c:'var(--sky)',h:1})+T(X(5.2),Y(0.95),'Troponin (small MI)',{s:10,c:'var(--vio)',h:1});
+  g+=T(X(1.7),Y(40),'Troponin (large MI)',{s:10.5,w:700,c:'var(--bad)',h:1})+T(X(1.15),Y(3.6),'CK-MB',{s:10.5,w:700,c:'var(--sky)',h:1})+T(X(5.2),Y(0.95),'Troponin (small MI)',{s:10.5,w:700,c:'var(--vio)',h:1});
   const xt=X(Math.min(d,8));
-  g+=`<line x1="${xt}" x2="${xt}" y1="${y0}" y2="${y0-hgt}" stroke="var(--saf)" stroke-width="2"/>`;
+  g+=`<line x1="${xt}" x2="${xt}" y1="${y0}" y2="${y0-hgt}" stroke="var(--vio)" stroke-width="2"/>`;
   const vt=lerp(TL,d),vc=lerp(CK,d);
   g+=`<circle cx="${xt}" cy="${Y(vt)}" r="4.5" fill="var(--bad)"/><circle cx="${xt}" cy="${Y(vc)}" r="4" fill="var(--sky)"/>`;
   const E=ecg(h),R=rep(h);
-  g+=T(x0+w+8,30,'Detectable?',{s:10.5,w:700})+T(x0+w+8,46,vt>CUT?'Troponin: yes':'Troponin: not yet',{s:10.5,c:vt>CUT?'var(--bad)':'var(--mute)'})+T(x0+w+8,61,vc>CUT?'CK-MB: yes':'CK-MB: no',{s:10.5,c:vc>CUT?'var(--sky)':'var(--mute)'});
-  g+=T(x0+w+8,86,'Reperfusion',{s:10.5,w:700})+T(x0+w+8,101,R[0],{s:11,w:800,c:R[2]});
+  g+=T(x0+w+8,30,'Detectable?',{s:11.5,w:700})+T(x0+w+8,46,vt>CUT?'Troponin: yes':'Troponin: not yet',{s:10.5,c:vt>CUT?'var(--bad)':'var(--mute)'})+T(x0+w+8,61,vc>CUT?'CK-MB: yes':'CK-MB: no',{s:10.5,c:vc>CUT?'var(--sky)':'var(--mute)'});
+  g+=T(x0+w+8,86,'Reperfusion',{s:11.5,w:700})+T(x0+w+8,101,R[0],{s:10.5,w:800,c:R[2]});
   sv.innerHTML=g;
   const lv=v=>v<CUT?'below the 99th percentile line':v<2*CUT?'just above the line':v<10?'clearly raised':'very high';
-  info.innerHTML=`<b>${h<48?h+' hours':d.toFixed(1)+' days'} after onset.</b> Troponin (large MI): ${lv(vt)}; CK-MB: ${lv(vc)}.<div class="rx">ECG (${E[0]}): ${E[1]}.</div><div class="rx">Reperfusion benefit: ${R[0]}${R[1]?' ('+R[1]+')':''}.</div><div class="rx">Myocardium: ${path2(h)}.</div><p class="small">Curve shapes are approximate, read from the lecture's biomarker graph; values are multiples of the MI cut-off, not lab units.</p>`;
+  info.innerHTML=`<b>${h<48?h+' hours':d.toFixed(1)+' days'} after onset.</b> Troponin (large MI): ${lv(vt)}; CK-MB: ${lv(vc)}.<div class="rx">ECG (${E[0]}): ${E[1]}.</div><div class="rx">Reperfusion benefit: ${R[0]}${R[1]?' ('+R[1]+')':''}.</div><div class="rx">Myocardium: ${path2(h)}.</div><p class="small" style="margin:6px 0 0">Curve shapes are approximate, read from the lecture's biomarker graph; values are multiples of the MI cut-off, not lab units.</p>`;
   const pi=PRE.findIndex(p=>p[1]===h);setPills(b.querySelector('.pp'),pi);
  };
  b.querySelector('.rh').oninput=e=>{h=c4cl(+e.target.value,0,192);draw();};
@@ -138,7 +138,7 @@ V.c4comp=el=>{
   const col=w=>`<div><div class="small" style="font-weight:700;margin-bottom:4px">${w==='e'?'Early (first days)':'Late (weeks on)'}</div><div style="display:flex;flex-direction:column;gap:5px">${C.map((x,i)=>x.w!==w?'':`<button class="pill c4c${i===sel?' on':''}" data-c="${i}" style="text-align:left;border-radius:10px;${f&&x.s.includes(tag[f])?'border-color:var(--bad);border-width:2px;':''}${f&&!x.s.includes(tag[f])&&i!==sel?'opacity:.45;':''}">${x.n}</button>`).join('')}</div></div>`;
   grid.innerHTML=col('e')+col('l');
   const X=C[sel];
-  info.innerHTML=`<b>${X.n}</b> <span class="small">(${X.g}${X.w==='e'?', early':', late'})</span><div style="margin-top:4px">${X.c}</div><div class="rx">${X.t}</div>`;
+  info.innerHTML=`<b>${X.n}.</b> <span class="small">(${X.g}${X.w==='e'?', early':', late'})</span><div style="margin-top:4px">${X.c}</div><div class="rx">${X.t}</div>`;
   grid.querySelectorAll('.c4c').forEach(p=>p.onclick=()=>{sel=+p.dataset.c;draw();});
  };
  b.querySelectorAll('.pf .pill').forEach(p=>p.onclick=()=>{f=+p.dataset.i;setPills(b.querySelector('.pf'),f);const m=C.findIndex(x=>f&&x.s.includes(tag[f]));if(m>=0&&!(C[sel].s.includes(tag[f])))sel=m;draw();});

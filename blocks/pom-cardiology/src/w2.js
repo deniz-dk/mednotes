@@ -35,7 +35,7 @@ secs:[
 {t:"Reentry: refractoriness and the circuit", lo:[3], y:"H", h:`
 <p class="why">Re-entry is the most common cause of tachycardia, and the same four requirements explain AVNRT, AVRT, flutter, AF and scar VT.</p>
 <p><b>Reentry</b> is re-stimulation of cardiac muscle by an impulse that travels an abnormal (usually circular) path and perpetuates itself. It is a <span class="k">common cause of tachycardia and does not cause bradycardia</span>.</p>
-<p><b>Refractoriness</b> normally prevents it: the action potential has a long recovery phase, so although <span class="k">all ventricular muscle is activated in about 80 ms, it cannot be re-stimulated for about 400 ms</span>. Refractoriness is "antitachycardic".</p>
+<p><b>Refractoriness</b> normally prevents it: the action potential has a long recovery phase, so although all ventricular muscle is activated in about 80 ms, it cannot be re-stimulated for about 400 ms. Refractoriness is "antitachycardic".</p>
 <div class="box"><b>Requirements for reentry</b><ol class="steps"><li>A potential <b>circuit</b>, usually two halves (limbs).</li>
 <li><span class="k">Different refractoriness in each limb.</span></li>
 <li><span class="k">Slow conduction</span> in one region, so tissue that was already activated has time to recover and be re-excited.</li>
@@ -50,12 +50,12 @@ secs:[
 <tr><td><b>VT in healed MI</b></td><td>Slow conduction through the <span class="k">peri-infarct zone (scar)</span> and normal conduction around it</td></tr></table>
 <div class="cmp"><div><h5>Orthodromic AVRT</h5><ul><li>Down the AV node and His-Purkinje, up the accessory pathway</li><li>Ventricles activated normally → <span class="k">narrow QRS</span></li></ul></div><div><h5>Antidromic AVRT</h5><ul><li>Down the accessory pathway, up the AV node</li><li>Ventricles activated from the pathway → <span class="k">wide QRS</span></li></ul></div></div>
 `},
-{t:"Triggered activity, long QT and torsades", lo:[4], y:"H", h:`
+{t:"Triggered activity, long QT and torsades", lo:[4], y:"M", h:`
 <p class="why">Triggered activity links the long QT interval to torsade de pointes, a lethal rhythm caused by many common drugs.</p>
 <div class="cmp"><div><h5>Automaticity</h5><ul><li>Spontaneous impulse with <b>no external stimulus</b></li></ul></div><div><h5>Triggered activity</h5><ul><li>An abnormal action potential, from abnormal ionic currents, triggers re-depolarizations (<b>afterdepolarizations</b>) and repetitive firing</li></ul></div></div>
 <p>Action potential currents: Na+ in (upstroke), Ca2+ in and K+ out (plateau), K+ out (repolarization) back to about −90 mV.</p>
 <ol class="steps"><li><b>Long QT syndrome:</b> less K+ out, so repolarization is slow and the action potential (and the <span class="k">QT interval</span>) is prolonged.</li>
-<li>During the long plateau, <span class="k">Na+ and/or Ca2+ channels recover and allow a new inward current</span>.</li>
+<li>During the long plateau, Na+ and/or Ca2+ channels recover and allow a new inward current.</li>
 <li>That current makes an <b>early afterdepolarization (EAD)</b>.</li>
 <li>EADs fire repetitively → <span class="k">torsade de pointes</span> (polymorphic VT).</li></ol>
 `}],
@@ -71,19 +71,19 @@ secs:[
 <p class="why">Before naming a slow rhythm you need its rate and the first sorting question: are there enough P waves?</p>
 <table class="tbl"><tr><th>Rhythm</th><th>Rate</th><th>Cycle length</th></tr>
 <tr><td>Normal</td><td>60-100 bpm</td><td></td></tr>
-<tr><td>Tachycardia</td><td><span class="k">&gt;100 bpm</span></td><td>&lt;600 ms, &lt;3 large boxes</td></tr>
-<tr><td>Bradycardia</td><td><span class="k">&lt;60 bpm</span></td><td>&gt;1000 ms, &gt;5 large boxes</td></tr></table>
+<tr><td>Tachycardia</td><td>&gt;100 bpm</td><td>&lt;600 ms, &lt;3 large boxes</td></tr>
+<tr><td>Bradycardia</td><td>&lt;60 bpm</td><td>&gt;1000 ms, &gt;5 large boxes</td></tr></table>
 <ul><li><b>Box method:</b> rate = 300 / number of large squares between QRS complexes (1 → 300, 2 → 150, 3 → 100, 4 → 75, 5 → 60).</li>
 <li><b>10-second method:</b> count QRS complexes on a 10-second strip × 6.</li></ul>
 <div class="cmp"><div><h5>1. Sinus node: "the battery"</h5><ul><li>Sinus bradycardia or arrest (sick sinus syndrome)</li><li><b>Not enough P waves</b> (and QRSs)</li></ul></div><div><h5>2. AV block: "the wiring"</h5><ul><li>Sinus node may be fine, but the impulse does not get through</li><li><span class="k">More P waves than QRS complexes</span></li><li>Block in AV node, His bundle or bundle branches</li></ul></div></div>
 <p class="small">The SVT vs VT lecture defines bradycardia as less than 50 bpm; this lecture uses less than 60.</p>
 `},
-{t:"Escape rhythms", lo:[2,3], y:"H", h:`
+{t:"Escape rhythms", lo:[2,3], y:"M", h:`
 <p class="why">Subsidiary pacemakers take over when the sinus node slows or the impulse is blocked; the QRS width and rate tell you the level.</p>
 <table class="tbl"><tr><th>Level</th><th>ECG</th><th>Rate</th></tr>
 <tr><td>Sinus node</td><td>P waves before each QRS</td><td>Normal</td></tr>
-<tr><td><b>Junctional escape</b> (AV node)</td><td><span class="k">Narrow regular QRS</span>, no preceding P</td><td><span class="k">35-50 bpm</span></td></tr>
-<tr><td><b>Ventricular escape</b></td><td><span class="k">Wide regular QRS</span></td><td><span class="k">20-40 bpm</span></td></tr>
+<tr><td><b>Junctional escape</b> (AV node)</td><td><span class="k">Narrow regular QRS</span>, no preceding P</td><td>35-50 bpm</td></tr>
+<tr><td><b>Ventricular escape</b></td><td><span class="k">Wide regular QRS</span></td><td>20-40 bpm</td></tr>
 <tr><td>Nothing</td><td>Asystole</td><td>0</td></tr></table>
 <p class="small">The subsidiary pacemaker slide lists AV node 35-50, His/Purkinje 20-40 and ventricular tissue &lt;30 bpm; the escape slide gives ventricular escape as 20-40 bpm.</p>
 `},
@@ -94,11 +94,11 @@ secs:[
 <tr><td>Sinus pauses, sinus arrest</td><td>Intermittent pauses (arrest &gt;3 s), often with a junctional escape</td><td>Presyncope, syncope</td></tr>
 <tr><td>Conversion pauses</td><td>Sinus pause when a tachycardia stops: the sinus node takes a while to "wake up" (8 s in the slide example)</td><td>Presyncope, syncope</td></tr></table>
 <div class="box"><b>Tachy-brady syndrome:</b> the "tachy" is often AF with rapid rates; the "brady" is sinus conversion pauses or sinus bradycardia. In the slide example, metoprolol for the fast AF was followed by conversion to a slow sinus rhythm: treating one half can worsen the other.</div>
-<div class="warn"><span class="k">Sick sinus syndrome = sinus node dysfunction PLUS symptoms.</span> Asymptomatic sinus node dysfunction is strictly not SSS and is usually not an indication for treatment.</div>
+<div class="warn"><span class="k">Sick sinus syndrome = sinus node dysfunction PLUS symptoms.</span> <span class="k">Asymptomatic sinus node dysfunction is strictly not SSS and is usually not an indication for treatment</span>.</div>
 `},
 {t:"AV block: first and second degree", lo:[3,5], y:"H", h:`
 <p class="why">Telling Mobitz I from Mobitz II from one strip decides between reassurance and a pacemaker.</p>
-<p><b>Site matters:</b> block can be in the AV node or infranodal (His bundle, bundle branches); <span class="k">lower levels of block have a worse prognosis</span>.</p>
+<p><b>Site matters:</b> block can be in the AV node or infranodal (His bundle, bundle branches); lower levels of block have a worse prognosis.</p>
 <table class="tbl"><tr><th>Type</th><th>ECG</th><th>Site and meaning</th></tr>
 <tr><td><b>1st degree</b></td><td><span class="k">PR &gt;0.20 s; every P conducted</span></td><td>Usually AV node delay; influenced by autonomic tone</td></tr>
 <tr><td><b>2nd degree Mobitz I (Wenckebach)</b></td><td><span class="k">Gradual PR prolongation, then a dropped QRS</span>; the cycle after the block has the <b>shortest PR</b></td><td>Usually AV node or high parasympathetic tone; often benign, no pacemaker unless symptomatic</td></tr>
@@ -111,7 +111,7 @@ secs:[
 <ol class="steps"><li><b>No P waves are conducted</b>, so there are more P waves than QRSs.</li>
 <li><span class="k">AV dissociation</span>: QRSs are regular, the PR interval varies.</li>
 <li>A <b>regular escape rhythm</b>: junctional (narrow) or ventricular (wide).</li></ol>
-<div class="cmp"><div><h5>Block in the AV node</h5><ul><li>Normal QRS</li><li>Faster narrow escape, <span class="k">&gt;40 bpm</span></li></ul></div><div><h5>Block below the AV node</h5><ul><li>Often wide QRS</li><li>Slower wide escape, <span class="k">&lt;40 bpm</span></li></ul></div></div>
+<div class="cmp"><div><h5>Block in the AV node</h5><ul><li>Normal QRS</li><li>Faster narrow escape, &gt;40 bpm</li></ul></div><div><h5>Block below the AV node</h5><ul><li>Often wide QRS</li><li>Slower wide escape, &lt;40 bpm</li></ul></div></div>
 <ul><li><b>AF with complete block:</b> the hallmark is <span class="k">regular QRSs during AF</span> (AF alone is irregularly irregular).</li>
 <li><b>Another risk:</b> QT lengthens at slow rates; long QT predisposes to <span class="k">torsade de pointes</span>, usually triggered by a PVC landing on the T wave ("R on T").</li></ul>
 `},
@@ -130,7 +130,7 @@ secs:[
 <div class="cmp"><div><h5>Treat for mortality (sudden death risk)</h5><ul><li><span class="k">2nd degree AV block Mobitz II</span></li><li><span class="k">3rd degree AV block</span> (even if asymptomatic)</li></ul></div><div><h5>Treat for morbidity (symptoms)</h5><ul><li>Sinus node dysfunction</li><li>2nd degree Mobitz I</li></ul></div></div>
 <p><b>No treatment needed:</b> asymptomatic sinus bradycardia, asymptomatic sinus pauses, asymptomatic Wenckebach, <span class="k">1st degree AV block and bundle branch block (always asymptomatic)</span>.</p>
 <table class="tbl"><tr><th>Acute treatment</th><th>Chronic treatment</th></tr>
-<tr><td><span class="k">IV atropine</span> (anticholinergic); IV isoproterenol (sympathomimetic); temporary transcutaneous pacing; temporary transvenous pacing wire</td><td><span class="k">Permanent pacemaker</span>; a two-lead device shows one pacing spike before the P wave and one before the QRS</td></tr></table>
+<tr><td><span class="k">IV atropine</span> (anticholinergic); IV isoproterenol (sympathomimetic); temporary transcutaneous pacing; temporary transvenous pacing wire</td><td>Permanent pacemaker; a two-lead device shows one pacing spike before the P wave and one before the QRS</td></tr></table>
 <div class="box"><b>Summary:</b> malignant brady (Mobitz II, complete AVB) needs a pacemaker; symptomatic brady needs one if no reversible cause is found; asymptomatic non-malignant brady does not.</div>
 `}],
 rr:["Normal 60-100; tachy >100 (<3 large boxes); brady <60 (>5 boxes); rate = 300 / large boxes.","Two causes: sinus node (battery, too few P waves) and AV block (wiring, more P waves than QRSs).","Junctional escape: narrow regular QRS 35-50; ventricular escape: wide regular QRS 20-40; then asystole.","SND: sinus bradycardia/chronotropic incompetence (fatigue), pauses/arrest >3 s and conversion pauses (syncope); tachy-brady syndrome.","Sick sinus syndrome = SND + symptoms; asymptomatic SND needs no treatment.","1st degree: PR >0.20 s, all conducted. Mobitz I: PR lengthens then drops, benign. Mobitz II: fixed PR, infranodal, pacemaker. 2:1: pacemaker likely.","3rd degree: AV dissociation, regular escape; nodal >40 narrow, infranodal <40 wide; regular QRS in AF = complete block.","LBBB negative V1, RBBB positive V1; LAFB left axis, LPFB right axis; normal axis −30 to +90.","Pacemaker for Mobitz II and complete block (mortality) or symptomatic brady (morbidity); 1st degree and BBB need none.","Acute: atropine, isoproterenol, transcutaneous or transvenous pacing; chronic: permanent pacemaker."],
@@ -144,7 +144,7 @@ secs:[
 <ul><li><b>Syncope:</b> <span class="k">transient loss of consciousness (LOC) with spontaneous recovery</span>, so it needs no intervention. Lay terms: blackout, faint, spell, collapse. It is <b>not</b> coma, cardiac arrest, drowsiness or a generalized seizure.</li>
 <li><b>Presyncope:</b> the sensation of impending LOC without losing consciousness ("dizzy, lightheaded"); must be told apart from <b>vertigo</b>.</li>
 <li><b>Prodrome:</b> the symptoms that come before syncope.</li></ul>
-<p>Syncope is usually due to a <span class="k">reduction in cerebral blood flow (hypotension)</span>; presyncope can be a milder form of the same problem. Many conditions mimic syncope.</p>
+<p>Syncope is usually due to a reduction in cerebral blood flow (hypotension); presyncope can be a milder form of the same problem. Many conditions mimic syncope.</p>
 `},
 {t:"Causes and prognosis", lo:[2], y:"H", h:`
 <p class="why">The cause predicts survival: vasovagal patients live as long as people who never faint, cardiac syncope does worst.</p>
@@ -156,7 +156,7 @@ secs:[
 <p><b>Prognosis</b> (survival curves, Soteriades 2002): <span class="k">cardiac syncope has the worst long-term survival</span>, then neurologic and unknown causes; vasovagal syncope tracks the no-syncope group.</p>
 <p class="small">A second pie on the slides splits cardiac and neurally mediated syncope (95% of the total) into vasovagal 75%, arrhythmia 24% and obstructive 1%, with neuro 4% and other 1%. Its numbers do not match the 75%/15% pie exactly; both make the same point that reflex syncope is by far the most common.</p>
 `},
-{t:"The history decides", lo:[3,4], y:"H", h:`
+{t:"The history decides", lo:[3,4], y:"M", h:`
 <p class="why">History separates benign vasomotor syncope from malignant or reversible causes better than any test, so it comes before investigations.</p>
 <ul><li><b>Confirm LOC</b>: not a fall, trip, weakness or dizziness.</li>
 <li><b>Circumstances</b>: what were they doing?</li>
@@ -164,7 +164,7 @@ secs:[
 <li><b>Recovery</b>: post-drome?</li>
 <li>Witnesses.</li>
 <li>Medical history: <b>structural heart disease</b>.</li>
-<li>Family history: <span class="k">sudden unexplained death</span>.</li></ul>
+<li>Family history: sudden unexplained death.</li></ul>
 <div class="case"><b>65-year-old woman, 6 faints over 17 years</b>, high cholesterol and osteoarthritis, on simvastatin and ibuprofen. What does she need first: echo, ambulatory monitor, tilt test, more history, or a pacemaker? <span class="k">More history.</span> History is the base of the work-up; investigations come after it.</div>
 `},
 {t:"Vasovagal syncope: presentation and mechanism", lo:[3], y:"H", h:`
@@ -198,9 +198,9 @@ secs:[
 <tr><td>Family history of sudden death</td><td>Inherited arrhythmias: <b>long QT syndrome</b> (torsade de pointes), <b>CPVT</b> (polymorphic VT); HOCM causes sudden death in young athletes</td></tr></table>
 <p class="small">Exertional syncope is different from post-exertion syncope: fainting after exercise stops can be vasovagal, fainting during exercise is a red flag.</p>
 `},
-{t:"Investigating and treating cardiac syncope", lo:[4], y:"H", h:`
+{t:"Investigating and treating cardiac syncope", lo:[4], y:"M", h:`
 <p class="why">The aim is symptom-rhythm correlation: catching the rhythm at the moment the patient has symptoms.</p>
-<ol class="steps"><li><b>Initial screening:</b> <span class="k">ECG</span>, routine bloodwork, imaging (<span class="k">echocardiography</span>, cardiac MRI or CT), because structural heart disease raises the risk of malignant arrhythmia.</li>
+<ol class="steps"><li><b>Initial screening:</b> ECG, routine bloodwork, imaging (<span class="k">echocardiography</span>, cardiac MRI or CT), because structural heart disease raises the risk of malignant arrhythmia.</li>
 <li><b>Ambulatory monitoring:</b> patients are usually seen after the event, so record the rhythm during the next one. <b>Holter</b> (24-48 h), external loop/event recorder, <b>implantable loop recorder</b> (2-3 year battery, excellent for symptom-rhythm correlation).</li>
 <li><b>Provocation:</b> tilt test, <b>stress test</b>, drug infusions, <b>electrophysiology study</b> (invasive: catheters through the veins into the heart to study the conduction system and induce arrhythmias).</li></ol>
 <ul><li>A monitor is <span class="k">diagnostic when syncope happens during monitoring</span> and distracting when it does not. A proper symptom diary is essential.</li></ul>
@@ -220,7 +220,7 @@ secs:[
 <li>Tachycardia is &gt;100 bpm (less than 3 large squares between beats); sinus tachycardia, SVT (including AF) and VT are the three groups.</li></ul>
 <div class="case"><b>32-year-old woman,</b> previously well, sudden heart racing after dropping her son at hockey; light-headed, neck pounding, anxious; only vitamins and herbal remedies; in the ER after 2 hours. A narrow complex regular tachycardia: SVT.</div>
 `},
-{t:"Types of SVT: AV node independent or dependent", lo:[2], y:"H", h:`
+{t:"Types of SVT: AV node independent or dependent", lo:[2], y:"M", h:`
 <p class="why">Whether the rhythm needs the AV node decides whether blocking the node will stop it or only slow it.</p>
 <table class="tbl"><tr><th>Group</th><th>Rhythms</th><th>When the AV node is blocked</th></tr>
 <tr><td><b>Atrial tachycardia</b> ("AV node independent")</td><td>Ectopic atrial tachycardia, atrial flutter, atrial fibrillation</td><td><span class="k">Atrial activity continues</span>; P (or flutter) waves keep coming, only the ventricular rate slows</td></tr>
@@ -254,11 +254,11 @@ secs:[
 <p class="why">The type of VT points to the underlying heart disease, and the heart disease sets the prognosis.</p>
 <table class="tbl"><tr><th>Syndrome</th><th>Substrate</th></tr>
 <tr><td><b>Monomorphic VT</b> (all QRSs alike)</td><td>Organic heart disease (CAD, cardiomyopathy); or <b>idiopathic VT</b>, a primary electrical problem in a usually normal heart</td></tr>
-<tr><td><b>Polymorphic VT</b> (QRS changes beat to beat)</td><td>Repolarization (QT) syndromes; ischemia, cardiomyopathy, "genetic" heart disease</td></tr>
+<tr><td><b>Polymorphic VT</b> (<span class="k">QRS changes beat to beat</span>)</td><td>Repolarization (QT) syndromes; ischemia, cardiomyopathy, "genetic" heart disease</td></tr>
 <tr><td><b>Ventricular fibrillation</b></td><td>Chaotic ventricular activity</td></tr></table>
-<p>Polymorphic VT and VF generally present with <span class="k">syncope or cardiac arrest, NOT palpitations</span>. Acute ischemia is one cause of polymorphic VT (the slides' man with chest pain).</p>
+<p>Polymorphic VT and VF generally present with <span class="k">syncope or cardiac arrest, NOT palpitations</span>. <span class="k">Acute ischemia is one cause of polymorphic VT</span> (the slides' man with chest pain).</p>
 <p><b>Torsade de pointes</b> is polymorphic VT with a prolonged QT, which may be <b>congenital</b> (long QT syndrome) or <b>acquired</b> (certain drugs, electrolyte imbalance).</p>
-<ul><li>Prognosis depends mainly on <span class="k">LV function</span> (good LV, good prognosis).</li>
+<ul><li>Prognosis depends mainly on LV function (good LV, good prognosis).</li>
 <li>The extent of coronary stenosis is a major factor: sometimes treatable (revascularization, statins, risk reduction) if not fixable.</li>
 <li>QT syndromes can cause sudden death despite a good LV; their prognosis is largely genetic (family history matters).</li></ul>
 `},
@@ -288,23 +288,23 @@ secs:[
 {t:"Epidemiology, causes and patterns", lo:[3], y:"M", h:`
 <p class="why">Finding and reversing the cause (high BP, valve disease, thyroid, alcohol) makes AF easier to treat.</p>
 <ul><li>The <b>most common sustained arrhythmia</b>; 1/3 of hospital admissions for arrhythmia and more hospital days than any other arrhythmia.</li>
-<li>A significant stroke risk factor: <span class="k">about 4% per year on average</span> (range 1% to ~10%).</li>
+<li>A significant stroke risk factor: about 4% per year on average (range 1% to ~10%).</li>
 <li>Age-dependent, with rising risk beyond the fifth decade.</li></ul>
-<div class="cmp"><div><h5>Cardiac causes</h5><ul><li><span class="k">Hypertension</span></li><li>Ischemic heart disease</li><li>Valve disease: rheumatic (mitral stenosis); non-rheumatic (mitral regurgitation, aortic stenosis)</li><li>Sick sinus syndrome</li><li>Cardiomyopathy: dilated, hypertrophic</li></ul></div><div><h5>Non-cardiac causes</h5><ul><li>Alcohol</li><li>Metabolic: <b>thyroid disease</b></li><li>Pulmonary: COPD, pneumonia, sleep apnea</li></ul></div></div>
+<div class="cmp"><div><h5>Cardiac causes</h5><ul><li>Hypertension</li><li>Ischemic heart disease</li><li>Valve disease: rheumatic (mitral stenosis); non-rheumatic (mitral regurgitation, aortic stenosis)</li><li>Sick sinus syndrome</li><li>Cardiomyopathy: dilated, hypertrophic</li></ul></div><div><h5>Non-cardiac causes</h5><ul><li>Alcohol</li><li>Metabolic: <b>thyroid disease</b></li><li>Pulmonary: COPD, pneumonia, sleep apnea</li></ul></div></div>
 <table class="tbl"><tr><th>Pattern</th><th>Features</th></tr>
 <tr><td><b>Paroxysmal</b></td><td><span class="k">Self-terminating</span>, highly symptomatic episodes of minutes to hours; well in sinus rhythm</td></tr>
-<tr><td><b>Persistent</b></td><td>Does not stop spontaneously; <span class="k">antiarrhythmic drugs or DC cardioversion needed</span></td></tr>
+<tr><td><b>Persistent</b></td><td>Does not stop spontaneously; antiarrhythmic drugs or DC cardioversion needed</td></tr>
 <tr><td><b>Chronic (permanent)</b></td><td>In AF all the time; drugs slow the rate and control symptoms; <span class="k">no attempt to restore sinus rhythm</span></td></tr></table>
 `},
-{t:"Three consequences of AF", lo:[2], y:"H", h:`
+{t:"Three consequences of AF", lo:[2], y:"M", h:`
 <p class="why">Every AF treatment targets one of these three problems, so learning them is learning the management.</p>
 <ol class="steps"><li><b>Thromboembolism:</b> chaotic activation → disorganized mechanical function and <b>stasis</b>; the causes of AF also enlarge the left atrium, adding to stasis. Clot forms in the <span class="k">left atrial appendage (LAA)</span> and can embolize → stroke.</li>
-<li><b>Rapid irregular ventricular rate:</b> the normal AV node lets through <span class="k">130-170 bpm</span> → palpitations, dyspnea, chest discomfort. AF can also give a normal rate or bradycardia, so slowing is needed only if the AV node lets too much through.</li>
+<li><b>Rapid irregular ventricular rate:</b> the normal AV node lets through 130-170 bpm → palpitations, dyspnea, chest discomfort. AF can also give a normal rate or bradycardia, so slowing is needed only if the AV node lets too much through.</li>
 <li><b>Loss of AV synchrony (atrial "kick"):</b> no atrial contribution to LV filling; in some heart diseases this lowers filling and cardiac output → breathlessness, exertional dyspnea, fatigue.</li></ol>
 <table class="tbl"><tr><th>Problem</th><th>Treatment</th></tr>
 <tr><td>Poor atrial contraction, thrombus risk</td><td><span class="k">Anticoagulation</span> (stroke prophylaxis)</td></tr>
-<tr><td>Rapid ventricular rate</td><td><span class="k">Rate control</span> with AV nodal blocking drugs</td></tr>
-<tr><td>Loss of AV synchrony</td><td><span class="k">Rhythm control</span>: antiarrhythmic drugs, DC cardioversion</td></tr></table>
+<tr><td>Rapid ventricular rate</td><td>Rate control with AV nodal blocking drugs</td></tr>
+<tr><td>Loss of AV synchrony</td><td>Rhythm control: antiarrhythmic drugs, DC cardioversion</td></tr></table>
 `},
 {t:"Stroke prevention: CHADS-65", lo:[4], y:"H", h:`
 <p class="why">Deciding who needs an anticoagulant is the most important AF decision, because it prevents strokes.</p>
@@ -333,22 +333,22 @@ secs:[
 <p><b>DC cardioversion:</b> a synchronized electrical shock (50-200 J) with the patient anaesthetized (propofol) and paddles anterior and posterior; the patient wakes in sinus rhythm.</p>
 <div class="warn"><span class="k">AF &lt;48 hours: cardioversion without anticoagulation is OK. AF &gt;48 hours or unknown: enough time for thrombus, so rate control and 3 weeks of anticoagulation before cardioversion.</span></div>
 `},
-{t:"Putting it together: a case", lo:[4], y:"M", h:`
+{t:"Putting it together: a case", lo:[4], y:"L", h:`
 <p class="why">This case shows the three-part plan applied in the ER.</p>
 <div class="case"><b>42-year-old man</b> with rapid palpitations and dyspnea for 12 hours; hypertension for years on enalapril; rapid AF at 140-160 bpm; BP 110/85.</div>
 <ul><li><b>Goals:</b> reduce stroke risk; relieve symptoms by rate or rhythm control, depending on the pattern of AF.</li>
 <li><b>Rate:</b> acutely IV metoprolol or diltiazem; oral metoprolol or diltiazem on discharge.</li>
-<li><b>Antithrombotic:</b> he has hypertension (CHADS = 1), so <span class="k">he needs oral anticoagulation</span>, for example apixaban 5 mg bid.</li>
+<li><b>Antithrombotic:</b> he has hypertension (CHADS = 1), so he needs oral anticoagulation, for example apixaban 5 mg bid.</li>
 <li><b>Rhythm control?</b> Only 12 hours, so feasible; young with symptoms: a judgement call.</li></ul>
 `}],
 rr:["AF: multiple re-entrant circuits → fibrillatory waves and irregularly irregular RR; flutter is one organized wave.","Most common sustained arrhythmia; stroke risk ~4%/year (1-10%); rises with age.","Causes: hypertension, IHD, valve disease (MS, MR, AS), SSS, cardiomyopathy; alcohol, thyroid, lung disease.","Paroxysmal (self-terminating), persistent (needs drugs or cardioversion), permanent (rate control only).","Three problems: LAA clot and stroke, rapid rate (130-170 via the AV node), loss of atrial kick.","CHADS-65: age ≥65 → OAC; <65 with stroke/TIA, HTN, CHF or diabetes → OAC; <65 with CAD/PAD only → ASA 81; otherwise nothing. DOAC preferred.","Warfarin for mechanical valves or moderate-severe mitral stenosis.","Rate control: beta-blockers, CCBs, digoxin (block the AV node).","Rhythm control: Class I (flecainide, propafenone), Class III (sotalol, amiodarone, dronedarone), DC cardioversion 50-200 J.","Cardiovert without anticoagulation only if AF <48 h; otherwise 3 weeks of anticoagulation first."],
 cards:[["Two ECG features of atrial fibrillation?","Fibrillatory waves (no organized P waves) and irregularly irregular RR intervals."],["Mechanism of AF?","Multiple re-entrant circuits meandering through the atria."],["Atrial flutter vs fibrillation?","Flutter: a single organized atrial wave with regular flutter waves. Fibrillation: multiple chaotic waves."],["Rapid regular atrial activity suggests which rhythm?","Atrial flutter, not AF."],["Average annual stroke risk in AF?","About 4% per year (range 1% to about 10%)."],["Name four cardiac causes of AF.","Hypertension, ischemic heart disease, valve disease (mitral stenosis, MR, AS), sick sinus syndrome, cardiomyopathy."],["Name three non-cardiac causes of AF.","Alcohol, thyroid disease, lung disease (COPD, pneumonia, sleep apnea)."],["Define paroxysmal AF.","Self-terminating, highly symptomatic episodes lasting minutes to hours."],["Define persistent AF.","AF that does not stop on its own and needs drugs or DC cardioversion."],["Define permanent (chronic) AF.","Always in AF; rate is controlled and no attempt is made to restore sinus rhythm."],["Three pathophysiologic problems in AF?","Thromboembolism, rapid irregular ventricular rate, loss of atrial kick."],["Where do clots form in AF?","In the left atrial appendage."],["Ventricular rate allowed by a normal AV node in AF?","About 130-170 bpm."],["Symptoms of losing the atrial kick?","Breathlessness, exertional dyspnea and fatigue from reduced LV filling and output."],["First question in CHADS-65?","Is the patient 65 or older? If yes, oral anticoagulant."],["What does a patient under 65 with hypertension and AF need?","An oral anticoagulant (DOAC preferred)."],["What does a patient under 65 with AF and only coronary artery disease need?","Antiplatelet therapy: ASA 81 mg."],["CHADS2 risk factors used in CHADS-65?","Prior stroke/TIA, hypertension, CHF, diabetes."],["Which anticoagulant for AF with a mechanical valve or moderate-severe mitral stenosis?","Warfarin (not a DOAC)."],["Targets of apixaban/rivaroxaban and dabigatran?","Apixaban and rivaroxaban: factor Xa. Dabigatran: thrombin."],["Three AV nodal blocking drug groups for rate control?","Beta-blockers, calcium channel blockers, digoxin."],["Class I and Class III drugs for rhythm control in AF?","Class I: flecainide, propafenone. Class III: sotalol, amiodarone, dronedarone."],["Energy and set-up for DC cardioversion?","Synchronized 50-200 J shock under anaesthesia (propofol), paddles anterior and posterior."],["When can AF be cardioverted without anticoagulation?","When it has lasted less than 48 hours."],["AF of unknown duration: what before cardioversion?","Rate control and 3 weeks of anticoagulation."],["Why not cardiovert AF of more than 48 hours straight away?","A left atrial thrombus may have formed and could embolize when sinus rhythm returns."],["42-year-old with AF and hypertension: anticoagulate?","Yes: CHADS = 1, give an oral anticoagulant such as apixaban."]]},
 
-{id:"c2-antiarr", title:"Antiarrhythmic Therapy", who:"Dr. Champion", y:3, mins:55,
+{id:"c2-antiarr", title:"Antiarrhythmic Therapy", who:"Dr. Champion", y:2, mins:55,
 big:"Antiarrhythmics are classed by the channel they block on the action potential (I Na+, II beta, III K+, IV Ca2+, plus adenosine and digoxin), and they are used only after treating the cause, deciding the goal and weighing the risk, because every one of them can also cause arrhythmias.",
 los:["Review mechanisms of arrhythmias","Describe principles of therapy in the clinical use of antiarrhythmic drugs","Classify antiarrhythmic drugs via mechanism of action","Describe the mechanism of action, indications and adverse effects of lidocaine and procainamide","Describe the mechanism of action, indications and adverse effects of beta blockers","Describe the mechanism of action, indications and adverse effects of amiodarone and sotalol","Describe the mechanism of action, indications and adverse effects of calcium channel blockers (verapamil/diltiazem, non-dihydropyridine)","Describe the mechanism of action, indications and adverse effects of adenosine","Describe the mechanism of action, indications and adverse effects of digoxin"],
 secs:[
-{t:"The action potential and where drugs act", lo:[1,3], y:"H", h:`
+{t:"The action potential and where drugs act", lo:[1,3], y:"M", h:`
 <p class="why">Each drug class blocks one phase of the action potential, which predicts both what it does to the ECG and what it is used for.</p>
 <table class="tbl"><tr><th>Myocyte phase</th><th>Current</th><th>Drug class</th></tr>
 <tr><td>0: rapid depolarization</td><td>Na+ in</td><td><b>Class I</b> blocks Na+ channels</td></tr>
@@ -361,16 +361,16 @@ secs:[
 <table class="tbl"><tr><th>Mechanism</th><th>Examples</th></tr>
 <tr><td>Automaticity</td><td>Brady (sick sinus syndrome, usually a pacemaker) or tachy (atrial tachycardia, VT; affected by BB and CCB); enhanced normal automaticity = sinus tachycardia</td></tr>
 <tr><td>Reentry</td><td>Sinus node reentry, AVNRT, AF, VT, VF, accessory pathways</td></tr>
-<tr><td>Triggered activity</td><td><span class="k">Early afterdepolarizations</span> with long QT → torsade de pointes; <span class="k">delayed afterdepolarizations</span> from intracellular Ca2+ overload (for example digoxin toxicity)</td></tr></table>
+<tr><td>Triggered activity</td><td>Early afterdepolarizations with long QT → torsade de pointes; delayed afterdepolarizations from intracellular Ca2+ overload (for example digoxin toxicity)</td></tr></table>
 `},
-{t:"Principles of therapy", lo:[2], y:"H", h:`
+{t:"Principles of therapy", lo:[2], y:"M", h:`
 <p class="why">Many arrhythmias are fixed without an antiarrhythmic, and some are made worse by one.</p>
 <ol class="steps"><li><b>Identify and treat precipitating factors:</b> <span class="k">electrolyte abnormalities (low K+, low Mg2+), ischemia, hypoxemia, catecholamines</span>; weight, alcohol, smoking; drugs that prolong QT or are proarrhythmic.</li>
 <li><b>Decide the goal:</b> <span class="k">not all arrhythmias need treatment</span>. Sinus tachycardia: treat the cause (anxiety, hypoxia, pain, bleeding). PACs and PVCs are common and usually harmless. AF: rate or rhythm control (no mortality difference, so the choice depends on the patient) plus stroke prevention.</li>
 <li><b>Minimize risk:</b> drug-drug interactions; renal dysfunction (renally cleared drugs such as <b>digoxin and sotalol</b> accumulate); narrow therapeutic windows; consider non-drug therapy (pacemaker, ICD, cardioversion, ablation).</li></ol>
-<div class="case"><b>CAST trial:</b> suppressing asymptomatic PVCs after MI with Class I drugs (encainide or flecainide) <span class="k">increased mortality</span> compared with placebo.</div>
+<div class="case"><b>CAST trial:</b> suppressing asymptomatic PVCs after MI with Class I drugs (encainide or flecainide) increased mortality compared with placebo.</div>
 `},
-{t:"Proarrhythmia", lo:[2], y:"H", h:`
+{t:"Proarrhythmia", lo:[2], y:"M", h:`
 <p class="why">Drug-induced arrhythmia, especially torsade from QT-prolonging drugs, is a common, preventable hospital problem.</p>
 <p><b>Proarrhythmia</b> is the ability of drugs (antiarrhythmics included) to cause or worsen arrhythmias. It can appear within days of starting, after a dose change, through interactions, or late in chronic therapy; heart failure raises the risk.</p>
 <ul><li><b>Digoxin</b> toxicity: virtually any arrhythmia (bradycardia from the vagal effect, AV block, tachyarrhythmias, triggered activity).</li>
@@ -383,40 +383,40 @@ secs:[
 <table class="tbl"><tr><th>Class</th><th>Action</th><th>Examples</th><th>Clinical use</th></tr>
 <tr><td><b>I</b></td><td>Na+ channel block (phase 0)</td><td>Procainamide (IA), lidocaine (IB), flecainide, propafenone (IC)</td><td>Procainamide: SVT and VT; lidocaine: VT (ischemia)</td></tr>
 <tr><td><b>II</b></td><td>Beta-receptor block</td><td>Metoprolol ("lol" drugs)</td><td>Slow rate in AF and atrial tachyarrhythmias</td></tr>
-<tr><td><b>III</b></td><td>K+ channel block (prolong repolarization)</td><td>Amiodarone, sotalol, ibutilide</td><td>Supraventricular and ventricular arrhythmias</td></tr>
+<tr><td><b>III</b></td><td><span class="k">K+ channel block (prolong repolarization)</span></td><td>Amiodarone, sotalol, ibutilide</td><td>Supraventricular and ventricular arrhythmias</td></tr>
 <tr><td><b>IV</b></td><td>Ca2+ channel block (non-dihydropyridine)</td><td>Verapamil, diltiazem</td><td>Slow AV node conduction</td></tr></table>
 <p><b>Limits:</b> many drugs fit several classes (<span class="k">sotalol is II + III; amiodarone has effects of all four</span>); metabolites can act in another class (procainamide → NAPA, Class III); some drugs fit nowhere (<b>atropine</b> for bradycardia, <b>digoxin</b> for AF rate, <b>adenosine</b> as a short AV nodal blocker). A modified classification (2018, classes 0 to VII) exists; you do not need its details.</p>
 <p class="small">The classification table slide labels lidocaine "1c"; the lecture notes call it Class IB (and say not to worry about the subclasses). Lidocaine is IB.</p>
 `},
-{t:"Class I: procainamide and lidocaine", lo:[4], y:"H", h:`
+{t:"Class I: procainamide and lidocaine", lo:[4], y:"M", h:`
 <p class="why">Two Na+ channel blockers with opposite reach: procainamide works above and below the AV node, lidocaine only in the ventricle.</p>
-<div class="cmp"><div><h5>Procainamide (IA)</h5><ul><li>Blocks open Na+ channels, slows phase 0, prolongs the action potential</li><li>Active metabolite <b>NAPA</b> (Class III, renally excreted) → <span class="k">prolonged QT</span>; toxicity → <span class="k">wider QRS</span></li><li>Use: <b>supraventricular and ventricular</b> arrhythmias; may convert new AF to sinus; in ACLS for SVT and VT</li><li>IV loading dose given slowly (hypotension), then infusion; not used orally (bone marrow effects)</li><li>Adverse: hypotension with rapid dosing, proarrhythmia</li></ul></div><div><h5>Lidocaine (IB)</h5><ul><li>Na+ block specific to <span class="k">ventricular myocytes</span>: <b>useless in atrial arrhythmias</b>; little effect on PR, QRS, QT</li><li>Use: ventricular arrhythmias with acute ischemia; refractory VF (amiodarone may be better); not for routine prophylaxis in MI</li><li><b>Not oral</b>: extensive first-pass liver metabolism</li><li>t½ 1-2 h (10 h+ in cardiogenic shock): <span class="k">reduce dose with low cardiac output</span> (less liver blood flow); infusion after loading</li><li>Toxicity: <span class="k">CNS</span> (dizziness, paresthesia, confusion, seizures, coma), cardiovascular collapse; severe toxicity treated with IV lipid ("lipid rescue")</li><li>Also a local anesthetic</li></ul></div></div>
+<div class="cmp"><div><h5>Procainamide (IA)</h5><ul><li>Blocks open Na+ channels, slows phase 0, prolongs the action potential</li><li>Active metabolite <b>NAPA</b> (Class III, renally excreted) → prolonged QT; toxicity → <span class="k">wider QRS</span></li><li>Use: <b>supraventricular and ventricular</b> arrhythmias; may convert new AF to sinus; in ACLS for SVT and VT</li><li>IV loading dose given slowly (hypotension), then infusion; not used orally (bone marrow effects)</li><li>Adverse: hypotension with rapid dosing, proarrhythmia</li></ul></div><div><h5>Lidocaine (IB)</h5><ul><li>Na+ block specific to <span class="k">ventricular myocytes</span>: <b>useless in atrial arrhythmias</b>; little effect on PR, QRS, QT</li><li>Use: ventricular arrhythmias with acute ischemia; refractory VF (amiodarone may be better); not for routine prophylaxis in MI</li><li><b>Not oral</b>: extensive first-pass liver metabolism</li><li>t½ 1-2 h (10 h+ in cardiogenic shock): reduce dose with low cardiac output (less liver blood flow); infusion after loading</li><li>Toxicity: CNS (dizziness, paresthesia, confusion, seizures, coma), cardiovascular collapse; severe toxicity treated with IV lipid ("lipid rescue")</li><li>Also a local anesthetic</li></ul></div></div>
 <p>Class IC (flecainide, propafenone) mainly slows phase 0 with little effect on repolarization; propafenone can treat AF but may worsen heart failure, cause bradycardia and be proarrhythmic.</p>
 `},
 {t:"Class II: beta-blockers", lo:[5], y:"H", h:`
 <p class="why">Beta-blockers are the one antiarrhythmic class that saves lives in heart disease.</p>
-<ul><li>Slow the sinus rate; prolong AV node conduction and refractoriness; modulate the sympathetic nervous system. The effect is a class effect (metoprolol, propranolol).</li>
+<ul><li><span class="k">Slow the sinus rate; prolong AV node conduction and refractoriness</span>; modulate the sympathetic nervous system. The effect is a class effect (metoprolol, propranolol).</li>
 <li>Useful in re-entrant arrhythmias involving the AV node, stress-triggered (sympathetic) arrhythmias, and <b>rate control in AF</b>.</li>
 <li><span class="k">The only antiarrhythmics shown to decrease cardiac mortality and sudden death in heart failure or ischemic heart disease</span>: a good choice for any patient after MI or with systolic heart failure.</li></ul>
 `},
-{t:"Class III: amiodarone and sotalol", lo:[6], y:"H", h:`
+{t:"Class III: amiodarone and sotalol", lo:[6], y:"M", h:`
 <p class="why">Amiodarone is the most-used and most side-effect-laden antiarrhythmic; its unusual kinetics and organ toxicities are classic exam material.</p>
-<p><b>Amiodarone</b> is Class III but has effects of all four classes (Na+ block; beta block with slight alpha block; K+ block prolonging the action potential and refractory period; Ca2+ block slowing the AV node). It makes action potentials more uniform, and despite the K+ block <span class="k">ventricular proarrhythmia and QT problems are rare</span>.</p>
+<p><b>Amiodarone</b> is Class III but has effects of all four classes (Na+ block; beta block with slight alpha block; K+ block prolonging the action potential and refractory period; Ca2+ block slowing the AV node). It makes action potentials more uniform, and despite the K+ block ventricular proarrhythmia and QT problems are rare.</p>
 <ul><li><b>Uses:</b> IV for SVT and refractory ventricular arrhythmias; emergency rate control in rapid AF (it may convert AF to sinus, so mind anticoagulation); maintain sinus rhythm; <b>VT/VF in cardiac arrest</b> with defibrillation (ACLS: 300 mg then 150 mg); with an ICD to reduce shocks. After MI it reduces arrhythmias but not overall survival; it does not increase mortality in heart failure.</li>
-<li><b>Kinetics:</b> t½ about 24 h after one IV dose but <span class="k">months with chronic oral use (accumulates in tissue)</span>, so a <b>loading dose</b> is needed; ~50% bioavailability; hepatic metabolism; no renal dose change.</li></ul>
+<li><b>Kinetics:</b> t½ about 24 h after one IV dose but months with chronic oral use (accumulates in tissue), so a <b>loading dose</b> is needed; ~50% bioavailability; hepatic metabolism; no renal dose change.</li></ul>
 <table class="tbl"><tr><th>Adverse effect</th><th>Detail</th></tr>
 <tr><td>Acute</td><td>Hypotension with a fast IV bolus; bradycardia</td></tr>
 <tr><td><b>Pulmonary toxicity</b></td><td><span class="k">Most serious</span> (~1%/year): pneumonitis, fibrosis; can be irreversible and fatal; stop the drug. Baseline PFTs, yearly CXR</td></tr>
-<tr><td><b>Thyroid</b></td><td>Iodine-containing: <span class="k">hyper- or hypothyroidism</span>; baseline and yearly TFTs</td></tr>
+<tr><td><b>Thyroid</b></td><td>Iodine-containing: hyper- or hypothyroidism; baseline and yearly TFTs</td></tr>
 <tr><td>Other</td><td>Corneal microdeposits, skin discoloration, GI effects, neuropathy, photophobia, sleep disturbance, raised liver enzymes</td></tr>
 <tr><td>Interactions</td><td>Raises digoxin, phenytoin, procainamide levels; <b>raises INR with warfarin</b>; bradycardia with BB or CCB</td></tr></table>
 <p><b>Sotalol</b> is a non-selective beta-blocker with K+ channel block (II + III): slows the AV node and automaticity, <span class="k">prolongs QT → torsade (up to 4%)</span>. Check QT before starting and do not use if long. Oral, ~100% bioavailable, <b>renally excreted</b> (adjust dose), t½ 10-12 h. Used for AF (most common use) and ventricular tachyarrhythmias; beta-blocker side effects too (bradycardia, fatigue, bronchospasm).</p>
 `},
-{t:"Class IV: verapamil and diltiazem", lo:[7], y:"H", h:`
+{t:"Class IV: verapamil and diltiazem", lo:[7], y:"M", h:`
 <p class="why">Calcium channel blockers are excellent at the AV node and dangerous in a wide complex tachycardia.</p>
 <ul><li>Non-dihydropyridines only: <b>verapamil, diltiazem</b>. Nifedipine and amlodipine are not antiarrhythmics.</li>
 <li>Block the slow Ca2+ channel in the sinus and AV nodes: slower phase 4, slower sinus rate, <span class="k">longer AV node conduction and refractoriness</span>.</li>
-<li>Uses: re-entrant arrhythmias involving the AV or sinus node; <b>rate control in AF/flutter</b>. <span class="k">Not for ventricular arrhythmias.</span></li>
+<li>Uses: re-entrant arrhythmias involving the AV or sinus node; <b>rate control in AF/flutter</b>. Not for ventricular arrhythmias.</li>
 <li>Adverse: hypotension, negative inotropy (verapamil &gt; diltiazem; <b>avoid in heart failure</b>), bradycardia, AV block, even asystole, especially with a beta-blocker.</li></ul>
 <div class="warn"><b>Clinical rule 1:</b> in a wide complex tachycardia it is safer to assume VT than SVT with aberrancy. <b>Rule 2:</b> remember rule 1. <span class="k">Never give an IV calcium channel blocker in a wide complex tachycardia unless you are sure it is not VT</span>: it can cause hemodynamic collapse. In WPW with conduction down the accessory pathway, a CCB may speed the ventricular rate.</div>
 `},

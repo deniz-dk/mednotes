@@ -5,41 +5,41 @@ BK.weeks.push({n:5, title:"Heart failure", blurb:"Why a damaged heart fails and 
 big:"When the left ventricle cannot pump enough, the body reads it as low blood pressure and fires the sympathetic system, RAAS and vasopressin; these hold pressure up in the short term but retain salt and water, squeeze the arteries and remodel the ventricle, and every top-line HFrEF drug works by breaking that loop.",
 los:["Define heart failure and list its main causes","Describe the four NYHA classes and the four universal classes and stages of heart failure","Distinguish left-sided, right-sided and biventricular heart failure, and systolic (HFrEF) from diastolic (HFpEF) left-sided failure","Define preload and afterload, and explain cor pulmonale and its causes","Describe the neurohormonal responses to decreased cardiac output in HFrEF and how they cause the features of the disease","Compare concentric and eccentric remodeling of the left ventricle, including sarcomere organisation","Name the four top-line therapies for HFrEF in Canada and describe the mechanism of each"],
 secs:[
-{t:"What heart failure is, and how big the problem is", lo:[1,2], y:"M", h:`
+{t:"What heart failure is, and how big the problem is", lo:[1,2], y:"L", h:`
 <p class="small">This lecture has no objectives slide; the objectives above come from its outline and its "readiness questions".</p>
 <p class="why">Every later lecture this week builds on one plain definition and one staging scheme; get these straight and the classifications in the next lecture slot in easily.</p>
-<p>Heart failure (HF) is a <span class="k">chronic, progressive disease in which the heart cannot pump enough blood for the body's needs</span>, so tissues are short of oxygen and nutrients. Acute HF also happens, but this lecture is about the chronic condition.</p>
-<div class="cmp"><div><h5>Heart failure in Canada</h5><ul><li><b>600,000</b> people affected today; 40 million worldwide</li><li><span class="k">50% die within 5 years</span> of diagnosis</li><li>No. 1 driver of unplanned hospital admission; about $10 billion a year in hospital costs</li><li>Yearly HF deaths exceed breast, colon and prostate cancer combined</li></ul></div><div><h5>Causes on the slide</h5><ul><li><b>MI, coronary artery disease, chronic hypertension</b>, valve disease, arrhythmias, chronic lung disease, diabetes, obesity</li><li>Cardiotoxins, idiopathic, viral or bacterial cardiomyopathy, myocarditis, pericarditis</li><li>Congenital heart disease, thyroid disease, pregnancy, septic shock</li></ul></div></div>
+<p>Heart failure (HF) is a chronic, progressive disease in which the heart cannot pump enough blood for the body's needs, so tissues are short of oxygen and nutrients. Acute HF also happens, but this lecture is about the chronic condition.</p>
+<div class="cmp"><div><h5>Heart failure in Canada</h5><ul><li><b>600,000</b> people affected today; 40 million worldwide</li><li>50% die within 5 years of diagnosis</li><li>No. 1 driver of unplanned hospital admission; about $10 billion a year in hospital costs</li><li>Yearly HF deaths exceed breast, colon and prostate cancer combined</li></ul></div><div><h5>Causes on the slide</h5><ul><li><b>MI, coronary artery disease, chronic hypertension</b>, valve disease, arrhythmias, chronic lung disease, diabetes, obesity</li><li>Cardiotoxins, idiopathic, viral or bacterial cardiomyopathy, myocarditis, pericarditis</li><li>Congenital heart disease, thyroid disease, pregnancy, septic shock</li></ul></div></div>
 <p><b>Universal classes and stages of HF (2021).</b> These run in one direction, like the ACC/AHA stages in the next lecture:</p>
 <table class="tbl"><tr><th>Stage</th><th>Meaning</th><th>Examples</th></tr>
 <tr><td><b>A · At risk</b></td><td>No current or prior signs/symptoms, no structural, biomarker or genetic markers of heart disease</td><td>HTN, CVD, diabetes, obesity, cardiotoxins, family history of cardiomyopathy</td></tr>
 <tr><td><b>B · Pre-HF</b></td><td>No signs/symptoms, but at least one of: structural heart disease, abnormal cardiac function, raised natriuretic peptide or troponin (with cardiotoxins)</td><td>Old MI with low EF, no symptoms</td></tr>
-<tr><td><b>C · Heart failure</b></td><td><span class="k">Current or prior symptoms caused by a structural or functional cardiac abnormality</span></td><td>Either <b>persistent HF</b> or <b>HF in remission</b></td></tr>
+<tr><td><b>C · Heart failure</b></td><td>Current or prior symptoms caused by a structural or functional cardiac abnormality</td><td>Either <b>persistent HF</b> or <b>HF in remission</b></td></tr>
 <tr><td><b>D · Advanced</b></td><td>Severe symptoms at rest, recurrent admissions despite GDMT, or refractory/intolerant to GDMT</td><td>Needs transplant, mechanical circulatory support or palliative care</td></tr></table>
 <p>The slide's NYHA scale grades symptoms instead: I no limitation, II slight limitation in ordinary activity, III comfortable only at rest, IV symptoms at rest (details in the next lecture).</p>
 `},
 {t:"Preload, afterload and the types of failure", lo:[3,4], y:"H", h:`
 <p class="why">"Left or right? Systolic or diastolic?" is the first question in any HF stem, and each answer predicts the symptoms, the echo and the drugs.</p>
 <ul><li><b>Cardiac output</b> = stroke volume × heart rate.</li>
-<li><span class="k">Preload</span> is the loading condition at the end of filling (diastole), just before contraction: the degree of end-diastolic fibre stretch and end-diastolic volume. It depends on venous return, vascular tone and the stiffness of the wall.</li>
-<li><span class="k">Afterload</span> is the pressure the ventricle must generate to eject blood; it rises with systemic (or pulmonary) vascular resistance and tracks mean arterial pressure.</li></ul>
+<li>Preload is the loading condition at the end of filling (diastole), just before contraction: the degree of end-diastolic fibre stretch and end-diastolic volume. It depends on venous return, vascular tone and the stiffness of the wall.</li>
+<li>Afterload is the pressure the ventricle must generate to eject blood; it rises with systemic (or pulmonary) vascular resistance and tracks mean arterial pressure.</li></ul>
 <table class="tbl"><tr><th></th><th>Left-sided: diastolic (HFpEF)</th><th>Left-sided: systolic (HFrEF)</th><th>Right-sided</th></tr>
 <tr><td>Problem</td><td>LV <b>does not relax fully</b> between beats; walls thickened</td><td>LV walls <b>thin and lose the ability to contract</b>; myocardium enlarged</td><td>RV cannot pump the venous return forward</td></tr>
 <tr><td>Result</td><td>Less filling (<b>decreased preload</b>), so stroke volume falls</td><td>Less ejection force (<b>increased afterload</b> in the slide's terms)</td><td>Congestion in the body: legs, ankles, abdomen</td></tr>
-<tr><td>EF</td><td><span class="k">Preserved</span></td><td><span class="k">Reduced</span></td><td>n/a</td></tr></table>
+<tr><td>EF</td><td>Preserved</td><td>Reduced</td><td>n/a</td></tr></table>
 <ul><li><span class="k">Right-sided failure is most commonly the result of left-sided failure</span>: raised pressure is passed back through the lungs to the right ventricle. <b>Biventricular</b> failure means both sides are affected.</li>
 <li><b>Cor pulmonale</b> is right-sided failure caused by <span class="k">pulmonary hypertension from chronic lung disease</span> (COPD, pulmonary embolism, pulmonary fibrosis, sleep apnea, myasthenia gravis, poliomyelitis), producing RV dilation and RV hypertrophy.</li></ul>
 <p class="small">The slide pairs HFpEF with decreased preload and HFrEF with increased afterload, and this lecture's readiness question asks exactly that, so answer it that way here. Many texts describe it from the other side (the dilated HFrEF ventricle has a high end-diastolic volume; HFpEF usually follows pressure overload from hypertension); both views appear in the other lectures. The slide also says right-sided congestion is in the "peripheral artery beds"; it is venous congestion.</p>
 <p><b>Classification by LVEF:</b> <span class="k">HFpEF ≥50%; HFmrEF 41-49%; HFrEF ≤40%</span>.</p>
 `},
-{t:"The neurohormonal response in HFrEF", lo:[5], y:"H", h:`
+{t:"The neurohormonal response in HFrEF", lo:[5], y:"M", h:`
 <p class="why">This loop explains both the symptoms (edema, breathlessness) and the treatment: each GDMT drug blocks one arm of it.</p>
 <p>Low cardiac output lowers the <b>effective arterial blood volume</b>. Baroreceptors and chemoreceptors stop working normally (<b>baroreceptor dysfunction</b>), so fewer inhibitory signals reach the vasomotor centre, and three systems switch on:</p>
 <table class="tbl"><tr><th>System</th><th>What it does</th><th>Why it hurts in HF</th></tr>
 <tr><td><b>Sympathetic nervous system</b></td><td>↑ HR and inotropy, redistributes blood volume, raises BP; ↓ limb and renal blood flow</td><td>More work for a failing heart; drives renin release</td></tr>
 <tr><td><b>RAAS</b></td><td>Low BP at the kidney → renin → angiotensin I → ACE (lungs) → <span class="k">angiotensin II</span>: vasoconstriction, ADH, aldosterone, kidney Na+ and water reabsorption</td><td>More afterload and more volume</td></tr>
 <tr><td><b>Vasopressin (ADH)</b></td><td>Water reabsorption and higher BP</td><td>More volume</td></tr></table>
-<ul><li><b>Aldosterone</b> keeps sodium in and releases potassium; too much causes high BP and <span class="k">fluid build-up in the tissues</span>.</li>
+<ul><li><b>Aldosterone</b> keeps sodium in and releases potassium; too much causes high BP and fluid build-up in the tissues.</li>
 <li><b>ANP</b>, released by atrial stretch, is the main counter-regulatory hormone: it increases Na+ and water excretion, lowers renin, aldosterone and ADH, and relaxes vascular smooth muscle. The slide lists "decreased activation of ANP" as an effect of SNS activation in HFrEF.</li></ul>
 <div class="box"><b>The end result:</b> high Na+ and water reabsorption → <span class="k">venous congestion → high capillary hydrostatic pressure → fluid leaks into the interstitium</span> (Starling forces) → peripheral edema, pulmonary edema, pleural effusion, ascites. Arterial flow is maintained, at the cost of congestion.</div>
 <p class="small">Natriuretic peptide levels are actually high in HF (BNP is the diagnostic marker in the Clinical Presentation lecture); read the slide as "their effect is overwhelmed", not "they are low".</p>
@@ -62,7 +62,7 @@ secs:[
 <ul><li>Switching from an ACEi to an ARNI needs a <span class="k">36-hour washout</span>.</li>
 <li>The MRA's benefit is aldosterone blockade, so a plain potassium-sparing diuretic such as <b>amiloride</b> would not be expected to give the same benefit.</li>
 <li>SGLT2 inhibitors were found by accident: diabetes outcome trials showed fewer HF events, and later trials without diabetes confirmed it.</li>
-<li><b>HFpEF and HFmrEF:</b> no consensus in Canada on treatment. For suspected HFpEF, <span class="k">control hypertension</span>, its major cause. HFmrEF is hard to diagnose: EF measurement varies between and within observers, and EF is load dependent and changes over time.</li></ul>
+<li><b>HFpEF and HFmrEF:</b> no consensus in Canada on treatment. For suspected HFpEF, control hypertension, its major cause. HFmrEF is hard to diagnose: EF measurement varies between and within observers, and EF is load dependent and changes over time.</li></ul>
 <p class="small">The β-blocker slide calls carvedilol an "alpha-1 receptor blocker"; carvedilol blocks β and α1 receptors, which is why it is listed with bisoprolol as a β-blocker in GDMT.</p>
 `}],
 rr:["HF: chronic progressive inability to pump enough blood for the body's needs; 600,000 Canadians; 50% die within 5 years.","Universal stages 2021: A at risk, B pre-HF (structure, function or biomarkers abnormal, no symptoms), C HF (persistent or in remission), D advanced.","HFrEF ≤40%, HFmrEF 41-49%, HFpEF ≥50%.","HFpEF: stiff thick LV that does not relax, small cavity, concentric (sarcomeres in parallel). HFrEF: thin dilated LV, eccentric (sarcomeres in series).","Right HF is most often caused by left HF; cor pulmonale = right HF from pulmonary hypertension due to chronic lung disease.","Low CO → baroreceptor dysfunction → SNS, RAAS and vasopressin all up → Na+ and water retention, vasoconstriction.","Congestion → high capillary hydrostatic pressure → edema, pulmonary edema, effusions, ascites.","GDMT for HFrEF: ARNI (or ACEi/ARB) + β-blocker + MRA + SGLT2i; diuretics at lowest dose for congestion.","Sacubitril inhibits neprilysin (more natriuretic peptide); valsartan blocks AT1; 36 h washout from an ACEi.","HFpEF: no consensus treatment in Canada; control hypertension."],
@@ -78,7 +78,7 @@ secs:[
 <tr><td>63 million with HF; <b>42% mortality within 5 years</b>; 74% have ≥1 comorbidity; <span class="k">#1 reason for hospitalisation over age 65</span>; 27% re-hospitalised within 30 days</td><td>&gt;600,000 living with HF and rising; &gt;50,000 diagnosed each year; costs &gt;$2.8 billion a year; long, frequent admissions; <b>no cure</b>; caregivers often overwhelmed</td></tr></table>
 <p>HF is chronic and progressive. Over time, damage to any part of the heart (ventricles and atria, coronaries, valves, electrical system, pericardium, and the pulmonary arteries and lungs) can lead to it. The development runs over weeks, months or years:</p>
 <ol class="steps"><li><b>Injury</b>: all at once (MI, inflammation) or slowly through risk factors and genetics.</li>
-<li><b>Cellular</b> changes leading to anatomic change: <span class="k">cardiac remodeling</span>.</li>
+<li><b>Cellular</b> changes leading to anatomic change: cardiac remodeling.</li>
 <li><b>Functional</b>: cardiac dysfunction and physiological responses.</li>
 <li><b>Symptomatic HF</b>: clinical signs and symptoms come last.</li></ol>
 <p>After the index event the course has a sharp dip, recovery, then <b>decompensations</b>, a risk of sudden death throughout, and eventually <b>pump failure</b>. The transition to advanced HF (oral therapies failing) is a time for major decisions: mechanical support or transplant if eligible, or a care plan led by palliation.</p>
@@ -94,7 +94,7 @@ secs:[
 <li>None of these definitions mentions <b>ejection fraction</b>; the better clinical definition only applies once symptoms are apparent.</li>
 <li>LV dysfunction on its own is not the same as heart failure.</li></ul>
 `},
-{t:"Causes: what damages the heart", lo:[5], y:"H", h:`
+{t:"Causes: what damages the heart", lo:[5], y:"M", h:`
 <p class="why">Finding the cause matters because some are reversible, and "most common cause" is a favourite question.</p>
 <p>The ESC groups the aetiologies into three families:</p>
 <table class="tbl"><tr><th>Family</th><th>Examples</th></tr>
@@ -115,7 +115,7 @@ secs:[
 <table class="tbl"><tr><th>Type</th><th>What you see</th><th>Causes on the slides</th></tr>
 <tr><td><b>Dilated (DCM)</b></td><td><span class="k">Chamber enlargement and systolic dysfunction with normal wall thickness</span>; progressive HF, arrhythmias, conduction disease, thromboembolism, sudden death</td><td>Idiopathic (<b>up to 30% familial/genetic</b>); inflammatory (myocarditis, infectious or not; granulomatous, e.g. sarcoidosis); peripartum; metabolic (thyroid, diabetes, hemochromatosis); toxic (anthracycline, alcohol, radiation); tachycardia induced. Viruses: parvovirus B19, HHV6, coxsackievirus, influenza, adenovirus, echovirus, CMV, HIV</td></tr>
 <tr><td><b>Hypertrophic (HCM)</b></td><td>Thick, stiff ventricle with a small cavity (massive septum on the pathology slide)</td><td>Genetic</td></tr>
-<tr><td><b>Restrictive (RCM)</b></td><td>Stiff ventricles</td><td><b>Cardiac amyloidosis</b>; idiopathic restrictive CM</td></tr></table>
+<tr><td><b>Restrictive (RCM)</b></td><td><span class="k">Stiff ventricles</span></td><td><b>Cardiac amyloidosis</b>; idiopathic restrictive CM</td></tr></table>
 <ul><li>DCM incidence 5-8 per 100,000, prevalence 36 per 100,000 (probably underestimated); usually found when symptoms are already severe.</li>
 <li>In practice North American clinicians split dilated CM into <span class="k">ischemic dilated CM</span> (underlying ischemic heart disease) and <b>non-ischemic dilated CM</b> (idiopathic, ≥30% possibly familial, or secondary, e.g. SLE). Strictly, by the ESC definition, "ischemic cardiomyopathy" is a clinical label, not a true cardiomyopathy.</li></ul>
 `},
@@ -131,7 +131,7 @@ secs:[
 <table class="tbl"><tr><th>ESC 2016</th><th>HFrEF</th><th>HFmrEF</th><th>HFpEF</th></tr>
 <tr><td>1</td><td colspan="3">Symptoms ± signs</td></tr>
 <tr><td>2</td><td>LVEF &lt;40%</td><td>LVEF 40-49%</td><td>LVEF ≥50%</td></tr>
-<tr><td>3</td><td>(none)</td><td colspan="2"><span class="k">Raised natriuretic peptides</span> plus relevant structural heart disease (LVH and/or LA enlargement) or diastolic dysfunction</td></tr></table>
+<tr><td>3</td><td>(none)</td><td colspan="2">Raised natriuretic peptides plus relevant structural heart disease (LVH and/or LA enlargement) or diastolic dysfunction</td></tr></table>
 <ul><li>Of clinical HF, roughly <span class="k">40% is HFrEF and 60% HFpEF</span>. HFrEF is ~65% ischemic, ~25% non-ischemic, ~10% other; HFpEF has a wide differential.</li>
 <li>The diagnostic algorithm is the same for both, but <span class="k">treatment is evidence based for HFrEF and not for HFpEF</span>.</li></ul>
 <p class="small">EF cut-offs differ across this week's slides: this lecture shows HFrEF &lt;40% and HFpEF "45-50%" on one slide and the ESC 2016 table (&lt;40, 40-49, ≥50) on another; the Physiology and Medical Treatment lectures use the current Canadian terms (≤40%, 41-49%, ≥50%). Use ≤40 / 41-49 / ≥50. The share split also appears as 65/25/10 and 66/24/10.</p>
@@ -140,7 +140,7 @@ secs:[
 <p class="why">The classic exam twist: a patient improves on treatment, and you must say their NYHA class went down but their stage did not.</p>
 <table class="tbl"><tr><th>ACC/AHA stage</th><th>NYHA functional class</th></tr>
 <tr><td><b>A</b>: high risk, no structural disease or symptoms</td><td>None</td></tr>
-<tr><td><b>B</b>: structural heart disease, no signs or symptoms</td><td><b>I</b>: no limitation; ordinary activity causes no HF symptoms</td></tr>
+<tr><td><b>B</b>: <span class="k">structural heart disease, no signs or symptoms</span></td><td><b>I</b>: no limitation; ordinary activity causes no HF symptoms</td></tr>
 <tr><td rowspan="3"><b>C</b>: structural heart disease with <span class="k">prior or current</span> HF symptoms</td><td><b>I</b> (if symptoms have resolved)</td></tr>
 <tr><td><b>II</b>: slight limitation; comfortable at rest, ordinary activity causes symptoms</td></tr>
 <tr><td><b>III</b>: marked limitation; comfortable at rest, less than ordinary activity causes symptoms</td></tr>
@@ -157,7 +157,7 @@ rr:["HF is a clinical syndrome (symptoms and signs plus structural heart disease
 cards:[["Is heart failure a disease or a syndrome?","A clinical syndrome: a constellation of signs and symptoms plus some type of structural heart disease."],["ESC practical definition of HF: three criteria?","Symptoms of HF; objective evidence (preferably echo) of cardiac dysfunction; response to HF treatment where the diagnosis is in doubt."],["Which ESC criteria must always be met?","Criteria 1 and 2: symptoms and objective evidence of dysfunction."],["Do the definitions of HF require an ejection fraction?","No."],["Four stages of HF development, in order?","Injury, cellular (remodeling), functional (dysfunction and physiological responses), symptomatic HF."],["In HF development, when do symptoms appear?","Last."],["Most common reason for hospital admission in patients over 65?","Heart failure."],["Proportion of HF patients re-hospitalised within 30 days?","27%."],["Canadians diagnosed with HF each year?","More than 50,000."],["Most common cause of HF with reduced LV function?","Ischemic heart disease (~65%)."],["Three ESC aetiology families of HF?","Diseased myocardium, abnormal loading conditions, arrhythmias."],["Name four high-output states that can cause HF.","Severe anemia, sepsis, thyrotoxicosis, Paget's disease, AV fistula, pregnancy (any four)."],["Name three drug or toxin causes of HF.","Alcohol, cocaine, anthracyclines, trastuzumab, radiation (any three)."],["Define cardiomyopathy (ESC).","Structurally and functionally abnormal heart muscle without CAD, hypertension, valve or congenital disease sufficient to explain it."],["Three major types of cardiomyopathy?","Dilated, hypertrophic, restrictive."],["Features of dilated cardiomyopathy?","Ventricular enlargement and systolic dysfunction with normal LV wall thickness."],["What fraction of idiopathic DCM may be familial?","Up to 30%."],["Name four viruses that cause DCM.","Parvovirus B19, HHV6, coxsackievirus, influenza, adenovirus, echovirus, CMV, HIV (any four)."],["Classic cause of restrictive cardiomyopathy?","Cardiac amyloidosis."],["How do clinicians split dilated cardiomyopathy in practice?","Ischemic dilated CM vs non-ischemic dilated CM (idiopathic or secondary)."],["Normal vs diseased heart weight?","~250-300 g vs ~500-1000 g."],["How does hypertension lead to HF with normal EF?","Concentric LVH → stiff ventricle → symptomatic HF with normal EF."],["Share of clinical HF that is HFpEF?","About 60%."],["For which EF group is treatment evidence based?","HFrEF."],["Extra ESC criteria for HFmrEF and HFpEF?","Raised natriuretic peptides plus structural heart disease (LVH/LA enlargement) or diastolic dysfunction."],["Key difference between NYHA class and ACC/AHA stage?","NYHA class waxes and wanes; stages are progressive and cannot go backwards."],["NYHA III?","Marked limitation: comfortable at rest, but less than ordinary activity causes symptoms."],["Stage B?","Structural heart disease without signs or symptoms of HF."],["Old MI, LVEF 45%, never symptomatic: stage, class, EF group?","Stage B, NYHA I, HFmrEF."],["NYHA IV patient treated to NYHA II: stage?","Still stage C (stages don't go backwards)."],["Routine drugs for stage C HFrEF on the ACC/AHA chart?","Diuretics, ACEi or ARB, β-blockers, aldosterone antagonists."]]}
 ]},
 {name:"2 · Recognising heart failure", lectures:[
-{id:"c5-hfclin", title:"Heart Failure Clinical Presentation", who:"Dr. De", y:3, mins:35,
+{id:"c5-hfclin", title:"Heart Failure Clinical Presentation", who:"Dr. De", y:2, mins:35,
 big:"Heart failure shows itself in two ways, congestion behind the failing ventricle and poor perfusion in front of it; you confirm it with a natriuretic peptide and an echo, and you sort the sick patient into warm or cold, wet or dry to choose treatment and predict outcome.",
 los:["Understand the clinical presentation of heart failure (HF)","Examine how to diagnose HF","Explore the pathophysiology of HF"],
 secs:[
@@ -167,32 +167,32 @@ secs:[
 <tr><td rowspan="2"><b>Left</b></td><td>Reduced <b>forward flow</b> to the body</td><td>Fatigue, reduced exercise tolerance, lightheadedness, low BP</td></tr>
 <tr><td>Reduced filling from the lung (blood backs up into it)</td><td><span class="k">Shortness of breath, orthopnea, PND</span></td></tr>
 <tr><td><b>Right</b> (left and right failure)</td><td><b>Venous congestion</b> of the body</td><td><span class="k">Anorexia, high JVP, hepatic congestion, edema</span></td></tr></table>
-<p><b>Simplified pathophysiology of systolic HF:</b> LV dysfunction → ↓ cardiac output → <span class="k">neurohormonal activation</span>, which causes vasoconstriction (less skeletal muscle blood flow), ↓ renal blood flow and Na+ retention, LV dilatation and hypertrophy, and arrhythmias. The four end results are <b>exercise intolerance, edema/congestion, sudden death and pump failure</b>; metabolic factors and deconditioning add to exercise intolerance.</p>
+<p><b>Simplified pathophysiology of systolic HF:</b> LV dysfunction → ↓ cardiac output → neurohormonal activation, which causes vasoconstriction (less skeletal muscle blood flow), ↓ renal blood flow and Na+ retention, LV dilatation and hypertrophy, and arrhythmias. The four end results are <b>exercise intolerance, edema/congestion, sudden death and pump failure</b>; metabolic factors and deconditioning add to exercise intolerance.</p>
 <p>Renal function falls along the HF continuum (eGFR from about 60 to 45, then 30 to below 15 in end-stage disease).</p>
 `},
-{t:"History: what to ask", lo:[1,2], y:"M", h:`
+{t:"History: what to ask", lo:[1,2], y:"L", h:`
 <p class="why">The history finds the cause, sets the NYHA class and flags the bad-prognosis features.</p>
 <table class="tbl"><tr><th>Ask about</th><th>Why</th></tr>
 <tr><td>Clues to etiology</td><td>Family history (familial cardiomyopathy)</td></tr>
 <tr><td>Duration</td><td>Recent-onset systolic HF may recover over time</td></tr>
 <tr><td>Severity and triggers of dyspnea and fatigue; chest pain; exercise capacity</td><td>NYHA class; symptoms of ischemia</td></tr>
-<tr><td>Anorexia, early satiety, weight loss</td><td>GI congestion; <span class="k">cardiac cachexia means a poor prognosis</span></td></tr>
+<tr><td>Anorexia, early satiety, weight loss</td><td>GI congestion; cardiac cachexia means a poor prognosis</td></tr>
 <tr><td>Palpitations, (pre)syncope, ICD shocks</td><td>Paroxysmal AF, VT, ICD shocks: bad prognosis</td></tr>
 <tr><td>TIA or thromboembolism</td><td>Anticoagulation?</td></tr>
 <tr><td>Peripheral edema or ascites</td><td>Volume overload</td></tr>
 <tr><td>Disordered breathing, sleep problems</td><td>Treating sleep apnea may improve cardiac function and pulmonary HTN</td></tr>
-<tr><td>Recent or frequent HF admissions; stopping HF medications</td><td><span class="k">Both predict a bad 1-year prognosis</span></td></tr>
+<tr><td>Recent or frequent HF admissions; stopping HF medications</td><td>Both predict a bad 1-year prognosis</td></tr>
 <tr><td>Medications that worsen HF; diet; adherence</td><td>Stopping them is a therapeutic opportunity; sodium and fluid restriction; access, family support, follow-up, cultural sensitivity</td></tr></table>
 `},
-{t:"Symptoms and signs", lo:[1], y:"H", h:`
+{t:"Symptoms and signs", lo:[1], y:"M", h:`
 <p class="why">Stems list a few findings; you need to know which are typical, which are specific, and which only hint.</p>
-<div class="cmp"><div><h5>Typical symptoms</h5><ul><li><span class="k">Breathlessness, orthopnea, PND</span></li><li>Reduced exercise tolerance</li><li>Fatigue, tiredness, slow recovery after exercise</li><li>Ankle swelling</li></ul></div><div><h5>More specific signs</h5><ul><li><span class="k">Raised JVP</span>, hepatojugular reflux</li><li><span class="k">Third heart sound (gallop)</span></li><li>Laterally displaced apical impulse</li><li>Cardiac murmur</li></ul></div></div>
+<div class="cmp"><div><h5>Typical symptoms</h5><ul><li><span class="k">Breathlessness, orthopnea, PND</span></li><li>Reduced exercise tolerance</li><li>Fatigue, tiredness, slow recovery after exercise</li><li>Ankle swelling</li></ul></div><div><h5>More specific signs</h5><ul><li><span class="k">Raised JVP</span>, hepatojugular reflux</li><li>Third heart sound (gallop)</li><li>Laterally displaced apical impulse</li><li>Cardiac murmur</li></ul></div></div>
 <div class="cmp"><div><h5>Less typical symptoms</h5><ul><li>Nocturnal cough, wheezing</li><li>Weight gain (&gt;2 kg/week), or weight loss in advanced HF</li><li>Bloated feeling, loss of appetite</li><li>Confusion (especially elderly), depression, palpitations, syncope</li></ul></div><div><h5>Less specific signs</h5><ul><li>Peripheral edema (ankle, sacral, scrotal)</li><li>Pulmonary crepitations; dull, quiet lung bases (pleural effusion)</li><li>Tachycardia, irregular pulse, tachypnea (&gt;16/min)</li><li>Hepatomegaly, ascites, tissue wasting (cachexia)</li></ul></div></div>
 <p>The hallmark findings on the slide are a distended jugular vein and pitting edema of the feet.</p>
 `},
 {t:"Congestion and perfusion profiles", lo:[1,3], y:"H", h:`
 <p class="why">Two bedside questions (is the patient congested? are they perfused?) give a four-box profile that guides acute treatment and predicts survival.</p>
-<div class="cmp"><div><h5>Evidence of congestion ("wet")</h5><ul><li>Orthopnea/PND, JVP distension</li><li>Bilateral peripheral edema, congested hepatomegaly, ascites</li><li>Pulmonary congestion; rales (rare in chronic HF)</li><li>Hepatojugular (abdominojugular) reflux, Valsalva square wave</li></ul></div><div><h5>Evidence of low perfusion ("cold")</h5><ul><li><span class="k">Narrow pulse pressure</span>, cool sweaty extremities</li><li>Oliguria, mental confusion, sleepy or obtunded, dizziness</li><li>Hypotension with an ACE inhibitor, low serum sodium</li><li><span class="k">Worsening renal function</span> (one cause)</li></ul></div></div>
+<div class="cmp"><div><h5>Evidence of congestion ("wet")</h5><ul><li>Orthopnea/PND, JVP distension</li><li>Bilateral peripheral edema, congested hepatomegaly, ascites</li><li>Pulmonary congestion; rales (rare in chronic HF)</li><li>Hepatojugular (abdominojugular) reflux, Valsalva square wave</li></ul></div><div><h5>Evidence of low perfusion ("cold")</h5><ul><li><span class="k">Narrow pulse pressure</span>, <span class="k">cool sweaty extremities</span></li><li>Oliguria, mental confusion, sleepy or obtunded, dizziness</li><li>Hypotension with an ACE inhibitor, low serum sodium</li><li><span class="k">Worsening renal function</span> (one cause)</li></ul></div></div>
 <table class="tbl"><tr><th>Profile</th><th>Meaning</th><th>Management (ESC)</th></tr>
 <tr><td><b>A · warm-dry</b></td><td>Perfused and compensated</td><td>Adjust oral therapy</td></tr>
 <tr><td><b>B · warm-wet</b></td><td>Congested but perfused (the largest group in the slide's study)</td><td>Hypertension predominant: vasodilators, diuretics. Congestion predominant: diuretics, vasodilators, ultrafiltration if diuretic resistant</td></tr>
@@ -209,9 +209,9 @@ secs:[
 <li><b>Echocardiogram</b> → if abnormal, HF likely; treat accordingly. Add catheterisation, cardiopulmonary exercise testing, MRI, MIBI, CT as needed.</li></ol>
 <table class="tbl"><tr><th>Test</th><th>What it shows</th></tr>
 <tr><td><b>ECG</b></td><td>Infarction (Q waves), LV hypertrophy. <span class="k">HF is unlikely (&lt;2%) if a patient presenting acutely has a normal ECG</span></td></tr>
-<tr><td><b>Chest X-ray</b></td><td>Heart size (cardiomegaly when the cardiothoracic ratio a/b &gt;0.5) and pulmonary congestion or edema; finds a lung cause instead. <b>Significant LV systolic dysfunction can exist without cardiomegaly</b></td></tr>
+<tr><td><b>Chest X-ray</b></td><td><span class="k">Heart size (cardiomegaly when the cardiothoracic ratio a/b &gt;0.5) and pulmonary congestion or edema</span>; finds a lung cause instead. <b>Significant LV systolic dysfunction can exist without cardiomegaly</b></td></tr>
 <tr><td><b>Bloods</b></td><td>Glucose, creatinine/eGFR, urea, liver tests, electrolytes (including Ca and Mg), fasting lipids, CBC, TSH, urinalysis</td></tr>
-<tr><td><b>Natriuretic peptides</b></td><td>Released by atrial stretch (ANP) and ventricular volume overload (BNP); help <span class="k">separate HF from other causes of breathlessness</span>. Low BNP with a normal ECG excludes chronic HF</td></tr>
+<tr><td><b>Natriuretic peptides</b></td><td>Released by atrial stretch (ANP) and ventricular volume overload (BNP); help separate HF from other causes of breathlessness. <span class="k">Low BNP with a normal ECG excludes chronic HF</span></td></tr>
 <tr><td><b>Echocardiogram</b></td><td>LV and RV function, diastolic function, chamber size, hypertrophy, pericardium, valves; e.g. LA appendage thrombus in AF, severe RV dysfunction, severe MR</td></tr></table>
 `},
 {t:"Ejection fraction and finding the cause", lo:[2,3], y:"M", h:`
@@ -219,15 +219,15 @@ secs:[
 <div class="box"><b>EF = (EDV − ESV) / EDV × 100</b>; stroke volume = EDV − ESV; CO = SV × HR.</div>
 <table class="tbl"><tr><th>Slide example</th><th>EDV / ESV</th><th>EF</th><th>SV</th><th>CO</th></tr>
 <tr><td>Normal</td><td>180 / 80 mL</td><td>56%</td><td>100 mL</td><td>6.0 L/min at 60 bpm</td></tr>
-<tr><td>Dilated failing LV</td><td>400 / 340 mL</td><td><span class="k">15%</span></td><td>60 mL</td><td>5.4 L/min at 90 bpm</td></tr></table>
-<p>The dilated ventricle keeps a near-normal CO by <span class="k">dilating (bigger EDV) and speeding up</span>, at an EF of only 15%. A real echo report from the slides: LVEF 10%, LV internal diameter 7.1 cm, moderately reduced RV function, severe MR, mild-moderate TR.</p>
-<p>EF groups and who is in them: <b>HFpEF</b> patients are more often older, female and have more comorbidity; <b>HFrEF</b> patients more often have CAD, and only HFrEF has class I evidence for ACEi, ARB, ARNI, β-blocker and MRA.</p>
+<tr><td>Dilated failing LV</td><td>400 / 340 mL</td><td>15%</td><td>60 mL</td><td>5.4 L/min at 90 bpm</td></tr></table>
+<p>The dilated ventricle keeps a near-normal CO by dilating (bigger EDV) and speeding up, at an EF of only 15%. A real echo report from the slides: LVEF 10%, LV internal diameter 7.1 cm, moderately reduced RV function, severe MR, mild-moderate TR.</p>
+<p>EF groups and who is in them: <b>HFpEF</b> patients are <span class="k">more often older, female and have more comorbidity</span>; <b>HFrEF</b> patients more often have CAD, and only HFrEF has class I evidence for ACEi, ARB, ARNI, β-blocker and MRA.</p>
 <table class="tbl"><tr><th>Further test</th><th>Use</th></tr>
 <tr><td>Nuclear perfusion scan; cardiac MRI; coronary angiography</td><td>Look for CAD; MRI also measures <b>scar burden</b> and gives more precise ventricular function</td></tr>
 <tr><td>Pulmonary artery (Swan-Ganz) catheter</td><td>Invasive haemodynamics: RA, RV, PA and wedge (PCWP) pressures; e.g. large v waves in severe MR</td></tr>
 <tr><td>Endomyocardial biopsy</td><td>Diagnose cardiomyopathic processes (e.g. myocarditis, infiltrative disease)</td></tr></table>
 <p>Structural causes to look for: ischemic CM (post-MI remodeling), dilated CM (familial, idiopathic), endocrine/metabolic (obesity, diabetes, thyrotoxicosis), toxic (alcohol, cocaine, chemotherapy), tachycardia, myocarditis (post-infectious, HIV), non-infectious inflammation (peripartum, hypersensitivity, connective tissue disease), <b>stress cardiomyopathy</b>, iron overload, amyloidosis, sarcoidosis.</p>
-<p>Summary slide: HF is a syndrome diagnosed from history, exam and many tests; EF guides therapy; <span class="k">recognising congestion and perfusion is the key to the clinical diagnosis</span>.</p>
+<p>Summary slide: HF is a syndrome diagnosed from history, exam and many tests; EF guides therapy; recognising congestion and perfusion is the key to the clinical diagnosis.</p>
 `}],
 rr:["Left HF: forward (fatigue, low BP, poor exercise tolerance) + backward into lungs (dyspnea, orthopnea, PND).","Right HF: venous congestion (high JVP, hepatic congestion, anorexia, edema).","Typical symptoms: breathlessness, orthopnea, PND, fatigue, ankle swelling. Specific signs: raised JVP, hepatojugular reflux, S3, displaced apex, murmur.","Bad prognosis on history: cachexia, AF/VT/ICD shocks, frequent admissions, stopping HF meds.","Congestion: orthopnea, JVP, edema, ascites, hepatomegaly, HJR. Low perfusion: narrow pulse pressure, cool limbs, oliguria, confusion, worsening renal function.","Profiles: warm-dry, warm-wet, cold-dry, cold-wet; cold-wet has the worst prognosis.","NT-proBNP >125 or BNP >50 pg/mL → echo; below → look for another cause.","Normal ECG in an acute presentation: HF <2% likely. CXR cardiomegaly: a/b >0.5; LV dysfunction can exist without it.","EF = (EDV − ESV)/EDV; dilated LV 400/340 mL gives EF 15% but CO 5.4 L/min at HR 90.","MRI: scar burden; Swan-Ganz: haemodynamics; endomyocardial biopsy: cardiomyopathic processes."],
 cards:[["Left HF: symptoms from reduced forward flow?","Fatigue, reduced exercise tolerance, lightheadedness, low BP."],["Left HF: symptoms from blood backing up into the lungs?","Shortness of breath, orthopnea, PND."],["Signs of right-sided venous congestion?","High JVP, hepatic congestion, anorexia, peripheral edema (ascites)."],["Which finding points to right rather than left HF: PND, orthopnea, crackles or liver congestion/ascites?","Liver congestion/ascites."],["Four end results of neurohormonal activation in systolic HF?","Exercise intolerance, edema/congestion, sudden death, pump failure."],["Name the more specific signs of HF.","Raised JVP, hepatojugular reflux, third heart sound, laterally displaced apex, murmur."],["Two history items linked to a bad 1-year prognosis?","Recent or frequent HF hospitalisations; discontinuation of HF medications."],["What does cardiac cachexia indicate?","A poor prognosis."],["Weight gain threshold listed as an HF symptom?","More than 2 kg per week."],["List four signs of low perfusion.","Narrow pulse pressure, cool extremities, oliguria, confusion/sleepiness (also low Na, worsening renal function, hypotension on ACEi)."],["Is a slow heart rate a sign of poor perfusion?","No; narrow pulse pressure and worsening renal function are."],["Which perfusion/congestion profile has the worst prognosis?","Cold and wet."],["Cold extremities and pulmonary congestion: which profile?","Cold-wet (profile C)."],["Management of a warm-wet patient?","Diuretics and vasodilators (ultrafiltration if diuretic resistant)."],["Management of a cold-dry patient?","Consider a fluid challenge, then inotropes if still hypoperfused."],["Cold-wet with SBP <90: management?","Inotrope (vasopressor if refractory), diuretics, mechanical support if drug refractory."],["Natriuretic peptide cut-offs that send a patient to echo?","NT-proBNP >125 pg/mL or BNP >50 pg/mL."],["What does a low BNP mean in suspected HF?","HF is unlikely; look for another cause of symptoms."],["Likelihood of HF in an acute presentation with a normal ECG?","Less than 2%."],["Two ECG findings relevant to HF?","Q waves (old infarction) and LV hypertrophy."],["Chest X-ray definition of cardiomegaly?","Cardiothoracic ratio (a/b) greater than 0.5."],["Can significant LV systolic dysfunction exist without cardiomegaly on CXR?","Yes."],["Single most useful test to confirm HF and measure EF?","Echocardiogram."],["Calculate EF for EDV 180 mL and ESV 80 mL.","(180 − 80)/180 = 56%."],["EDV 400 mL, ESV 340 mL, HR 90: EF and CO?","EF 15%; SV 60 mL; CO 5.4 L/min."],["How does a dilated failing LV keep CO near normal?","A larger end-diastolic volume and a faster heart rate."],["What does cardiac MRI add in HF?","Scar burden and more precise ventricular function."],["What does a pulmonary artery catheter measure?","RA, RV, PA and pulmonary capillary wedge pressures (haemodynamics)."],["Which EF group is more often older and female?","HFpEF."]]}
@@ -237,20 +237,20 @@ cards:[["Left HF: symptoms from reduced forward flow?","Fatigue, reduced exercis
 big:"HFrEF treatment is built in layers: diuretics for congestion, then ACE inhibitor (or ARB), β-blocker and MRA started low and doubled to target while you watch potassium, creatinine, BP and HR, then ARNI, ivabradine and SGLT2 inhibitors for those still symptomatic, and an ICD or CRT if the EF stays ≤35%.",
 los:["Define heart failure, ejection fraction terms, NYHA class and stages of HF","Describe the burden and prognosis of heart failure in Canada","Outline the general treatment strategies for HF and the role of diuretics","Use ACE inhibitors, β-blockers, aldosterone antagonists and ARBs: indications, contraindications, doses, monitoring and problem solving","Explain the newer therapies: ARNI, ivabradine and SGLT2 inhibitors","Describe device therapy (ICD, CRT), the treatment algorithm for HFrEF and an integrated model of care"],
 secs:[
-{t:"EF, prognosis and the goals of treatment", lo:[1,2,3], y:"M", h:`
+{t:"EF, prognosis and the goals of treatment", lo:[1,2,3], y:"L", h:`
 <p class="small">This lecture has no objectives slide; the objectives above are written from its section headings.</p>
 <p class="why">The goals and the EF terms frame every drug decision that follows, and the prognosis explains why the drugs matter.</p>
 <ul><li>HF does <b>not require an EF measurement</b> to diagnose. <b>EF = (EDV − ESV)/EDV</b>, the proportion of blood pumped out per beat; it depends on preload, afterload and contractility, so it is not a pure measure of cardiac function.</li>
-<li>Terms: HFpEF ≥50%, HFmrEF 41-49%, HFrEF ≤40%, and <span class="k">HF with recovered EF: previous HFrEF now &gt;50%</span>.</li>
+<li>Terms: HFpEF ≥50%, HFmrEF 41-49%, HFrEF ≤40%, and HF with recovered EF: previous HFrEF now &gt;50%.</li>
 <li>Stages (this lecture's wording): A high risk; B asymptomatic LV hypertrophy or dysfunction; C LV dysfunction with current or past symptoms; D severe, end-stage HF.</li>
 <li>Prevalence keeps rising (better diagnosis, ageing, better survival from other conditions): about 500,000 Canadians with HF, <b>50,000 new each year</b>, 1.4 million hospital days a year.</li>
-<li>HF is <span class="k">"more malignant than cancer"</span>: 5-year survival is worse than breast, bowel or prostate cancer, and survival in Ontario is similarly poor for HFpEF and HFrEF.</li></ul>
-<div class="box"><b>General strategy:</b> improve quantity and quality of life; reduce symptoms and hospitalisation; coordinated, patient-centred, evidence-based care; <span class="k">seek reversible causes in every patient</span>; plan around comorbidities, systolic dysfunction and presenting symptoms; involve other health professionals; vaccinate.</div>
+<li>HF is "more malignant than cancer": 5-year survival is worse than breast, bowel or prostate cancer, and survival in Ontario is similarly poor for HFpEF and HFrEF.</li></ul>
+<div class="box"><b>General strategy:</b> improve quantity and quality of life; reduce symptoms and hospitalisation; coordinated, patient-centred, evidence-based care; seek reversible causes in every patient; plan around comorbidities, systolic dysfunction and presenting symptoms; involve other health professionals; vaccinate.</div>
 <p class="small">The prevalence slide (2006 data) says 500,000 Canadians; the other lectures say more than 600,000. The drugs, in order of arrival: digoxin and mercurial diuretics, loop diuretics, ACEi, spironolactone, β-blockers, ARBs, eplerenone.</p>
 `},
-{t:"Diuretics", lo:[3], y:"H", h:`
+{t:"Diuretics", lo:[3], y:"M", h:`
 <p class="why">Diuretics relieve congestion fast but do not change prognosis, and their side effects are classic exam material.</p>
-<ul><li><span class="k">Important in acute congestion</span>; a "necessary evil" in chronic HF because they <b>increase neurohormonal activation</b>.</li>
+<ul><li>Important in acute congestion; a "necessary evil" in chronic HF because they <b>increase neurohormonal activation</b>.</li>
 <li>Can cause <span class="k">hyponatremia and hypokalemia</span>.</li>
 <li>Use the <b>lowest dose for stable symptoms and weight</b>; <span class="k">loop diuretics are best for symptomatic HF</span>; combinations may be needed.</li></ul>
 <table class="tbl"><tr><th>Site (nephron)</th><th>Drug</th><th>Action</th></tr>
@@ -270,26 +270,26 @@ secs:[
 <tr><td>Cautions (specialist advice)</td><td>K+ &gt;5.0 mmol/L; creatinine &gt;221 µmol/L; symptomatic or severe hypotension (SBP &lt;90)</td></tr>
 <tr><td>Interactions</td><td>K+ supplements or K+-sparing diuretics, aldosterone antagonists, ARB, NSAIDs, "low salt" substitutes high in K+</td></tr>
 <tr><td>Doses (start → target)</td><td>Ramipril 2.5 mg od → 5 mg bid or 10 mg od; enalapril 2.5 mg bid → 10-20 mg bid; lisinopril 2.5-5 mg od → 20-35 mg od; captopril 6.25 mg tid → 50 mg tid; trandolapril 0.5 → 4 mg od</td></tr></table>
-<ul><li><b>How:</b> start low, <b>double the dose no sooner than every 2 weeks</b>, aim for target or highest tolerated (<span class="k">some ACEi is better than none</span>); check bloods 2 weeks after each dose change; mostly started in the community.</li>
+<ul><li><b>How:</b> start low, <b>double the dose no sooner than every 2 weeks</b>, aim for target or highest tolerated (some ACEi is better than none); check bloods 2 weeks after each dose change; mostly started in the community.</li>
 <li><b>Tell patients:</b> benefits; symptoms improve over weeks to months; report adverse effects; avoid over-the-counter NSAIDs and K+ salt substitutes.</li></ul>
 <table class="tbl"><tr><th>Problem</th><th>What to do</th></tr>
 <tr><td>Asymptomatic low BP</td><td>Usually no change</td></tr>
 <tr><td>Symptomatic low BP</td><td>Reassess nitrates, CCBs, other vasodilators; if not congested, lower the diuretic</td></tr>
 <tr><td>Cough</td><td>Common and often from comorbidity or worsening HF; rarely needs stopping; <span class="k">if troublesome and ACEi related, switch to an ARB</span></td></tr>
-<tr><td>Worsening renal function</td><td><span class="k">Creatinine rise up to 50% above baseline or to 266 µmol/L (whichever is smaller) and K+ up to 5.5 mmol/L are acceptable</span>. More: stop nephrotoxins (NSAIDs) and K+ supplements, lower diuretic; if it persists, halve the ACEi and recheck in 1-2 weeks</td></tr></table>
+<tr><td>Worsening renal function</td><td>Creatinine rise up to 50% above baseline or to 266 µmol/L (whichever is smaller) and K+ up to 5.5 mmol/L are acceptable. More: stop nephrotoxins (NSAIDs) and K+ supplements, lower diuretic; if it persists, halve the ACEi and recheck in 1-2 weeks</td></tr></table>
 `},
-{t:"Beta-blockers", lo:[4], y:"H", h:`
+{t:"Beta-blockers", lo:[4], y:"M", h:`
 <p class="why">β-blockers save lives in HFrEF but can make a patient feel worse first, so the starting rules and problem solving are high yield.</p>
 <p>Sympathetic activation drives HF progression: cardiac β1 and β2 stimulation causes <b>myocyte hypertrophy and death, ventricular dilation, ischemia and arrhythmias</b>, and α1 stimulation of kidneys and vessels causes vasoconstriction and sodium retention. In MERIT-HF, metoprolol CR/XL cut mortality by <b>34%</b>.</p>
 <table class="tbl"><tr><th></th><th>β-blocker</th></tr>
 <tr><td>Indications</td><td>Potentially all <b>stable</b> mild to moderate HF; <span class="k">1st line with an ACEi in NYHA II-III</span>; refer NYHA IV to a specialist</td></tr>
 <tr><td>Contraindication</td><td><span class="k">Asthma</span></td></tr>
-<tr><td>Cautions</td><td>NYHA IV; current or recent HF exacerbation; <span class="k">heart block or HR &lt;60</span>; persistent severe congestion; SBP &lt;90</td></tr>
+<tr><td>Cautions</td><td>NYHA IV; current or recent HF exacerbation; heart block or HR &lt;60; persistent severe congestion; SBP &lt;90</td></tr>
 <tr><td>Interactions</td><td>Verapamil/diltiazem; digoxin, amiodarone</td></tr>
 <tr><td>Doses (start → target)</td><td><b>Bisoprolol 1.25 → 10 mg od</b>; carvedilol 3.125 mg bid → 25-50 mg bid; metoprolol CR/XL 12.5-25 → 200 mg od</td></tr></table>
-<ul><li><b>Where:</b> in the community in stable patients; <span class="k">not in unstable patients admitted with worsening HF</span>.</li>
+<ul><li><b>Where:</b> in the community in stable patients; not in unstable patients admitted with worsening HF.</li>
 <li><b>How:</b> start low, <b>double every 2-4 weeks</b>; some β-blocker is better than none; monitor BP, HR and clinical status.</li>
-<li><b>Tell patients:</b> improvement may take <span class="k">3-6 months, with some early deterioration</span>; don't stop without advice; <b>weigh daily</b> and increase the diuretic if weight rises 1.5-2.0 kg over &gt;2 days.</li></ul>
+<li><b>Tell patients:</b> improvement may take 3-6 months, with some early deterioration; don't stop without advice; <b>weigh daily</b> and increase the diuretic if weight rises 1.5-2.0 kg over &gt;2 days.</li></ul>
 <table class="tbl"><tr><th>Problem</th><th>What to do</th></tr>
 <tr><td>More congestion</td><td>Increase diuretic and/or halve the β-blocker</td></tr>
 <tr><td>Marked fatigue or bradycardia</td><td>Halve the β-blocker; review in 1-2 weeks; serious deterioration → halve or stop, specialist</td></tr>
@@ -307,7 +307,7 @@ secs:[
 <tr><td>Doses (start → target)</td><td>Spironolactone 25 mg od or alternate days → 25-50 mg od; eplerenone 25 → 50 mg od</td></tr></table>
 <ul><li><b>Monitor bloods</b> at 1, 4, 8 and 12 weeks; 6, 9 and 12 months; then every 6 months.</li>
 <li><span class="k">K+ &gt;5.5 or Cr &gt;221 → reduce to 25 mg alternate days; K+ ≥6.0 or Cr &gt;310 → stop immediately</span>, specialist.</li>
-<li><b>Tell patients:</b> improvement in weeks to months; avoid NSAIDs and salt substitutes; <span class="k">stop the drug and call if diarrhea or vomiting</span> (dehydration raises K+ and Cr).</li>
+<li><b>Tell patients:</b> improvement in weeks to months; avoid NSAIDs and salt substitutes; stop the drug and call if diarrhea or vomiting (dehydration raises K+ and Cr).</li>
 <li>Main concern is <b>hyperkalemia (K+ ≥6.0)</b>, and the risk is greater when spironolactone is combined with an ACEi <i>and</i> an ARB. Men may get <span class="k">breast discomfort or gynaecomastia</span> with spironolactone.</li></ul>
 `},
 {t:"ARBs", lo:[4], y:"M", h:`
@@ -333,7 +333,7 @@ secs:[
 <p class="why">The algorithm ties every drug and device together, and "who gets an ICD or CRT" (LVEF ≤35%) is a stock question.</p>
 <ul><li><b>ICD</b> (implantable cardioverter-defibrillator) for "at-risk" systolic HF: in SCD-HeFT (LVEF ≤35%), primary-prevention ICD lowered all-cause mortality compared with amiodarone or placebo; it <span class="k">prevents sudden death from ventricular arrhythmia</span>.</li>
 <li><b>LBBB / intraventricular conduction delay</b> occurs in 15% of the general HF population and &gt;30% of moderate-severe HF, and predicts worse outcomes. Asynchronous LV activation causes abnormal septal motion, reduced dP/dt, pulse pressure, EF and CO, shorter diastolic filling and longer MR.</li>
-<li><b>CRT</b> (cardiac resynchronisation) adds an LV lead placed in a mid-lateral coronary vein so both ventricles are paced together. In RAFT, <span class="k">ICD-CRT reduced death or HF admission compared with ICD alone</span> in NYHA II and III.</li></ul>
+<li><b>CRT</b> (cardiac resynchronisation) adds an LV lead placed in a mid-lateral coronary vein so both ventricles are paced together. In RAFT, ICD-CRT reduced death or HF admission compared with ICD alone in NYHA II and III.</li></ul>
 <ol class="steps"><li><b>LVEF ≤40% with symptoms</b> → triple therapy: <span class="k">ACEi (or ARB if intolerant), β-blocker, MRA</span>, titrated to target or maximum tolerated dose.</li>
 <li>Reassess symptoms. NYHA I: continue. NYHA II-IV in sinus rhythm with HR ≥70: <b>add ivabradine</b> and switch ACEi/ARB to <b>ARNI</b> for eligible patients. NYHA II-IV with HR &lt;70, AF or a pacemaker: switch to ARNI.</li>
 <li>Reassess symptoms and LVEF. NYHA I or LVEF &gt;35%: continue, reassess every 1-3 years. <span class="k">NYHA I-III with LVEF ≤35%: refer for ICD/CRT</span>. NYHA IV: consider hydralazine/nitrates, advanced HF therapy (mechanical support, transplant) and palliative care.</li></ol>
@@ -347,10 +347,10 @@ cards:[["Define HF with recovered EF.","Previous HFrEF that has recovered to an 
 big:"A patient approaching stage D tells you (I NEED HELP); at that point standard drugs may stop helping, and the options become inotropes, a ventricular assist device or a transplant as a bridge or destination, with palliative care brought in earlier than it usually is.",
 los:["Review definitions of advanced heart failure","Identify when a patient is approaching end-stage heart failure","Discuss therapies for advanced heart failure including mechanical circulatory support and transplant","Outline the importance of palliative care in end-stage heart failure"],
 secs:[
-{t:"What advanced heart failure is", lo:[1], y:"M", h:`
+{t:"What advanced heart failure is", lo:[1], y:"L", h:`
 <p class="why">Recognising stage D matters because the options (and the conversation with the patient) change completely.</p>
-<ul><li>The lecturer's definition: <b>the inability of the heart to provide adequate flow to the organs</b>. It cannot deal with what it is supplied, so you get <b>congestion</b> and <b>poor perfusion</b> (the warm/cold, wet/dry profiles from the Clinical Presentation lecture). The <span class="k">"cold" patient</span> (low perfusion at rest) marks advanced disease.</li>
-<li><b>ACC/AHA stage D</b>: advanced disease needing hospital-based support, including heart transplant or palliative care. Stage D is <span class="k">1-5% of the HF population</span> at any time; its treatment staircase adds inotropes, then VAD or transplantation, then hospice.</li></ul>
+<ul><li>The lecturer's definition: <b>the inability of the heart to provide adequate flow to the organs</b>. It cannot deal with what it is supplied, so you get <b>congestion</b> and <b>poor perfusion</b> (the warm/cold, wet/dry profiles from the Clinical Presentation lecture). The "cold" patient (low perfusion at rest) marks advanced disease.</li>
+<li><b>ACC/AHA stage D</b>: advanced disease needing hospital-based support, including heart transplant or palliative care. Stage D is 1-5% of the HF population at any time; its treatment staircase adds inotropes, then VAD or transplantation, then hospice.</li></ul>
 <p><b>Why it matters to recognise stage D:</b> it acknowledges your limits with a complex condition; it lets the patient be considered for specialised therapies concentrated in a few centres; and it informs the patient about the seriousness and prognosis.</p>
 `},
 {t:"Recognising the approach to end stage: I NEED HELP", lo:[2], y:"H", h:`
@@ -366,7 +366,7 @@ secs:[
 <tr><td><b>E</b></td><td>Edema / escalating diuretics</td><td>Persistent edema or frequent diuretic changes</td></tr>
 <tr><td><b>L</b></td><td>Low blood pressure</td><td>Consistently SBP &lt;90 mmHg</td></tr>
 <tr><td><b>P</b></td><td>Prognostic medications</td><td><span class="k">Need to reduce, or inability to up-titrate, GDMT</span></td></tr></table>
-<p>Once identified, refer to a centre offering advanced care (VAD, transplant). <span class="k">Being referred or seen at a transplant centre does not mean being "listed"</span>; very few advanced HF patients are eventually listed.</p>
+<p>Once identified, refer to a centre offering advanced care (VAD, transplant). Being referred or seen at a transplant centre does not mean being "listed"; very few advanced HF patients are eventually listed.</p>
 `},
 {t:"Inotropes when standard therapy fails", lo:[2,3], y:"M", h:`
 <p class="why">Inotropes feel like the obvious fix for a weak heart, but they don't prolong life; knowing their role avoids a common trap.</p>
@@ -382,7 +382,7 @@ secs:[
 <li><b>After transplant:</b> intensive rehabilitation (patients are frail); <span class="k">immunosuppression, most often tacrolimus + mycophenolate + prednisone</span>; prophylaxis against opportunistic infection (pneumocystis, CMV); <b>routine endomyocardial biopsies to look for rejection</b>.</li></ul>
 <table class="tbl"><tr><th>Deaths after transplant</th><th>Causes</th></tr>
 <tr><td>Early</td><td>Infection, rejection, vasoplegia, cerebrovascular events</td></tr>
-<tr><td>Late</td><td><span class="k">Cardiac allograft vasculopathy</span>, malignancy, infection/rejection</td></tr></table>
+<tr><td>Late</td><td>Cardiac allograft vasculopathy, malignancy, infection/rejection</td></tr></table>
 <p>Registry survival curves show median survival of about 8.4 years for 1982-1991 transplants and 10.7 years for 1992-2001, improving with each era; US transplant numbers have risen to over 3,000 a year.</p>
 `},
 {t:"Ventricular assist devices", lo:[3], y:"H", h:`
@@ -391,7 +391,7 @@ secs:[
 <div class="cmp"><div><h5>Axial flow</h5><ul><li>Blood travels in the same direction as the rotor</li><li>Blood contacts static parts (stators)</li><li>Less sensitive to afterload</li><li>May offload the ventricle better</li></ul></div><div><h5>Centrifugal flow</h5><ul><li>Blood enters perpendicular to the rotor</li><li>Rotor can float without contact (magnetic levitation)</li><li>More sensitive to afterload</li><li>Physiological changes affect offloading</li></ul></div></div>
 <p>A VAD needs four things to work: a well-positioned, unimpeded pump (inflow cannula, rotor, outflow cannula); an intact <b>driveline</b> (power and information); a functioning <b>controller</b>; and a <b>power supply</b> (battery or mains).</p>
 <ul><li><b>Indications</b> (same logic as inotropes): <span class="k">bridge to another therapy or decision, or destination therapy</span>. A patient with a contraindication to transplant may still be a VAD candidate.</li>
-<li><b>Complications</b> (most to least common): <span class="k">driveline infection</span>, GI bleeding, stroke/intracranial hemorrhage, device thrombosis, pump malfunction.</li></ul>
+<li><b>Complications</b> (most to least common): <span class="k">driveline infection</span>, GI bleeding, <span class="k">stroke/intracranial hemorrhage</span>, device thrombosis, pump malfunction.</li></ul>
 `},
 {t:"Palliative care in heart failure", lo:[4], y:"M", h:`
 <p class="why">Every advanced HF patient needs this conversation, and the reason it comes late is the testable point.</p>

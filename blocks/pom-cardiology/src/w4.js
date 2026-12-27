@@ -1,38 +1,38 @@
 // Week 4 · Ischemia, vessels and congenital heart disease (first half: groups 1 and 2)
 BK.weeks.push({n:4, title:"Ischemia, vessels and congenital heart disease", blurb:"How atherosclerosis narrows and ruptures arteries to cause ischemic heart disease, how an MI is diagnosed, treated and complicated, then congenital and pediatric heart disease, cardiac surgery and rehab, and peripheral vascular disease and aneurysms.", groups:[
 {name:"1 · Atherosclerosis and ischemia", lectures:[
-{id:"c4-vascpath", title:"Pathology of Vascular Disease", who:"Dr. Tweedie", y:3, mins:45,
+{id:"c4-vascpath", title:"Pathology of Vascular Disease", who:"Dr. Tweedie", y:2, mins:45,
 big:"Atherosclerosis is a slow, inflammatory response to endothelial injury in large and medium arteries that builds a fibrofatty plaque over decades and shows up in whichever organ the narrowed artery feeds; when the aortic wall itself weakens or tears you get aneurysms and dissections.",
 los:["Describe the morphology of atherosclerosis","Describe the pathogenesis of atherosclerosis","List the risk factors for atherosclerosis","Describe the clinical manifestations of atherosclerosis (focus on organs other than the heart)","Classify aneurysms","Describe their pathogenesis","Describe their complications","Describe the process of arterial dissection","List complications of aortic dissection"],
 secs:[
-{t:"The atherosclerotic plaque", lo:[1], y:"H", h:`
+{t:"The atherosclerotic plaque", lo:[1], y:"M", h:`
 <p class="why">Every ischemic syndrome this week (angina, MI, stroke, claudication) starts with this lesion, so you need to picture what it is made of and where it sits.</p>
 <p>Atherosclerosis is a <span class="k">disease of large and medium-sized arteries</span>, and it is <b>systemic</b>: one process with different end-organ syndromes. It lives in the <b>intima</b>, the layer just under the endothelium (the artery wall is intima, media, adventitia, separated by the internal and external elastic laminae).</p>
 <table class="tbl"><tr><th>Stage (over decades)</th><th>What happens</th></tr>
 <tr><td>Foam cells → fatty streak</td><td>Lipid-filled macrophages in the intima; the fatty streak is the earliest visible lesion (flat yellow streaks in the aorta)</td></tr>
 <tr><td>Intermediate lesion → atheroma</td><td>Growth <b>mainly by lipid accumulation</b> (decades 1-3)</td></tr>
 <tr><td>Fibrous plaque</td><td>Growth by <b>smooth muscle and collagen</b> (decade 4); a raised plaque</td></tr>
-<tr><td>Complicated lesion</td><td><span class="k">Rupture, thrombosis, hematoma</span> (decade 5 on)</td></tr></table>
-<div class="cmp"><div><h5>Fibrous cap</h5><ul><li>Smooth muscle cells, macrophages, foam cells, lymphocytes</li><li>Collagen, elastin, proteoglycans, new vessels</li></ul></div><div><h5>Necrotic centre</h5><ul><li>Cell debris, <b>cholesterol crystals</b>, foam cells, calcium</li><li>On histology: <span class="k">foamy macrophages and cholesterol clefts</span></li></ul></div></div>
+<tr><td>Complicated lesion</td><td>Rupture, thrombosis, hematoma (decade 5 on)</td></tr></table>
+<div class="cmp"><div><h5>Fibrous cap</h5><ul><li>Smooth muscle cells, macrophages, foam cells, lymphocytes</li><li>Collagen, elastin, proteoglycans, new vessels</li></ul></div><div><h5>Necrotic centre</h5><ul><li>Cell debris, <b>cholesterol crystals</b>, foam cells, calcium</li><li>On histology: foamy macrophages and cholesterol clefts</li></ul></div></div>
 <p>Serial cross-sections show the lumen shrinking from normal to a pinhole as the plaque grows: <b>progressive stenosis</b>.</p>
 `},
-{t:"Pathogenesis: response to injury", lo:[2], y:"H", h:`
+{t:"Pathogenesis: response to injury", lo:[2], y:"M", h:`
 <p class="why">The response-to-injury model explains why every risk factor works the same way: each one injures the endothelium.</p>
 <p>Atherogenesis is <span class="k">started by endothelial injury and driven by an exaggerated repair process (inflammation)</span>. The players: platelets, macrophages, endothelium, smooth muscle cells, extracellular matrix, lipids, growth factors and cytokines.</p>
 <ol class="steps"><li><b>Chronic endothelial "injury":</b> hyperlipidemia, hypertension, smoking, homocysteine, hemodynamic factors, toxins, viruses, immune reactions.</li>
 <li><b>Endothelial dysfunction:</b> more permeability and leukocyte adhesion; <b>monocytes</b> adhere and migrate into the intima. LDL enters and is oxidised.</li>
 <li><b>Smooth muscle cells migrate from the media to the intima</b>; macrophages activate. This is the fatty streak stage.</li>
-<li><span class="k">Macrophages and smooth muscle cells engulf lipid</span> and become foam cells.</li>
+<li>Macrophages and smooth muscle cells engulf lipid and become foam cells.</li>
 <li><b>Smooth muscle proliferation, collagen and other matrix deposition</b>, extracellular lipid: the fibrofatty atheroma.</li></ol>
 <div class="box">Foam cells come from <b>monocytes/macrophages</b> (and smooth muscle cells that take up lipid); the smooth muscle cells' main structural job is to <span class="k">lay down collagen and matrix that build the plaque</span>.</div>
 <p>Summary slide: plaque growth is a <b>slow, dynamic process with superimposed acute events</b>; risk factors accelerate it; pathogenesis is multifactorial and varies between people.</p>
 `},
-{t:"Risk factors", lo:[3], y:"H", h:`
+{t:"Risk factors", lo:[3], y:"M", h:`
 <p class="why">Risk factor lists are a favourite matching question, and the "multiplied, not added" rule explains why we treat every factor in a patient who has several.</p>
 <table class="tbl"><tr><th>Major, non-modifiable</th><th>Major, modifiable</th><th>Others</th></tr>
 <tr><td>Increasing age<br><span class="k">Male sex</span><br>Family history</td><td><span class="k">Hyperlipidemia<br>Hypertension<br>Diabetes mellitus<br>Smoking</span></td><td>Obesity, physical inactivity, stress/type A personality, post-menopausal estrogen deficiency, alcohol, C-reactive protein</td></tr></table>
 <ul><li>Male sex is the risk factor, not female sex: before menopause estrogen is protective, which is why <b>post-menopausal estrogen deficiency</b> is on the list.</li>
-<li><span class="k">When several factors combine, risk is multiplied, not added.</span> The slide's chart: estimated 10-year ischemic heart disease risk for a man is 8.7% with systolic BP 120, cholesterol 220 and HDL 50, and climbs step by step to 57.5% once systolic BP 160, cholesterol 260, HDL 35, diabetes and smoking are all added.</li>
+<li>When several factors combine, risk is multiplied, not added. The slide's chart: estimated 10-year ischemic heart disease risk for a man is 8.7% with systolic BP 120, cholesterol 220 and HDL 50, and climbs step by step to 57.5% once systolic BP 160, cholesterol 260, HDL 35, diabetes and smoking are all added.</li>
 <li>Ways to classify a factor: major or minor, modifiable or not, causation vs association, direct vs indirect.</li></ul>
 `},
 {t:"Clinical manifestations in other organs", lo:[4], y:"M", h:`
@@ -65,11 +65,11 @@ secs:[
 <tr><td><b>Mycotic</b> (infected wall)</td><td>Aorta; the wall is full of inflammatory cells</td></tr></table>
 <p>A dissection with re-entry can also form a "dissecting aneurysm".</p>
 `},
-{t:"Complications of aneurysms", lo:[7], y:"M", h:`
+{t:"Complications of aneurysms", lo:[7], y:"L", h:`
 <p class="why">Rupture is what kills; the other complications explain odd presentations like GI bleeding or a cold leg.</p>
-<p><b>AAA complications:</b> <span class="k">RUPTURE</span> (into the retroperitoneum or freely into the peritoneal cavity), fistulization (for example a rare aorto-esophageal fistula), embolization (of the chronic thrombus), infection, and end-organ ischemia.</p>
+<p><b>AAA complications:</b> RUPTURE (into the retroperitoneum or freely into the peritoneal cavity), fistulization (for example a rare aorto-esophageal fistula), embolization (of the chronic thrombus), infection, and end-organ ischemia.</p>
 <p><b>Repair:</b> conventional open graft repair or <b>endovascular stenting</b>.</p>
-<p><b>Berry aneurysm rupture</b> causes a fatal <span class="k">basal subarachnoid hemorrhage</span>.</p>
+<p><b>Berry aneurysm rupture</b> causes a fatal basal subarachnoid hemorrhage.</p>
 `},
 {t:"Arterial and aortic dissection", lo:[8,9], y:"H", h:`
 <p class="why">Dissection is the chest pain you must not give thrombolytics or ASA to; knowing its causes and branch complications lets you spot it.</p>
@@ -81,7 +81,7 @@ secs:[
 <tr><td><b>Type B</b></td><td>Descending aorta only (starts beyond the arch vessels)</td></tr></table>
 <p><b>Causes:</b> <span class="k">hypertension</span>, <b>Marfan syndrome</b>, bicuspid/unicuspid aortic valve, trauma (dissection or complete laceration), inflammation (giant cell arteritis, Takayasu disease).</p>
 <div class="box"><b>Marfan syndrome:</b> autosomal dominant <span class="k">fibrillin defect</span> (fibrillin is the scaffold for elastin). Tall, long limbs and fingers, pectus excavatum, joint laxity, lens subluxation; mitral valve prolapse; aortic root dilatation, aortic incompetence and dissection.</div>
-<p><b>Complications:</b> <span class="k">rupture</span> (into the pericardium: <b>hemopericardium and fatal tamponade</b>), extension into branches (<b>carotid → stroke</b>, <b>coronary → MI</b>), and chronic dissection with a persisting true and false lumen.</p>
+<p><b>Complications:</b> rupture (into the pericardium: <b>hemopericardium and fatal tamponade</b>), extension into branches (<b>carotid → stroke</b>, <b>coronary → MI</b>), and chronic dissection with a persisting true and false lumen.</p>
 <p class="small">The slides show graft repair for Type A only; the management of Type B is not covered in this lecture.</p>
 `}],
 rr:["Atherosclerosis: large and medium arteries, intimal disease, systemic with organ-specific syndromes.","Stages: foam cells → fatty streak → atheroma (lipid) → fibrous plaque (smooth muscle, collagen) → complicated lesion (rupture, thrombosis, hematoma).","Fibrofatty plaque = fibrous cap over a necrotic centre; histology shows foamy macrophages and cholesterol clefts.","Response to injury: endothelial injury → dysfunction, monocyte entry → smooth muscle migration → lipid engulfed (foam cells) → smooth muscle proliferation, collagen.","Major non-modifiable: age, male sex, family history. Major modifiable: hyperlipidemia, hypertension, diabetes, smoking.","Combined risk factors multiply risk (men's 10-year IHD risk 8.7% → 57.5% on the slide's chart as factors are added).","Infarction = ischemic necrosis; organ pairs: angina/MI, TIA/stroke, claudication/gangrene, ischemic gut, cholesterol emboli to kidney, AAA.","True aneurysm = all wall layers; false = contained leak. AAA is fusiform and the common one; berry aneurysms at circle of Willis branch points.","AAA complications: rupture, fistula, embolization, infection, end-organ ischemia; berry rupture → subarachnoid hemorrhage.","Dissection: intimal tear → false lumen; Type A involves ascending aorta; causes HTN, Marfan (fibrillin), bicuspid valve, trauma, arteritis; complications rupture/tamponade, stroke, MI."],
@@ -93,7 +93,7 @@ los:["Define ischemic heart disease (IHD)","Correlate features of coronary arter
 secs:[
 {t:"Ischemic heart disease and coronary anatomy", lo:[1,2,3], y:"H", h:`
 <p class="why">Matching a wall of the left ventricle to its artery is how you will read every infarct, on a slice of heart or on an ECG.</p>
-<p><b>Ischemic heart disease (IHD)</b> is heart disease from reduced coronary blood supply. Its four manifestations, <span class="k">angina, MI, chronic IHD (congestive heart failure) and sudden cardiac death</span>, share one underlying lesion: <b>coronary atherosclerosis</b>.</p>
+<p><b>Ischemic heart disease (IHD)</b> is heart disease from reduced coronary blood supply. Its four manifestations, angina, MI, chronic IHD (congestive heart failure) and sudden cardiac death, share one underlying lesion: <b>coronary atherosclerosis</b>.</p>
 <table class="tbl"><tr><th>Artery</th><th>Main branches on the slide</th><th>LV territory</th></tr>
 <tr><td><b>LAD</b> (from the left coronary artery)</td><td>Diagonals, septal perforators</td><td><span class="k">Anterior</span> wall (and septum)</td></tr>
 <tr><td><b>Circumflex</b> (from the left coronary artery)</td><td>Marginal branches</td><td><span class="k">Lateral</span> wall</td></tr>
@@ -110,7 +110,7 @@ secs:[
 <li>Investigation of angina: <b>treadmill stress testing</b> and <b>coronary angiography</b>. Pathology measures loss of cross-sectional area; angiography sees only the lumen, so the two can differ.</li></ul>
 <table class="tbl"><tr><th>Strategy</th><th>Points on the slides</th></tr>
 <tr><td>Prevention, pharmacotherapy</td><td>Prevention is the best strategy</td></tr>
-<tr><td>Angioplasty and stenting</td><td>Plaques are intentionally ruptured and expanded; stented vessels can <b>re-stenose</b>; <span class="k">drug-coated stents reduce inflammation and slow re-stenosis</span></td></tr>
+<tr><td>Angioplasty and stenting</td><td>Plaques are intentionally ruptured and expanded; stented vessels can <b>re-stenose</b>; drug-coated stents reduce inflammation and slow re-stenosis</td></tr>
 <tr><td>Coronary artery bypass grafting</td><td><b>Internal mammary artery</b> graft and <b>saphenous vein</b> graft from the aorta</td></tr></table>
 `},
 {t:"Coronary thrombosis and the vulnerable plaque", lo:[3,4], y:"H", h:`
@@ -142,7 +142,7 @@ secs:[
 <tr><td>III. Granulation tissue</td><td>New vessels; fibroblasts make collagen, proteoglycans, myofibroblasts</td><td>Dead muscle being replaced by fibrous tissue</td></tr>
 <tr><td>IV. Scar</td><td>Collagen remodelling, loss of blood vessels</td><td>Healed infarct: <b>collagen</b> (turquoise on connective tissue stain); a large healed transmural scar thins the wall</td></tr></table>
 `},
-{t:"Complications and sudden cardiac death", lo:[7], y:"H", h:`
+{t:"Complications and sudden cardiac death", lo:[7], y:"M", h:`
 <p class="why">The pathology of each complication is the basis for the clinical complications lecture; sudden cardiac death is the most common way IHD kills.</p>
 <table class="tbl"><tr><th>Complication</th><th>Pathology</th></tr>
 <tr><td>Arrhythmia</td><td>Injured or scarred conducting myocardium</td></tr>
@@ -151,7 +151,7 @@ secs:[
 <tr><td>Mural aneurysm</td><td>Chronic thinned scar bulges out</td></tr>
 <tr><td>Mural thrombus</td><td>Forms on the inside of the infarct scar; <b>embolic consequences</b></td></tr>
 <tr><td>Pericarditis</td><td>Inflamed pericardium over a transmural infarct</td></tr></table>
-<div class="box"><b>Sudden cardiac death:</b> common; death <span class="k">within 1 hour of symptoms</span>. Low incidence of MI and of coronary thrombosis, but a <span class="k">high incidence of severe coronary atherosclerosis</span>. Mechanism: <b>arrhythmia (ventricular tachycardia or fibrillation)</b>.</div>
+<div class="box"><b>Sudden cardiac death:</b> common; death <span class="k">within 1 hour of symptoms</span>. Low incidence of MI and of coronary thrombosis, but a high incidence of severe coronary atherosclerosis. Mechanism: <b>arrhythmia (ventricular tachycardia or fibrillation)</b>.</div>
 `}],
 rr:["IHD = reduced coronary supply; four faces (angina, MI, chronic IHD/CHF, sudden death), one lesion: coronary atherosclerosis.","LAD → anterior; circumflex → lateral; RCA → posterior/inferior; territories overlap via collaterals.","Epicardial arteries mean the subendocardium is farthest from supply and dies first.","Angina usually needs >70% narrowing; vessels enlarge first; disease is often proximal and multivessel.","Drug-coated stents slow re-stenosis; CABG uses internal mammary artery and saphenous vein grafts.","Fibrofatty (vulnerable) plaque ruptures and thromboses; mural thrombus → unstable angina/subendocardial MI; occlusive → transmural MI.","Irreversible injury after about 30 minutes; necrosis spreads subendocardium → transmural, so reperfuse fast.","Transmural = ST elevation, Q wave; subendocardial = ST depression, non-Q.","Healing: coagulation necrosis (enzymes leak) → neutrophils peak 2-3 days → macrophages → granulation tissue → collagen scar; no regeneration.","Sudden cardiac death: within 1 h, severe atherosclerosis but often no thrombus or MI; VT/VF."],
 cards:[["Four manifestations of ischemic heart disease?","Angina, myocardial infarction, chronic IHD (congestive heart failure) and sudden cardiac death."],["What single lesion underlies all four?","Coronary atherosclerosis."],["Which artery supplies the anterior LV wall?","The left anterior descending (LAD)."],["Which artery supplies the lateral LV wall?","The circumflex."],["Which artery supplies the posterior (inferior) LV wall?","The right coronary artery (in a right-dominant heart)."],["What defines coronary dominance?","Which artery gives off the posterior descending artery (RCA or circumflex)."],["Why does the subendocardium suffer first in ischemia?","The coronary arteries run on the epicardial surface, so the subendocardium is farthest from the supply."],["Why can a blocked artery sometimes cause little damage?","Overlapping territories through collateral vessels and anastomoses."],["How much narrowing do angina patients usually have?","More than 70%."],["What do vessels do first as plaque grows?","Expand to accommodate it (compensatory enlargement)."],["Why are coronary lesions often treatable?","Disease is often proximal, so vessels are reachable by catheter or surgery."],["Purpose of drug-coated stents?","To reduce inflammation and so slow re-stenosis."],["Two conduits shown for CABG?","Internal mammary artery and saphenous vein graft."],["Which plaque type is more prone to rupture and thrombosis?","Fibrofatty (vulnerable) plaque."],["What is the critical event that causes most MIs?","Coronary thrombosis on a ruptured plaque."],["Mural (non-occlusive) thrombus causes what?","Unstable angina, acute subendocardial MI or sudden death."],["Occlusive thrombus causes what?","Acute transmural MI or sudden death."],["After how long may ischemic myocardium be irreversibly damaged?","About 30 minutes."],["Where does necrosis start and how does it spread?","In the subendocardial zone, spreading outward to become transmural."],["ECG of a transmural vs subendocardial infarct?","Transmural: ST elevation, Q wave. Subendocardial: ST depression, non-Q wave."],["Why do cardiac enzymes rise in MI?","Coagulation necrosis makes cell membranes leaky."],["When is the neutrophil infiltrate maximal?","About 2-3 days after the infarct."],["Which cells remove dead muscle?","Macrophages."],["Four stages of infarct healing?","Ischemic injury, inflammation, granulation tissue, scar."],["Can heart muscle regenerate after MI?","No; it heals by fibrous scar."],["Which MI complication causes hemopericardium?","Free wall rupture of the infarct, leading to cardiac tamponade."],["Where does a mural thrombus form and why does it matter?","On the inside of the infarct scar; it can embolise."],["Define sudden cardiac death.","Death within 1 hour of symptoms."],["Typical coronary finding in sudden cardiac death?","Severe coronary atherosclerosis, often without acute thrombus or MI."],["Mechanism of death in most sudden cardiac death?","Arrhythmia: ventricular tachycardia or ventricular fibrillation."]]},
@@ -160,7 +160,7 @@ cards:[["Four manifestations of ischemic heart disease?","Angina, myocardial inf
 big:"Stable chest pain is usually risk-stratified with a non-invasive stress test chosen by whether the patient can exercise and whether the baseline ECG can be read, while an acute coronary syndrome or a high-risk non-invasive result goes straight to cardiac catheterization.",
 los:["Indications for testing for ischemic heart disease","Tests available for ischemic heart disease","Advantages and disadvantages of these tests","Contraindications and risks to each type of test","Case examples"],
 secs:[
-{t:"Why test, and the ischemic cascade", lo:[1,2], y:"M", h:`
+{t:"Why test, and the ischemic cascade", lo:[1,2], y:"H", h:`
 <p class="why">The cascade explains why some tests are more sensitive than others and why a stress test without chest pain can still show ischemia.</p>
 <p><b>Goals of testing</b> (CCS): diagnose or exclude coronary disease, improve symptoms and quality of life, improve prognosis, and <b>identify high-risk patients</b> who may benefit from invasive risk stratification and revascularisation.</p>
 <div class="cmp"><div><h5>Non-invasive</h5><ul><li>Exercise (ECG) stress test (EST, treadmill)</li><li>Stress echocardiogram</li><li>Myocardial perfusion scan (MIBI)</li><li>Cardiac CT</li></ul></div><div><h5>Invasive</h5><ul><li>Cardiac catheterization</li><li>Can treat (stents) and is needed before bypass surgery</li></ul></div></div>
@@ -169,44 +169,44 @@ secs:[
 <p><b>Pre-test probability</b> comes from age, sex and the three chest pain criteria (substernal discomfort of typical quality and duration; provoked by exertion or emotional stress; relieved promptly by rest or nitroglycerin): 3 = typical angina, 2 = atypical, 1 = non-anginal. On the CCS table a man aged 50-69 with typical angina is 93-94%; a woman 30-39 with non-anginal pain is 2%.</p>
 <p><b>Baseline work-up:</b> hemoglobin, lipids, fasting glucose, A1C, renal, liver and thyroid tests; 12-lead ECG; <b>transthoracic echo</b> (other causes of angina, regional wall motion, LVEF, diastolic function); chest X-ray if atypical, possible HF or lung disease.</p>
 `},
-{t:"Exercise stress test", lo:[2,3,4], y:"H", h:`
+{t:"Exercise stress test", lo:[2,3,4], y:"M", h:`
 <p class="why">The EST is the cheapest, most available test, and its two "can't use it" situations decide most test-choice questions.</p>
 <p>The patient exercises on a treadmill while you watch the <b>ECG, symptoms, functional capacity (METs), arrhythmias and BP response</b>. A risk score (for example the Duke treadmill score) estimates prognosis.</p>
-<ul><li><b>Target:</b> <span class="k">85% of predicted maximal HR (220 − age)</span>; if not reached, the test is non-diagnostic.</li>
-<li><b>Ischemia shows as ST depression</b>, which <span class="k">does not localise the blockage</span>. ST <b>elevation</b> with exercise is a high-risk feature and often does localise it.</li>
+<ul><li><b>Target:</b> 85% of predicted maximal HR (220 − age); if not reached, the test is non-diagnostic.</li>
+<li><b>Ischemia shows as ST depression</b>, which does not localise the blockage. ST <b>elevation</b> with exercise is a high-risk feature and often does localise it.</li>
 <li><b>High-risk features:</b> ≥2 mm ST depression at low workload (&lt;5 METs) or persisting into recovery; exercise-induced ST elevation; exercise-induced VT/VF; systolic BP failing to rise above 120 or falling &gt;10 mmHg.</li>
 <li>Life-threatening complications (MI, sustained ventricular arrhythmia, death): about <b>1 in 10,000</b>.</li></ul>
 <div class="warn"><b>Two reasons to choose another test:</b> 1) the patient <span class="k">can't exercise</span> (can't walk, claudication, arthritis, severe lung disease); 2) the <span class="k">baseline ECG hides ischemia</span>: LBBB, baseline ST changes, pre-excitation, digoxin.</div>
 <table class="tbl"><tr><th>Indications (selected)</th><th>Contraindications</th></tr>
-<tr><td>Symptoms suggesting ischemia; chest pain after ACS and MI are excluded; recent ACS treated without angiography; known CHD with a change; prior revascularisation; equivocal coronary CT; valve disease; some arrhythmias; pre-op assessment for non-cardiac surgery</td><td><span class="k">Acute MI (within 2 days), ongoing unstable angina</span>, uncontrolled arrhythmia with hemodynamic compromise, symptomatic severe valvular stenosis, decompensated HF, active endocarditis, acute myocarditis or pericarditis, acute aortic dissection, acute PE or DVT, disability preventing safe testing</td></tr></table>
+<tr><td>Symptoms suggesting ischemia; chest pain after ACS and MI are excluded; recent ACS treated without angiography; known CHD with a change; prior revascularisation; equivocal coronary CT; valve disease; some arrhythmias; pre-op assessment for non-cardiac surgery</td><td>Acute MI (within 2 days), ongoing unstable angina, uncontrolled arrhythmia with hemodynamic compromise, symptomatic severe valvular stenosis, decompensated HF, active endocarditis, acute myocarditis or pericarditis, acute aortic dissection, acute PE or DVT, disability preventing safe testing</td></tr></table>
 `},
-{t:"Myocardial perfusion scan", lo:[2,3,4], y:"H", h:`
+{t:"Myocardial perfusion scan", lo:[2,3,4], y:"M", h:`
 <p class="why">The perfusion scan is the answer when the patient can't exercise or the ECG is uninterpretable, so its stress agent and extra contraindications are testable.</p>
 <ul><li>Nuclear medicine test: a radioactive tracer (usually <b>technetium-99m sestamibi</b>) imaged with <b>SPECT or PET</b>, at <b>rest and stress</b>. It uses <span class="k">ionising radiation</span>.</li>
-<li><b>Stress:</b> exercise (tracer injected at peak), or <b>pharmacological</b>: a coronary vasodilator, <span class="k">most commonly dipyridamole</span>, which lets you stress patients who can't exercise.</li>
+<li><b>Stress:</b> exercise (tracer injected at peak), or <b>pharmacological</b>: a coronary vasodilator, most commonly dipyridamole, which lets you stress patients who can't exercise.</li>
 <li>Gives the ECG stress test, the perfusion images and (in some centres) a coronary calcium score (Agatston).</li>
-<li>A defect at stress only = ischemia; a defect at rest too = scar from a prior MI.</li></ul>
-<div class="box"><b>Contraindications:</b> same as EST, plus <span class="k">hypotension (BP &lt;90; vasodilators drop BP), reactive airways (vasodilators worsen bronchospasm) and pregnancy (radiation)</span>.</div>
+<li><span class="k">A defect at stress only = ischemia; a defect at rest too = scar from a prior MI.</span></li></ul>
+<div class="box"><b>Contraindications:</b> same as EST, plus hypotension (BP &lt;90; vasodilators drop BP), reactive airways (vasodilators worsen bronchospasm) and pregnancy (radiation).</div>
 <p><b>High-risk features:</b> severe resting LV dysfunction (LVEF ≤35%) not explained otherwise; resting perfusion defect ≥10% without known MI; stress LVEF &lt;45% or a fall ≥10%; stress defect ≥10% or in several territories; stress-induced LV dilation; increased lung uptake.</p>
 `},
-{t:"Stress echo and coronary CT", lo:[2,3,4], y:"M", h:`
+{t:"Stress echo and coronary CT", lo:[2,3,4], y:"H", h:`
 <p class="why">Each test sees a different step of the cascade: echo sees wall motion, CT sees anatomy.</p>
-<div class="cmp"><div><h5>Stress echocardiogram</h5><ul><li>Ultrasound at baseline, then straight after stress, compared side by side for <span class="k">regional wall motion abnormalities</span></li><li>Stress: exercise (treadmill, bicycle) or pharmacological, <span class="k">typically dobutamine</span></li><li>Also used for myocardial viability, low-gradient aortic stenosis, LVOT gradients</li><li>Contraindications: as EST + tachyarrhythmias, systemic hypertension</li><li>Needs good images: poor endocardial visualisation limits it</li><li>High risk: inducible abnormality in &gt;2 segments or 2 coronary beds, or at low dobutamine dose or HR &lt;120</li></ul></div>
+<div class="cmp"><div><h5>Stress echocardiogram</h5><ul><li>Ultrasound at baseline, then straight after stress, compared side by side for <span class="k">regional wall motion abnormalities</span></li><li>Stress: exercise (treadmill, bicycle) or pharmacological, typically dobutamine</li><li>Also used for myocardial viability, low-gradient aortic stenosis, LVOT gradients</li><li>Contraindications: as EST + tachyarrhythmias, systemic hypertension</li><li>Needs good images: poor endocardial visualisation limits it</li><li>High risk: inducible abnormality in &gt;2 segments or 2 coronary beds, or at low dobutamine dose or HR &lt;120</li></ul></div>
 <div><h5>Coronary CT angiography</h5><ul><li>Best for <b>coronary anatomy</b> and detecting stenosis</li><li><span class="k">High sensitivity 95-99%: good for ruling out obstructive disease</span></li><li>Lower specificity: calcium artefact, motion, high HR (coronaries fill in diastole)</li><li>Contraindications: severe renal insufficiency, iodinated contrast allergy</li><li>High risk: multivessel obstructive CAD or left main stenosis</li></ul></div></div>
 <table class="tbl"><tr><th>Test (CCS table)</th><th>Sensitivity</th><th>Specificity</th></tr>
 <tr><td>Exercise treadmill</td><td>0.68</td><td>0.77</td></tr>
 <tr><td>SPECT (traditional / gated / attenuation-corrected)</td><td>0.84-0.86</td><td>0.71-0.82</td></tr>
 <tr><td>Stress echo (exercise or pharmacological)</td><td>0.79</td><td>0.84</td></tr>
-<tr><td>Cardiac CT angiography</td><td><span class="k">0.96</span></td><td>0.82</td></tr>
+<tr><td>Cardiac CT angiography</td><td>0.96</td><td>0.82</td></tr>
 <tr><td>PET / cardiac MRI perfusion</td><td>0.90 / 0.91</td><td>0.88 / 0.81</td></tr></table>
 <p>The treadmill ECG is the <span class="k">least sensitive</span> test; imaging adds sensitivity.</p>
 `},
-{t:"Choosing a test and going invasive", lo:[1,3,4,5], y:"H", h:`
+{t:"Choosing a test and going invasive", lo:[1,3,4,5], y:"M", h:`
 <p class="why">The case questions all reduce to this algorithm: can they exercise, and can the ECG be read?</p>
 <table class="tbl"><tr><th>Patient (CCS approach)</th><th>Test</th></tr>
-<tr><td>Can exercise, ECG normal</td><td><span class="k">Exercise stress test</span></td></tr>
+<tr><td>Can exercise, ECG normal</td><td>Exercise stress test</td></tr>
 <tr><td>Can exercise, ECG abnormal (ST depression ≥1 mm, LVH, digoxin, pre-excitation), no LBBB/paced rhythm</td><td>Exercise echo or exercise perfusion imaging</td></tr>
-<tr><td>Can exercise, <b>LBBB or ventricular paced rhythm</b></td><td><span class="k">Vasodilator perfusion imaging</span></td></tr>
+<tr><td>Can exercise, <b>LBBB or ventricular paced rhythm</b></td><td>Vasodilator perfusion imaging</td></tr>
 <tr><td>Can't exercise, no LBBB/paced</td><td>Dobutamine or vasodilator echo, or vasodilator perfusion imaging</td></tr>
 <tr><td>Can't exercise, LBBB/paced</td><td>Vasodilator perfusion imaging or coronary CT angiography</td></tr></table>
 <p>Other factors: presentation (stable vs ACS), availability (a remote hospital may only have EST), patient and clinician preference, risks and contraindications, guidelines.</p>
@@ -230,31 +230,31 @@ secs:[
 <p><b>Major mechanism: <span class="k">plaque rupture with thrombus formation</span>.</b></p>
 <ul><li>Plaques with a <b>thin fibrous cap and a lot of inflammation</b> are the vulnerable ones.</li>
 <li>Trigger: hemodynamic (shear) stress or immune/inflammatory; sometimes intra-plaque hemorrhage.</li>
-<li><span class="k">Before rupture the plaque need not be flow-limiting.</span></li></ul>
+<li>Before rupture the plaque need not be flow-limiting.</li></ul>
 <table class="tbl"><tr><th>Type</th><th>Mechanism</th></tr>
 <tr><td><b>Type 1</b></td><td>Plaque rupture or erosion with thrombus: <b>occlusive</b> (STEMI) or <b>non-occlusive</b> (NSTEMI)</td></tr>
 <tr><td><b>Type 2</b></td><td><span class="k">Oxygen supply/demand imbalance</span>: fixed atherosclerosis plus imbalance, vasospasm or microvascular dysfunction, non-atherosclerotic coronary dissection, or imbalance alone (for example severe hypertension, sustained tachyarrhythmia)</td></tr></table>
 <p><b>Infrequent causes:</b> a fixed severe narrowing hit by a sudden supply/demand change (hemorrhage with hypotension and tachycardia); primary vasospasm (Prinzmetal's, rare); anomalous coronaries (young person, rare); embolus (LV or LA clot, endocarditis); <b>cocaine</b> (spasm and thrombosis).</p>
 `},
-{t:"Presentation and examination", lo:[3], y:"H", h:`
+{t:"Presentation and examination", lo:[3], y:"M", h:`
 <p class="why">Diagnosis rests on the history first; know which presentations are easy to miss and which exam findings point to a complication or to dissection instead.</p>
-<div class="cmp"><div><h5>Classic</h5><ul><li><span class="k">&gt;15-30 minutes of crushing retrosternal chest pain or tightness</span></li><li>May radiate to shoulder, arm, forearm (L &gt; R)</li><li>± shortness of breath, diaphoresis, nausea and vomiting</li></ul></div><div><h5>Other presentations</h5><ul><li>Back (think <b>aortic dissection</b>), neck or jaw, epigastrium</li><li>Syncope, cardiac arrest, VT/VF, bradyarrhythmias, shock</li><li>Malaise (elderly); <span class="k">silent, especially diabetics</span></li><li>Women, the elderly and diabetics may be atypical</li></ul></div></div>
+<div class="cmp"><div><h5>Classic</h5><ul><li><span class="k">&gt;15-30 minutes of crushing retrosternal chest pain or tightness</span></li><li>May radiate to shoulder, arm, forearm (L &gt; R)</li><li>± shortness of breath, diaphoresis, nausea and vomiting</li></ul></div><div><h5>Other presentations</h5><ul><li>Back (think <b>aortic dissection</b>), neck or jaw, epigastrium</li><li>Syncope, cardiac arrest, VT/VF, bradyarrhythmias, shock</li><li>Malaise (elderly); silent, especially diabetics</li><li>Women, the elderly and diabetics may be atypical</li></ul></div></div>
 <p><b>Exam may be normal.</b></p>
 <ul><li><span class="k">Inferior MI: often bradycardic (parasympathetic); anterior MI: often tachycardic (sympathetic).</span> BP normal, high or low; mild fever possible.</li>
 <li>S3 or S4. A new <b>pansystolic murmur</b> (rare but important): <b>mitral regurgitation</b> (papillary muscle dysfunction) or <b>ventricular septal rupture</b>.</li>
-<li>Murmur of aortic insufficiency, or BP different between arms: <span class="k">exclude aortic dissection</span>.</li>
+<li>Murmur of aortic insufficiency, or BP different between arms: exclude aortic dissection.</li>
 <li>Pericardial rub is a late finding (&gt;24 h). Look for heart failure: JVD, pulmonary rales.</li></ul>
 `},
 {t:"ECG: STEMI vs NSTEMI", lo:[1,4], y:"H", h:`
 <p class="why">The ECG is the fork in the road: ST elevation means an occluded artery that needs opening now; the leads tell you which artery.</p>
-<div class="cmp"><div><h5>ST elevation (STEMI)</h5><ul><li><span class="k">Complete occlusion</span>: thrombus (common) or primary vasospasm (rare)</li><li>Reflects the segment at risk and points to the artery; may show <b>reciprocal ST depression</b></li><li>Q waves develop if reperfusion is delayed</li><li>Diffuse ST elevation in every lead: think <b>pericarditis</b></li></ul></div><div><h5>Non-ST elevation (NSTEMI)</h5><ul><li><span class="k">Partial occlusion</span>: non-occlusive thrombus (common) and/or supply/demand</li><li><b>ST depression or T wave inversion</b> (the ECG may even be normal)</li><li>Few develop Q waves</li></ul></div></div>
+<div class="cmp"><div><h5>ST elevation (STEMI)</h5><ul><li>Complete occlusion: thrombus (common) or primary vasospasm (rare)</li><li>Reflects the segment at risk and points to the artery; may show <b>reciprocal ST depression</b></li><li>Q waves develop if reperfusion is delayed</li><li>Diffuse ST elevation in every lead: think <b>pericarditis</b></li></ul></div><div><h5>Non-ST elevation (NSTEMI)</h5><ul><li>Partial occlusion: non-occlusive thrombus (common) and/or supply/demand</li><li><b>ST depression or T wave inversion</b> (the ECG may even be normal)</li><li>Few develop Q waves</li></ul></div></div>
 <div class="box"><b>STEMI criteria:</b> <span class="k">ST elevation ≥1 mm (0.1 mV) in 2 anatomically contiguous leads (2 mm in V2 and V3), or new LBBB</span>, plus a presentation consistent with ACS. Get a 12-lead ECG <b>within 10 minutes</b> of arrival and repeat every 10 minutes if non-diagnostic but suspicion stays high.</div>
-<p><b>Evolution (Q-wave MI):</b> acute ST elevation with peaked (not inverted) T waves → hours: R wave falls, Q wave begins → day 1-2: T inversion, deeper Q → days: ST normal, T inverted → weeks: ST and T normal, <span class="k">Q wave persists</span>. A <b>pathologic Q wave</b> is <span class="k">&gt;3 mm deep or &gt;⅓ of the R wave height</span> and means permanent necrosis.</p>
+<p><b>Evolution (Q-wave MI):</b> acute ST elevation with peaked (not inverted) T waves → hours: R wave falls, Q wave begins → day 1-2: T inversion, deeper Q → days: ST normal, T inverted → weeks: ST and T normal, Q wave persists. A <b>pathologic Q wave</b> is &gt;3 mm deep or &gt;⅓ of the R wave height and means permanent necrosis.</p>
 <table class="tbl"><tr><th>Infarct</th><th>Leads with ST elevation</th><th>Usual artery</th></tr>
 <tr><td>Anterior</td><td>V1-V3 (often to V4-V6 in a large LAD MI)</td><td><span class="k">LAD</span></td></tr>
 <tr><td>Lateral</td><td>I, aVL, V4-V6</td><td>Circumflex</td></tr>
 <tr><td>Inferior</td><td><span class="k">II, III, aVF</span></td><td><span class="k">RCA</span></td></tr>
-<tr><td>Posterior</td><td>V7-V9; seen on the standard ECG as <span class="k">tall R waves and ST depression in V1-V2</span></td><td>Circumflex</td></tr>
+<tr><td>Posterior</td><td>V7-V9; seen on the standard ECG as tall R waves and ST depression in V1-V2</td><td>Circumflex</td></tr>
 <tr><td>Right ventricle</td><td>V4R</td><td>Proximal RCA</td></tr></table>
 <p class="small">Lead groups are from the Introduction to ECGs module (anterior V1-V3; lateral I, aVL, V4-V6; inferior II, III, aVF). The 15-lead ECG adds posterior V7-V9 (and right-sided RV4).</p>
 <p><b>Pitfalls:</b> false positive ST elevation with early repolarisation, LBBB, pre-excitation, Brugada, peri/myocarditis, PE, subarachnoid hemorrhage, hyperkalemia, cardiomyopathy, misplaced leads and others; false negatives with prior Q-wave MI or persistent ST elevation, RV pacing, LBBB.</p>
@@ -264,17 +264,17 @@ secs:[
 <ul><li><span class="k">Biomarkers may not be detectable for several hours after pain onset</span>, so early diagnosis, especially of STEMI, is made from the <b>history and ECG</b>. <span class="k">Do not wait for troponin to treat STEMI.</span></li>
 <li>On the release-pattern graph, <b>troponin</b> in a large MI rises within hours, peaks about day 1 at up to ~50× the cut-off and is still raised a week later; <b>CK-MB</b> peaks lower around day 1 and is back near baseline by about day 3. A small MI may barely cross the cut-off.</li></ul>
 <table class="tbl"><tr><th>Troponin &gt;99th percentile and ...</th><th>Means</th></tr>
-<tr><td><b>Rise and/or fall</b> with acute ischemia</td><td><span class="k">Acute MI</span>: type 1 (plaque rupture or erosion) or type 2 (supply/demand)</td></tr>
+<tr><td><b>Rise and/or fall</b> with acute ischemia</td><td>Acute MI: type 1 (plaque rupture or erosion) or type 2 (supply/demand)</td></tr>
 <tr><td>Rise and/or fall without ischemia</td><td>Acute myocardial injury (acute heart failure, myocarditis)</td></tr>
 <tr><td>Stable level</td><td>Chronic myocardial injury (structural heart disease, chronic kidney disease)</td></tr></table>
-<p><span class="k">Not every troponin rise is an MI</span>: supply/demand causes (arrhythmias, dissection or severe aortic valve disease, HCM, shock, respiratory failure, anemia, hypertension, spasm, embolism); injury without ischemia (contusion, surgery, ablation, pacing or shocks, rhabdomyolysis, myocarditis, anthracyclines, herceptin); multifactorial (heart failure, Takotsubo, severe PE, sepsis, <b>renal failure</b>, stroke or subarachnoid hemorrhage, amyloid, sarcoid, strenuous exercise).</p>
+<p>Not every troponin rise is an MI: supply/demand causes (arrhythmias, dissection or severe aortic valve disease, HCM, shock, respiratory failure, anemia, hypertension, spasm, embolism); injury without ischemia (contusion, surgery, ablation, pacing or shocks, rhabdomyolysis, myocarditis, anthracyclines, herceptin); multifactorial (heart failure, Takotsubo, severe PE, sepsis, <b>renal failure</b>, stroke or subarachnoid hemorrhage, amyloid, sarcoid, strenuous exercise).</p>
 `},
 {t:"Acute STEMI: first steps", lo:[5], y:"H", h:`
 <p class="why">These first minutes are asked as "what do you give, in what order, and when do you hold it".</p>
 <ol class="steps"><li><b>Stabilise:</b> ABCs, O2, cardiac and saturation monitors, <b>2 IV lines</b>; treat sustained ventricular arrhythmia (ACLS).</li>
 <li><b>Aspirin:</b> <span class="k">160-325 mg chewed</span> (162-325 on the algorithm slide), unless aortic dissection is being considered; rectal if oral not feasible; <b>clopidogrel if allergic</b>.</li>
 <li><b>ECG within 10 minutes</b>; focused history (symptoms, risk factors, meds, allergies) and exam, including <b>baseline neurological status</b> if fibrinolysis is likely.</li>
-<li><b>Bloods</b> (troponin, electrolytes, coagulation, hemoglobin) but <span class="k">do not wait for them</span>.</li></ol>
+<li><b>Bloods</b> (troponin, electrolytes, coagulation, hemoglobin) but do not wait for them.</li></ol>
 <table class="tbl"><tr><th>Drug</th><th>Use</th><th>Cautions</th></tr>
 <tr><td><b>Nitroglycerin</b> 0.4 mg SL ×3, 5 min apart; IV if pain, hypertension or HF persists</td><td>Lowers preload (O2 demand); coronary vasodilator</td><td><span class="k">Avoid with hypotension or inferior MI with RV involvement; contraindicated within 24-48 h of a PDE inhibitor (sildenafil)</span>: life-threatening hypotension</td></tr>
 <tr><td><b>Morphine</b> 2-4 mg IV q5-15 min</td><td>Persistent pain or anxiety</td><td>Watch BP, HR, respiratory rate</td></tr>
@@ -290,21 +290,21 @@ secs:[
 <tr><td>Within 12 h</td><td>Moderate</td></tr>
 <tr><td>12-24 h</td><td>Mild; case by case</td></tr>
 <tr><td>&gt;24 h</td><td>Generally none</td></tr></table>
-<div class="cmp"><div><h5>Primary PCI</h5><ul><li><span class="k">Preferred</span>, especially large (anterior, marked ST elevation) MI, cardiogenic shock, or contraindication to lysis</li><li>ESC flowchart: if PCI is reachable within <b>120 min</b> of STEMI diagnosis, choose primary PCI</li><li><b>Rescue PCI</b> if lysis fails: ongoing pain or ST elevation &gt;50% of peak persists</li><li>2nd antiplatelet: clopidogrel, ticagrelor or prasugrel</li></ul></div>
-<div><h5>Fibrinolysis</h5><ul><li>When primary PCI is unavailable or too far (&gt;120 min)</li><li>Criteria: 30 min of ischemic pain; &gt;1 mm ST elevation in ≥2 contiguous leads (posterior included) or new LBBB; no bleeding contraindication; <span class="k">within 12 h</span> (24 h if pain and ST elevation persist)</li><li><span class="k">Tenecteplase (TNK)</span>, a single IV bolus, is most used (tPA derivatives; streptokinase no longer used)</li><li>Always with <b>ASA and IV heparin or LMWH</b>; 2nd antiplatelet: clopidogrel</li><li>Full flow in 50-55%; bleeding with ~1% stroke risk</li></ul></div></div>
-<p><b>Signs of reperfusion</b> (30-60 min): pain improves, <span class="k">ST elevation falls &gt;50%</span> (&gt;70% better), <b>accelerated idioventricular rhythm</b> (wide complex, 80-110/min). After successful lysis: beta-blocker within 12-24 h then ACE inhibitor, lifelong ASA, heparin ×48 h, and angiography with PCI of the culprit within 24 h.</p>
+<div class="cmp"><div><h5>Primary PCI</h5><ul><li>Preferred, especially large (anterior, marked ST elevation) MI, cardiogenic shock, or contraindication to lysis</li><li>ESC flowchart: if PCI is reachable within <b>120 min</b> of STEMI diagnosis, choose primary PCI</li><li><b>Rescue PCI</b> if lysis fails: ongoing pain or ST elevation &gt;50% of peak persists</li><li>2nd antiplatelet: clopidogrel, ticagrelor or prasugrel</li></ul></div>
+<div><h5>Fibrinolysis</h5><ul><li>When primary PCI is unavailable or too far (&gt;120 min)</li><li>Criteria: 30 min of ischemic pain; &gt;1 mm ST elevation in ≥2 contiguous leads (posterior included) or new LBBB; no bleeding contraindication; <span class="k">within 12 h</span> (24 h if pain and ST elevation persist)</li><li>Tenecteplase (TNK), a single IV bolus, is most used (tPA derivatives; streptokinase no longer used)</li><li>Always with <b>ASA and IV heparin or LMWH</b>; 2nd antiplatelet: clopidogrel</li><li>Full flow in 50-55%; bleeding with ~1% stroke risk</li></ul></div></div>
+<p><b>Signs of reperfusion</b> (30-60 min): pain improves, ST elevation falls &gt;50% (&gt;70% better), <b>accelerated idioventricular rhythm</b> (wide complex, 80-110/min). After successful lysis: beta-blocker within 12-24 h then ACE inhibitor, lifelong ASA, heparin ×48 h, and angiography with PCI of the culprit within 24 h.</p>
 <table class="tbl"><tr><th>Absolute contraindications to lysis</th><th>Relative</th></tr>
 <tr><td><span class="k">Any prior intracranial bleed</span>; intracranial malignancy; ischemic stroke within 3 months; closed head or facial trauma within 3 months; active bleeding (except menses); <span class="k">aortic dissection or acute pericarditis</span></td><td>BP &gt;180/110; ischemic stroke &gt;3 months ago; surgery &lt;3 weeks or internal bleeding 2-4 weeks; CPR &gt;10 min or non-compressible puncture; active peptic ulcer; prior streptokinase (use TNK/tPA); pregnancy; therapeutic anticoagulation (coumadin)</td></tr></table>
 `},
-{t:"NSTEMI management", lo:[6], y:"H", h:`
+{t:"NSTEMI management", lo:[6], y:"M", h:`
 <p class="why">NSTEMI is not an open-the-artery-now emergency: fibrinolysis has no role, and timing of angiography is set by risk.</p>
 <ul><li>NSTEMI patients are often older, with prior MI, multivessel disease and reinfarction; <b>early mortality is lower than STEMI but 6-month mortality is equal</b>.</li>
-<li><b>Principles:</b> <span class="k">pacify the plaque</span> (antiplatelet + anticoagulant to stop thrombus propagation), <b>control ischemia</b> (beta-blockers, nitroglycerin), correct aggravating factors (hypoxia, anemia, hypotension).</li></ul>
+<li><b>Principles:</b> pacify the plaque (antiplatelet + anticoagulant to stop thrombus propagation), <b>control ischemia</b> (beta-blockers, nitroglycerin), correct aggravating factors (hypoxia, anemia, hypotension).</li></ul>
 <table class="tbl"><tr><th>Anti-ischemic</th><th>Antiplatelet</th><th>Anticoagulant (48-72 h)</th></tr>
 <tr><td>Bed rest, O2, nitrates, morphine, beta-blocker, calcium channel blocker, ACE inhibitor</td><td><span class="k">ASA + clopidogrel or ticagrelor</span></td><td>IV unfractionated heparin, SC LMWH, fondaparinux, or bivalirudin</td></tr></table>
 <p><b>Angiography within 24-48 h</b>, then revascularisation (PCI or CABG) as appropriate; sooner for marked ST deviation, raised troponin, ongoing pain, pulmonary edema or hypotension.</p>
 <table class="tbl"><tr><th>Risk (ESC NSTE-ACS)</th><th>Examples</th><th>Invasive within</th></tr>
-<tr><td>Very high</td><td>Hemodynamic instability or shock, refractory pain, life-threatening arrhythmia or arrest, mechanical complications, acute HF, recurrent dynamic ST-T changes</td><td><span class="k">2 h</span></td></tr>
+<tr><td>Very high</td><td>Hemodynamic instability or shock, refractory pain, life-threatening arrhythmia or arrest, mechanical complications, acute HF, recurrent dynamic ST-T changes</td><td>2 h</td></tr>
 <tr><td>High</td><td>Troponin-confirmed NSTEMI, dynamic ST/T changes, GRACE &gt;140</td><td>24 h</td></tr>
 <tr><td>Intermediate</td><td>Diabetes, renal insufficiency, LVEF &lt;40% or CHF, early post-infarction angina, prior PCI/CABG, GRACE 109-140</td><td>72 h</td></tr></table>
 `},
@@ -314,16 +314,16 @@ secs:[
 <table class="tbl"><tr><th>Drug</th><th>Dosing and rules</th></tr>
 <tr><td><b>ASA</b></td><td>160-325 mg at once, then <span class="k">75-162 mg/day indefinitely</span> (75-100 mg with ticagrelor)</td></tr>
 <tr><td><b>Clopidogrel</b></td><td>Load 300 mg (600 mg if invasive strategy within 24 h), then 75 mg/day for <b>12 months</b> with ASA</td></tr>
-<tr><td><b>Ticagrelor</b></td><td>Load 180 mg, then 90 mg bid for 12 months with ASA. Twice daily; <span class="k">dyspnea in 14%</span> (often transient); caution with bradycardia risk (2nd/3rd degree AV block, sick sinus); keep ASA ≤100 mg</td></tr>
+<tr><td><b>Ticagrelor</b></td><td>Load 180 mg, then 90 mg bid for 12 months with ASA. Twice daily; dyspnea in 14% (often transient); caution with bradycardia risk (2nd/3rd degree AV block, sick sinus); keep ASA ≤100 mg</td></tr>
 <tr><td><b>Beta-blocker</b></td><td>Oral, within 24 h unless HF, low output, shock risk, heart block or active asthma; continue long term</td></tr>
 <tr><td><b>ACE inhibitor</b></td><td>Within 24 h to all, <span class="k">especially anterior MI, HF or EF ≤40%</span>; start low and titrate</td></tr>
 <tr><td><b>Eplerenone</b> (aldosterone antagonist)</td><td>Already on ACEi + beta-blocker, EF ≤40% and symptomatic HF or diabetes; start day 3-12; avoid in renal failure, <b>watch K+</b></td></tr>
 <tr><td><b>Statin</b></td><td>Fasting lipids within 24 h; <span class="k">high-intensity statin for all</span>; target LDL-C &lt;1.8 mmol/L</td></tr></table>
 <table class="tbl"><tr><th>P2Y12 inhibitor</th><th>Clopidogrel</th><th>Prasugrel</th><th>Ticagrelor</th></tr>
-<tr><td>Binding</td><td>Irreversible prodrug</td><td>Irreversible prodrug</td><td><span class="k">Reversible, active drug</span></td></tr>
+<tr><td>Binding</td><td>Irreversible prodrug</td><td>Irreversible prodrug</td><td>Reversible, active drug</td></tr>
 <tr><td>Onset / stop before surgery</td><td>2-4 h / 5 days</td><td>30 min / 7 days</td><td>30 min / 5 days</td></tr></table>
 <div class="cmp"><div><h5>Beta-blockers: why</h5><ul><li>↓ O2 demand: slower HR, lower BP (afterload), less contractility</li><li>↑ O2 delivery: longer diastole, more coronary perfusion time</li><li>Less reinfarction; mortality benefit for 2-3 years; anti-ischemic, anti-arrhythmic, antihypertensive</li></ul></div>
-<div><h5>Beta-blockers: when not</h5><ul><li>Absolute: severe bradycardia, high-degree AV block, sick sinus, severe unstable LV failure</li><li>Relative: asthma, severe depression, PVD</li><li><span class="k">Not in Prinzmetal angina</span>; side effects include fatigue, worse claudication, erectile dysfunction</li></ul></div></div>
+<div><h5>Beta-blockers: when not</h5><ul><li>Absolute: severe bradycardia, high-degree AV block, sick sinus, severe unstable LV failure</li><li>Relative: asthma, severe depression, PVD</li><li>Not in Prinzmetal angina; side effects include fatigue, worse claudication, erectile dysfunction</li></ul></div></div>
 <p><b>ACE inhibitors</b> reduce mortality, slow progression to HF and reduce infarct expansion; contraindicated with hypotension, <b>bilateral renal artery stenosis</b>, renal failure (care) and prior ACEi angioedema.</p>
 <p><b>Also:</b> cardiac rehabilitation, risk factors (diabetes, BP, lipids, <b>smoking cessation</b>), adherence plan, diet and activity, driving and work advice; echo to assess LV function and complications.</p>
 <p class="small">The slides differ on a few details: aspirin load 160-325 mg vs 162-325 mg; the discharge table gives eplerenone for LVEF ≤35% and beta-blockers/ACE inhibitors "if LV function depressed", while the guideline slides say EF ≤40% and all patients without contraindications.</p>
@@ -346,9 +346,9 @@ secs:[
 ECG: <span class="k">ST elevation in V4R</span>.<br>
 Low cardiac output: give <span class="k">IV fluids, avoid nitroglycerin</span> (the RV depends on preload); PCI of the RCA. RV function recovers in 2-3 days.</div>
 `},
-{t:"Pump failure and cardiogenic shock", lo:[3], y:"H", h:`
+{t:"Pump failure and cardiogenic shock", lo:[3], y:"L", h:`
 <p class="why">The bigger the infarct, the lower the EF and the higher the mortality; Killip class puts a number on it at the bedside.</p>
-<ul><li>A <b>large MI</b> (STEMI or NSTEMI) damaging <span class="k">&gt;⅓ of the LV</span>, typically an <b>anterior MI from the proximal LAD</b>.</li>
+<ul><li>A <b>large MI</b> (STEMI or NSTEMI) damaging &gt;⅓ of the LV, typically an <b>anterior MI from the proximal LAD</b>.</li>
 <li>Treatment: <b>early cath and revascularisation</b>; IV furosemide (Lasix) and IV nitroglycerin.</li>
 <li>LV dysfunction and mortality: 6-month mortality is about 15% at an EF of 25%, about 9% at 35%, and near 2% at 45% or more (GISSI graph).</li></ul>
 <table class="tbl"><tr><th>Killip class</th><th>Findings</th></tr>
@@ -356,13 +356,13 @@ Low cardiac output: give <span class="k">IV fluids, avoid nitroglycerin</span> (
 <tr><td>IIa</td><td>JVD, crackles &lt;50% of lung fields, no S3</td></tr>
 <tr><td>IIb</td><td>JVD, crackles &lt;50%, S3</td></tr>
 <tr><td>III</td><td>Crackles &gt;50% (pulmonary edema)</td></tr>
-<tr><td>IV</td><td><span class="k">Shock: SBP &lt;90, cold extremities</span></td></tr></table>
+<tr><td>IV</td><td>Shock: SBP &lt;90, cold extremities</td></tr></table>
 `},
 {t:"Ruptures: papillary muscle, septum, free wall", lo:[3], y:"H", h:`
 <p class="why">Each rupture has a signature murmur or sign; telling them apart at the bedside is a standard exam question.</p>
 <table class="tbl"><tr><th></th><th>Acute mitral regurgitation</th><th>Ventricular septal rupture</th><th>LV free wall rupture</th></tr>
-<tr><td>Setting</td><td><span class="k">Inferior MI</span>: papillary muscle ischemia or rupture (flail MV)</td><td colspan="2"><span class="k">Large transmural MI, late presentation</span>; rare in the era of primary PCI</td></tr>
-<tr><td>Murmur / sign</td><td><span class="k">Soft pansystolic murmur at the apex</span>; CHF</td><td><span class="k">Harsh pansystolic murmur at the left sternal edge</span>; shunt, CHF, shock</td><td><span class="k">Hemopericardium → cardiac tamponade</span>; usually fatal</td></tr>
+<tr><td>Setting</td><td>Inferior MI: papillary muscle ischemia or rupture (flail MV)</td><td colspan="2"><span class="k">Large transmural MI, late presentation</span>; rare in the era of primary PCI</td></tr>
+<tr><td>Murmur / sign</td><td>Soft pansystolic murmur at the apex; CHF</td><td><span class="k">Harsh pansystolic murmur at the left sternal edge</span>; shunt, CHF, shock</td><td><span class="k">Hemopericardium → cardiac tamponade</span>; usually fatal</td></tr>
 <tr><td>Tests</td><td>Echo; right heart cath shows a <b>large V wave on the PCWP</b> tracing</td><td>Echo, coronary angiography; RV gets oxygenated LV blood, so <b>O2 saturation steps up</b></td><td><b>STAT echo</b></td></tr>
 <tr><td>Treat</td><td>IABP, urgent cardiac surgery</td><td>IABP or mechanical support, intubation for CHF, urgent surgery or closure device</td><td>STAT pericardiocentesis and surgical repair</td></tr></table>
 <div class="box"><b>Papillary muscles:</b> the <span class="k">posteromedial muscle has a single supply (PDA)</span>, so it is the one lost in inferior MI; the anterolateral has a dual supply (LAD + circumflex).<br>
@@ -377,7 +377,7 @@ Low cardiac output: give <span class="k">IV fluids, avoid nitroglycerin</span> (
 <tr><td>Typical MI</td><td>Large transmural, anterior &gt; inferior</td><td>Large transmural, late presentation</td></tr>
 <tr><td>Risks</td><td>Systolic outward bulge, <b>LV thrombus</b>, ineffective pump (CHF), VT</td><td>Rupture, tamponade; fatal</td></tr>
 <tr><td>Tests</td><td>Contrast echo, MRI or CT for thrombus</td><td>Echo, cardiac MRI</td></tr>
-<tr><td>Treat</td><td><b>Warfarin 3-6 months</b>; aneurysmectomy or endocardial patch</td><td><span class="k">Surgical repair</span></td></tr></table>
+<tr><td>Treat</td><td><b>Warfarin 3-6 months</b>; aneurysmectomy or endocardial patch</td><td>Surgical repair</td></tr></table>
 `},
 {t:"Arrhythmias after MI", lo:[4], y:"H", h:`
 <p class="why">Where the infarct is predicts which conduction problem appears and whether it will recover.</p>
@@ -388,14 +388,14 @@ Low cardiac output: give <span class="k">IV fluids, avoid nitroglycerin</span> (
 <tr><td>Pacing</td><td>Usually no temporary pacemaker</td><td>Temporary pacemaker, often permanent</td></tr></table>
 <table class="tbl"><tr><th>Ventricular rhythm</th><th>Features</th><th>Treatment</th></tr>
 <tr><td>Accelerated idioventricular rhythm</td><td>Most common; wide complex, HR 60-100; a reperfusion rhythm</td><td><b>None</b></td></tr>
-<tr><td>VT / VF (acute)</td><td></td><td><span class="k">Electrical cardioversion</span>; beta-blocker or amiodarone</td></tr>
+<tr><td>VT / VF (acute)</td><td></td><td>Electrical cardioversion; beta-blocker or amiodarone</td></tr>
 <tr><td>Monomorphic VT</td><td>Days after MI, <b>due to scar</b></td><td>Beta-blocker or amiodarone; VT ablation or ICD</td></tr></table>
 <p class="small">This lecture gives AIVR a rate of 60-100; the MI lecture gives 80-110 as a sign of reperfusion after lysis.</p>
 `},
 {t:"Pericarditis and the early/late timeline", lo:[5,6], y:"H", h:`
 <p class="why">Pleuritic pain after an MI is usually pericarditis, and when it starts tells you which kind and how to treat it.</p>
 <table class="tbl"><tr><th>Post-MI pericarditis (pleuritic chest pain, rub)</th><th>Early</th><th>Late: Dressler syndrome</th></tr>
-<tr><td>Timing / cause</td><td><span class="k">&lt;5 days</span>, over a transmural MI</td><td>Later; <span class="k">immunological</span></td></tr>
+<tr><td>Timing / cause</td><td><span class="k">&lt;5 days</span>, over a transmural MI</td><td>Later; immunological</td></tr>
 <tr><td>Treatment</td><td>ASA, NSAIDs, colchicine</td><td><span class="k">High-dose ASA and colchicine</span></td></tr></table>
 <table class="tbl"><tr><th>Early</th><th>Late</th></tr>
 <tr><td>Pulmonary edema / cardiogenic shock; RV infarction; VT/VF; acute MR; VSR / LV free wall rupture; LV pseudoaneurysm; cardiac tamponade; post-MI pericarditis</td><td>Heart failure; LV aneurysm; post-MI ischemia; Dressler syndrome</td></tr></table>

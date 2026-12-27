@@ -17,7 +17,7 @@ secs:[
 <div class="cmp"><div><h5>S3: volume-loaded ventricle</h5><ul><li>Comes just <b>after S2</b>, early in diastole</li><li>Rhythm: <b>"Ken-tuc-ky"</b> (S1, S2, S3)</li><li>Seen in the murmur schema with <span class="k">mitral regurgitation and aortic regurgitation</span></li></ul></div><div><h5>S4: stiff, non-compliant ventricle</h5><ul><li>Comes just <b>before S1</b>, late in diastole (with atrial contraction)</li><li>Rhythm: <b>"Ten-nes-see"</b> (S4, S1, S2)</li><li>Seen with <span class="k">aortic stenosis and hypertrophic cardiomyopathy</span> (thick LV)</li></ul></div></div>
 <p class="mn"><b>Memory hook:</b> S3 = too much volume; S4 = too stiff. Both are diastolic events because both are about filling.</p>
 `},
-{t:"What a murmur is and how to describe it", lo:[3,4], y:"H", h:`
+{t:"What a murmur is and how to describe it", lo:[3,4], y:"M", h:`
 <p class="why">A murmur is described with the same four headings every time; examiners give you those headings in the stem.</p>
 <p>A <b>murmur</b> is the sound of either <span class="k">increased flow through normal structures, or turbulent flow through abnormal structures</span> (leaky or tight valves). Leaky = regurgitant; tight = stenotic.</p>
 <table class="tbl"><tr><th>Describe</th><th>Options</th></tr>
@@ -39,13 +39,13 @@ secs:[
 <ul><li><b>Thrill:</b> a palpable vibration (a murmur of grade IV or more). Feel with the <b>base of the fingers or the hypothenar eminence</b>.</li>
 <li><b>RV heave:</b> a lift at the left sternal border from <b>RV enlargement</b> or <b>left atrial enlargement</b>.</li></ul>
 <table class="tbl"><tr><th>Apex beat (point of maximal impulse)</th><th>Normal</th><th>Abnormal</th></tr>
-<tr><td>Location</td><td><span class="k">5th intercostal space, midclavicular line</span></td><td>Displaced (dilated LV)</td></tr>
+<tr><td>Location</td><td>5th intercostal space, midclavicular line</td><td>Displaced (dilated LV)</td></tr>
 <tr><td>Amplitude</td><td>Normal</td><td>Decreased or tapping</td></tr>
 <tr><td>Duration</td><td>&lt; 2/3 of systole</td><td><span class="k">Sustained</span> (pressure load, e.g. AS)</td></tr>
 <tr><td>Size</td><td>Size of a quarter</td><td>Diffuse</td></tr></table>
 <p>A <b>triple apex beat</b> is the slides' palpation clue for <b>hypertrophic cardiomyopathy</b>.</p>
 `},
-{t:"Systolic murmur at the border", lo:[4], y:"H", h:`
+{t:"Systolic murmur at the border", lo:[4], y:"M", h:`
 <p class="why">Three lesions cause a systolic murmur at the sternal border; inspiration and palpation sort them.</p>
 <table class="tbl"><tr><th>Clue</th><th>Tricuspid regurgitation</th><th>Ventricular septal defect</th><th>Hypertrophic cardiomyopathy</th></tr>
 <tr><td>Change with inspiration</td><td><span class="k">Increases</span></td><td>No change</td><td>No change</td></tr>
@@ -58,7 +58,7 @@ secs:[
 <table class="tbl"><tr><th>Clue</th><th>Aortic stenosis</th><th>Atrial septal defect</th><th>Hypertrophic cardiomyopathy</th></tr>
 <tr><td>Radiation</td><td><span class="k">Carotids</span></td><td>None</td><td>Border, apex</td></tr>
 <tr><td>Apex beat</td><td><span class="k">Sustained</span></td><td>Normal</td><td>Triple apex beat</td></tr>
-<tr><td>S2</td><td><span class="k">Single S2</span></td><td><span class="k">Wide, fixed split S2</span></td><td>Normal</td></tr>
+<tr><td>S2</td><td><span class="k">Single S2</span></td><td>Wide, fixed split S2</td><td>Normal</td></tr>
 <tr><td>Extra sounds</td><td>± S4</td><td>None</td><td>± S4</td></tr></table>
 <div class="case"><b>Slide cases:</b> base → carotids, single S2, S4, sustained apex → <b>AS</b>. Base, no radiation, wide fixed S2, normal apex → <b>ASD</b>. Base → border and apex, normal S2, S4, triple apex beat → <b>HCM</b>.</div>
 `},
@@ -67,7 +67,7 @@ secs:[
 <table class="tbl"><tr><th>Clue</th><th>Mitral regurgitation</th><th>Mitral valve prolapse</th><th>Hypertrophic cardiomyopathy</th></tr>
 <tr><td>Radiation</td><td><span class="k">Axilla</span></td><td>± axilla</td><td>Base, border</td></tr>
 <tr><td>Character</td><td><span class="k">Holosystolic</span></td><td>Late peaking</td><td>Holosystolic</td></tr>
-<tr><td>Extra sounds</td><td>± S3</td><td><span class="k">Mid-systolic click</span></td><td>± S4</td></tr>
+<tr><td>Extra sounds</td><td>± S3</td><td>Mid-systolic click</td><td>± S4</td></tr>
 <tr><td>Apex beat</td><td>Displaced</td><td>Normal</td><td>Triple apex beat</td></tr></table>
 <p>HCM appears in all three systolic tables: it can be loudest anywhere, and the <b>triple apex beat</b> plus S4 is its constant clue.</p>
 <div class="case"><b>Slide cases:</b> apex → axilla, holosystolic, S3 → <b>MR</b>. Apex, no radiation, mid-systolic click then a late-peaking murmur → <b>MVP</b>.</div>
@@ -78,7 +78,7 @@ secs:[
 <tr><td>Location</td><td><b>Border</b></td><td><b>Apex</b></td></tr>
 <tr><td>Character</td><td><span class="k">High pitched</span></td><td><span class="k">Rumble</span></td></tr>
 <tr><td>Apex beat</td><td>Displaced</td><td>Difficult to palpate</td></tr>
-<tr><td>Extra sounds</td><td>± S3</td><td><span class="k">Opening snap</span></td></tr></table>
+<tr><td>Extra sounds</td><td>± S3</td><td>Opening snap</td></tr></table>
 <div class="case"><b>Slide cases:</b> diastolic, apex, rumble, apex hard to feel, opening snap → <b>MS</b> (little blood reaches the small LV). Diastolic, border, high pitched, displaced apex, S3 → <b>AR</b> (big volume-loaded LV).</div>
 <p><b>Pericardial rub</b> (systolic <i>and</i> diastolic): <span class="k">triphasic, scratchy, loudest at the border</span>. It is the one sound in the schema that fills both phases.</p>
 `}],
@@ -101,7 +101,7 @@ secs:[
 `},
 {t:"Causes: calcific and bicuspid", lo:[1], y:"M", h:`
 <p class="why">Age at presentation points to the cause: an older patient has calcific AS, a middle-aged man often has a bicuspid valve.</p>
-<div class="cmp"><div><h5>Degenerative (calcific)</h5><ul><li>Cause unclear ("wear and tear")</li><li><span class="k">Pathophysiology similar to atherosclerosis</span>, with calcium deposition</li><li>Presents late: <b>60s to 80s</b></li><li>Genetic markers are being identified</li><li>Treatments aimed at atherosclerotic regression have <b>not</b> helped</li></ul></div><div><h5>Congenital (bicuspid)</h5><ul><li><span class="k">1% of the population</span>; male preponderance</li><li>Presents in the <b>40s and 50s</b></li><li>1/3 AS, 1/3 AR, 1/3 clinically insignificant</li><li>Abnormal aorta: dilated, intrinsic defect in the media</li><li>Two fibrosed, calcified cusps with a slit-like orifice</li></ul></div></div>
+<div class="cmp"><div><h5>Degenerative (calcific)</h5><ul><li>Cause unclear ("wear and tear")</li><li>Pathophysiology similar to atherosclerosis, with calcium deposition</li><li>Presents late: <b>60s to 80s</b></li><li>Genetic markers are being identified</li><li>Treatments aimed at atherosclerotic regression have <b>not</b> helped</li></ul></div><div><h5>Congenital (bicuspid)</h5><ul><li>1% of the population; male preponderance</li><li>Presents in the <b>40s and 50s</b></li><li><span class="k">1/3 AS, 1/3 AR, 1/3 clinically insignificant</span></li><li>Abnormal aorta: dilated, intrinsic defect in the media</li><li>Two fibrosed, calcified cusps with a slit-like orifice</li></ul></div></div>
 `},
 {t:"Clinical findings", lo:[1,2], y:"H", h:`
 <p class="why">The exam can tell you not just that AS is present but roughly how severe it is.</p>
@@ -146,11 +146,11 @@ secs:[
 rr:["Aortic sclerosis = thickened or calcified valve without obstruction; ~50% over 85.","AS: LV-aorta gradient (depends on severity and flow) → ↑ afterload → compensatory LVH (Laplace).","LVH: normalises wall stress but ↓ compliance, ↑ O2 demand, ↓ coronary flow; contractility kept until late.","Calcific AS: atherosclerosis-like, 60s-80s, therapy aimed at atherosclerotic regression no benefit. Bicuspid: 1%, men, 40s-50s, 1/3 AS, 1/3 AR, 1/3 insignificant, dilated aorta.","Exam: systolic murmur, later peak = more severe; soft or single S2; pulsus parvus et tardus; LV heave; S4.","ECG not diagnostic; echo is the test of choice (Doppler gradients, area, LV function, root).","Severe: area < 1.0 cm², mean gradient > 40 mmHg; critical < 0.6 cm².","Symptoms ASD: 50% survival angina 5 y, syncope 3 y, dyspnea/CHF 2 y.","Asymptomatic: normal survival, < 1% SCD; symptomatic: SCD ~10%/year.","Symptomatic → valve replacement. Bioprosthetic ~15 y, no anticoagulation; mechanical lasts, warfarin INR 2-3."],
 cards:[["Define aortic sclerosis.","Thickening or calcification of the aortic valve without obstruction to flow."],["How common is aortic sclerosis over 85?","Almost 50%."],["Two things that determine the LV-aortic gradient in AS?","Severity of stenosis and flow across the valve (cardiac output)."],["Is AS a pressure or volume load on the LV?","Pressure load (increased afterload)."],["State the Laplace relation used for LV wall tension.","Tension = (pressure × radius) / (2 × wall thickness)."],["Three harmful effects of LVH in AS?","Decreased compliance, increased O2 demand, decreased coronary blood flow."],["When does LV contractility fail in AS?","Late in the course."],["Pathophysiology of degenerative AS resembles what?","Atherosclerosis (with calcium deposition)."],["Typical age for calcific vs bicuspid AS?","Calcific 60s-80s; bicuspid 40s-50s."],["Prevalence of bicuspid aortic valve?","About 1% of the population (male preponderance)."],["What happens to bicuspid valves over time?","1/3 AS, 1/3 AR, 1/3 clinically insignificant."],["Aortic abnormality with bicuspid valves?","Dilated aorta with an intrinsic defect of the media."],["Which feature of the AS murmur tracks severity?","How late it peaks (later = more severe), not loudness."],["What is pulsus parvus et tardus?","A small, delayed (slow-rising) pulse, seen in AS."],["Which extra heart sound occurs in AS and why?","S4, from the stiff hypertrophied LV."],["Diagnostic test of choice for AS?","Echocardiogram."],["Is the ECG diagnostic for AS?","No."],["How are AS gradients measured on echo?","Doppler velocities converted to peak and mean gradients."],["Severe AS valve area and mean gradient?","Valve area < 1.0 cm²; mean gradient > 40 mmHg."],["Normal aortic valve area?","3.0-4.0 cm²."],["Critical AS valve area?","< 0.6 cm²."],["Classic AS symptom triad?","Angina, syncope, dyspnea (ASD)."],["Which AS symptom carries the worst prognosis?","Dyspnea (heart failure): 50% survival at 2 years."],["50% survival after angina and after syncope in AS?","Angina 5 years; syncope 3 years."],["Why can AS cause angina with normal coronaries?","Less coronary reserve: high cavity pressure lowers perfusion pressure, long systole shortens diastolic flow, high O2 demand."],["Mechanism of exertional syncope in AS?","Exercise vasodilation without a rise in stroke volume, so BP falls."],["Management of asymptomatic AS?","Follow for symptoms; no clear benefit of medical or surgical treatment."],["Management of symptomatic AS?","Aortic valve replacement."],["Lifespan of a bioprosthetic valve?","About 15 years; no long-term anticoagulation."],["Anticoagulation target for a mechanical valve on the AS slides?","Oral anticoagulation, INR 2-3."]]},
 
-{id:"c3-ar", title:"Aortic Regurgitation", who:"Dr. De", y:3, mins:15,
+{id:"c3-ar", title:"Aortic Regurgitation", who:"Dr. De", y:2, mins:15,
 big:"A leaky aortic valve sends blood back into the LV every diastole: chronically the LV grows big and thick and the pulse pressure widens, staying silent for years, but an acute leak hits a normal-sized LV and floods the lungs.",
 los:["Understand different causes of aortic regurgitation (AR)","Examine how to diagnose AR using diagnostic test and physical examination","Explore the symptoms of AR with understanding of when patients need surgery"],
 secs:[
-{t:"Causes: leaflet or root", lo:[1], y:"H", h:`
+{t:"Causes: leaflet or root", lo:[1], y:"M", h:`
 <p class="why">The cause decides the operation: a bad leaflet means a new valve, a big root means a valve-sparing repair.</p>
 <table class="tbl"><tr><th>Leaflet problem</th><th>Aortic root problem</th></tr>
 <tr><td>Calcific degeneration</td><td><span class="k">Degeneration (age related): the most common cause</span></td></tr>
@@ -201,13 +201,13 @@ secs:[
 <ul><li>Management depends on symptoms. Asymptomatic: <b>good prognosis</b>; <span class="k">no medications have been shown to improve survival</span>; endocarditis prophylaxis.</li>
 <li><b>Symptomatic patients: surgery.</b></li>
 <li>Patients do poorly if operated on once the LV is already failing, so <b>operate in asymptomatic patients</b> if the LV is starting to fail or has dilated significantly:</li></ul>
-<div class="box"><span class="k">LVEF &lt; 50%, LVESD 50 mm, LVEDD 65 mm</span> (LV end-systolic and end-diastolic diameters). LVH alone is not one of the triggers.</div>
+<div class="box"><span class="k">LVEF &lt; 50%, LVESD 50 mm, LVEDD 65 mm</span> (LV end-systolic and end-diastolic diameters). <span class="k">LVH alone is not one of the triggers</span>.</div>
 <div class="cmp"><div><h5>Leaflets are the problem</h5><ul><li>Aortic valve replacement</li></ul></div><div><h5>Root is dilated</h5><ul><li>Aortic valve-sparing operation</li></ul></div></div>
 <p>The survival curve on the slides falls with NYHA class: worse symptoms, worse survival.</p>
 `},
-{t:"Acute AR", lo:[1,2,3], y:"H", h:`
+{t:"Acute AR", lo:[1,2,3], y:"M", h:`
 <p class="why">Acute AR looks nothing like chronic AR: no big heart, no wide pulse pressure, maybe no murmur, and it needs emergency surgery.</p>
-<ul><li>Causes: <span class="k">endocarditis</span> (e.g. a perforated cusp) and <span class="k">aortic dissection</span>.</li>
+<ul><li>Causes: <span class="k">endocarditis</span> (e.g. a perforated cusp) and aortic dissection.</li>
 <li>Sudden onset <b>dyspnea and hypotension</b>; the murmur is <b>short</b> and may be inaudible.</li></ul>
 <ol class="steps"><li>LV is of <b>normal size and compliance</b> (no time to adapt).</li>
 <li>The leak causes a sudden rise in <b>LV end-diastolic pressure (LVEDP)</b>.</li>
@@ -242,7 +242,7 @@ secs:[
 <tr><td>Subcutaneous nodules (0-10%)</td><td>Prolonged PR interval on ECG</td></tr>
 <tr><td>Erythema marginatum (&lt; 6%)</td><td></td></tr></table>
 <div class="box"><b>Revised Jones criteria:</b> recent streptococcal pharyngitis (usually within 2-4 weeks) <b>plus</b> <span class="k">2 major, or 1 major and 2 minor</span>. Fever and arthralgia are minor; the rash (erythema marginatum) is major but rare.</div>
-<p><b>Chronic rheumatic MS pathology:</b> <span class="k">fusion of the leaflet commissures</span>; thickening, fibrosis and calcification of the cusps; thickening, fusion and shortening of the chordae tendineae.</p>
+<p><b>Chronic rheumatic MS pathology:</b> fusion of the leaflet commissures; thickening, fibrosis and calcification of the cusps; thickening, fusion and shortening of the chordae tendineae.</p>
 <p><b>Rheumatic valve pattern:</b> 25% MS only, 40% MS plus MR, 35% multivalvular. Mitral ≫ aortic ≫ tricuspid &gt; pulmonic.</p>
 `},
 {t:"Hemodynamics of mitral stenosis", lo:[4], y:"H", h:`
@@ -269,19 +269,19 @@ secs:[
 {t:"Physical signs", lo:[6], y:"H", h:`
 <p class="why">Put the signs together and MS is a bedside diagnosis: AF, malar flush, loud S1, loud P2 and a diastolic rumble.</p>
 <ul><li>Pulse: <span class="k">atrial fibrillation</span> (dilated LA).</li>
-<li><b>Malar flush:</b> rosy cheeks from cutaneous vasodilatation.</li>
+<li><span class="k"><b>Malar flush:</b> rosy cheeks from cutaneous vasodilatation</span>.</li>
 <li>Left heart failure (pulmonary congestion, poor output) and right heart failure (<b>high JVP</b>, significant TR, peripheral edema, ascites).</li>
 <li><b>S1 loud</b> early, while the valve is still mobile; it softens as the valve stiffens.</li>
 <li><b>S2 louder</b> (loud P2) once pulmonary hypertension develops.</li>
 <li><span class="k">Diastolic murmur</span>: a low rumble at the apex with an opening snap; the apex beat is hard to feel (small LV).</li></ul>
 `},
-{t:"Investigations", lo:[7], y:"H", h:`
+{t:"Investigations", lo:[7], y:"M", h:`
 <p class="why">The CXR and ECG give clues, but only echo shows the valve and grades it.</p>
 <ul><li><b>ECG:</b> left atrial enlargement, atrial fibrillation.</li>
-<li><b>CXR (very helpful):</b> left atrial enlargement with a <span class="k">double density (double border) sign</span>, straightening of the left heart border, splaying of the carina (elevated left main bronchus), RV enlargement.</li>
+<li><b>CXR (very helpful):</b> left atrial enlargement with a double density (double border) sign, straightening of the left heart border, splaying of the carina (elevated left main bronchus), RV enlargement.</li>
 <li><span class="k">Transthoracic echo: the test of choice</span>. It shows valve morphology, function (stenosis, regurgitation or both), severity, effects on other structures (LA size, pulmonary pressure, RV size and function) and the likely cause (rheumatic vs calcific).</li></ul>
 <table class="tbl"><tr><th>Echo severity</th><th>Mild</th><th>Moderate</th><th>Severe</th></tr>
-<tr><td>Valve area (specific)</td><td>&gt; 1.5 cm²</td><td>1.0-1.5 cm²</td><td><span class="k">&lt; 1.0 cm²</span></td></tr>
+<tr><td>Valve area (specific)</td><td>&gt; 1.5 cm²</td><td>1.0-1.5 cm²</td><td>&lt; 1.0 cm²</td></tr>
 <tr><td>Mean gradient (supportive)</td><td>&lt; 5 mmHg</td><td>5-10 mmHg</td><td>&gt; 10 mmHg</td></tr>
 <tr><td>PA pressure (supportive)</td><td>&lt; 30 mmHg</td><td>30-50 mmHg</td><td>&gt; 50 mmHg</td></tr></table>
 <p class="small">Mitral gradients are much smaller than aortic ones: a mean gradient over 10 mmHg is already severe MS, against over 40 mmHg for AS.</p>
@@ -291,7 +291,7 @@ secs:[
 <table class="tbl"><tr><th>Rhythm</th><th>Medical therapy</th></tr>
 <tr><td>Normal sinus rhythm</td><td><span class="k">Salt restriction and diuretics</span> if there is pulmonary congestion</td></tr>
 <tr><td>Atrial fibrillation</td><td><span class="k">Beta blockers</span> to slow the rate and lengthen diastolic filling; <span class="k">anticoagulate</span></td></tr></table>
-<p><b>Intervention</b> (percutaneous or surgical) is indicated for <span class="k">severe mitral stenosis with symptoms</span>.</p>
+<p><b>Intervention</b> (percutaneous or surgical) is indicated for severe mitral stenosis with symptoms.</p>
 <div class="cmp"><div><h5>Percutaneous mitral balloon valvuloplasty</h5><ul><li><span class="k">Only for rheumatic MS</span>: severe, with less than moderate MR</li><li>Delays or may avoid surgery</li><li>Contraindications: <b>left atrial thrombus</b>, <b>significant MR</b></li></ul></div><div><h5>Surgery</h5><ul><li>Mitral valve replacement: mechanical or bioprosthetic</li><li><b>MAZE</b> procedure to restore and keep sinus rhythm</li><li>Left atrial appendectomy</li></ul></div></div>
 <table class="tbl"><tr><th>Favours a mechanical valve</th><th>Favours a bioprosthetic valve</th></tr>
 <tr><td>Young age</td><td>Older age or reduced life expectancy</td></tr>
@@ -307,7 +307,7 @@ secs:[
 {t:"Mitral valve anatomy", lo:[1], y:"M", h:`
 <p class="why">MR can come from any part of the apparatus, so the parts list is your differential.</p>
 <ul><li><b>Mitral annulus</b> (fibrous ring), <b>leaflets</b> (anterior; posterior with 3 lobes, P1-P3), <b>chordae tendineae</b>, <b>papillary muscles</b> (anterolateral and posteromedial).</li>
-<li>The anatomy of the <span class="k">left atrium and left ventricle also affects valve function</span>. (The moderator band is in the RV and is not part of it.)</li></ul>
+<li>The anatomy of the left atrium and left ventricle also affects valve function. (<span class="k">The moderator band is in the RV and is not part of it</span>.)</li></ul>
 `},
 {t:"Pathophysiology and classification", lo:[2], y:"H", h:`
 <p class="why">Whether the LA has had time to stretch decides whether MR is silent or an emergency.</p>
@@ -322,7 +322,7 @@ secs:[
 <div class="cmp"><div><h5>Acute MR</h5><ul><li><span class="k">Ischemic papillary muscle dysfunction or rupture</span> (after MI)</li><li>Infective endocarditis with ruptured chordae</li><li>Acute rheumatic fever</li><li>Myxomatous rupture of the chordae</li><li>Acute LV dilation (myocarditis, ischemia)</li><li>Mechanical failure of a prosthetic mitral valve</li></ul></div><div><h5>Chronic MR</h5><ul><li><span class="k">Mitral valve prolapse (myxomatous mitral valve disease)</span></li><li>Infective endocarditis</li><li>Rheumatic mitral valve disease</li><li>Cardiomyopathy</li><li>Ischemic heart disease</li></ul></div></div>
 <p><b>Myxomatous valve:</b> leaflets thickened but soft and pliable, redundant and "hooded", billowing up into the LA; chordae elongated and thin. Function: upward <b>prolapse</b> ± regurgitation. Histology: myxomatous degeneration.</p>
 `},
-{t:"Presentation: acute vs chronic", lo:[3,4], y:"H", h:`
+{t:"Presentation: acute vs chronic", lo:[3,4], y:"M", h:`
 <p class="why">Symptoms come from low forward output plus high pulmonary pressure; their speed tells you which kind of MR you face.</p>
 <div class="cmp"><div><h5>Acute MR</h5><ul><li>↓ stroke volume, <span class="k">marked ↑ LA pressure</span></li><li><b>Pulmonary edema</b></li><li>Sudden dyspnea, hypotension, heart failure or cardiogenic shock</li></ul></div><div><h5>Chronic MR</h5><ul><li>Initially asymptomatic; slow onset</li><li>Dyspnea, fatigue, orthopnea, palpitations (AF)</li></ul></div></div>
 `},
@@ -335,7 +335,7 @@ secs:[
 <li><b>Loud P2</b> (pulmonary hypertension); <b>S3</b> (rapid filling of the LV in diastole).</li>
 <li>Apical impulse enlarged, sustained or displaced with LV dilatation; a diffuse precordial lift can occur in severe MR from LA enlargement.</li></ul>
 `},
-{t:"Investigations", lo:[5], y:"H", h:`
+{t:"Investigations", lo:[5], y:"M", h:`
 <p class="why">Echo makes the diagnosis and also measures what decides surgery: severity, LV size and function.</p>
 <table class="tbl"><tr><th>Test</th><th>Finding</th></tr>
 <tr><td>ECG</td><td>Non-specific: left atrial enlargement, atrial fibrillation</td></tr>
@@ -344,12 +344,12 @@ secs:[
 `},
 {t:"Management and indications for surgery", lo:[6,7], y:"H", h:`
 <p class="why">Drugs do little; the skill is sending the patient for surgery before the LV fails.</p>
-<p><b>Medical therapy is limited:</b> diuresis for volume overload; blood pressure control; in AF, <span class="k">anticoagulate and control rate</span>; endocarditis prophylaxis.</p>
+<p><b>Medical therapy is limited:</b> diuresis for volume overload; blood pressure control; in AF, anticoagulate and control rate; endocarditis prophylaxis.</p>
 <table class="tbl"><tr><th>Mitral valve surgery</th></tr>
 <tr><td><span class="k">Recommended: symptomatic chronic severe primary MR</span></td></tr>
 <tr><td>Recommended: asymptomatic chronic severe primary MR with <b>mild or moderate</b> LV dysfunction</td></tr>
 <tr><td><span class="k">Generally not favourable once LV dysfunction is severe</span></td></tr>
-<tr><td>Mitral valve <b>repair is favoured over replacement</b> when anatomy is suitable</td></tr></table>
+<tr><td><span class="k">Mitral valve <b>repair is favoured over replacement</b> when anatomy is suitable</span></td></tr></table>
 <p>The slides' survival curves fall with ejection fraction (EF ≥ 60% best, &lt; 50% worst), which is why surgery should come before the LV fails.</p>
 <div class="cmp"><div><h5>Why repair</h5><ul><li>Avoids a prosthetic valve</li><li>No anticoagulation</li><li>Less endocarditis</li></ul></div><div><h5>Transcatheter repair (MitraClip)</h5><ul><li>Surgical repair remains the procedure of choice if suitable</li><li><span class="k">MitraClip when surgical risk is too high</span> and valve anatomy is favourable</li><li>Growing trial evidence (Everest II, COAPT)</li></ul></div></div>
 `}],
@@ -360,9 +360,9 @@ cards:[["Four components of the mitral valve apparatus?","Annulus, leaflets, cho
 big:"Severe symptomatic AS has no medical treatment and needs a new valve (surgical or transcatheter), while a leaky myxomatous mitral valve should be repaired early; when a valve must be replaced, the choice of prosthesis trades durability against lifelong anticoagulation.",
 los:["Review epidemiology and pathophysiology of AS","Demonstrate an understanding of management of severe AS","Discuss treatment options for AS","Review epidemiology and pathophysiology of MR","Demonstrate an understanding of management of severe MR","Discuss treatment options for MR","Understand indications and advantages of valve repair","Review prosthetic options for valve replacement","Discuss treatment options (choosing a prosthesis)"],
 secs:[
-{t:"Severe AS: why and when to intervene", lo:[1,2], y:"H", h:`
+{t:"Severe AS: why and when to intervene", lo:[1,2], y:"M", h:`
 <p class="why">The natural history numbers are the reason every symptomatic patient with severe AS is offered a valve.</p>
-<ul><li><span class="k">AS is the most common acquired heart valve disease</span>: obstruction from LV to aorta causing angina, syncope, heart failure and sudden cardiac death.</li>
+<ul><li>AS is the most common acquired heart valve disease: obstruction from LV to aorta causing angina, syncope, heart failure and sudden cardiac death.</li>
 <li>Pressure overload → LVH → myocardial mass outgrows its O2 supply → <b>ischemia</b>.</li>
 <li>Mean survival after symptom onset: <span class="k">angina 5 years, syncope 3 years, CHF 2 years</span>. The slide also gives overall survival of 75% at 3 years; with AVR, survival returns to that of the age-matched general population.</li></ul>
 <div class="box"><b>Medical therapy?</b> None. <span class="k">Severe AS = aortic valve intervention.</span></div>

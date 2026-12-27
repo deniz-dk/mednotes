@@ -1,8 +1,8 @@
 /* ================= WEEK 2 VISUALS: heart rhythm ================= */
 Object.assign(VTXT,{
-c2avb:['AV block on a rhythm strip','Pick a rhythm. P waves are marked in blue and QRS complexes in red; PR intervals are labelled in ms and non-conducted P waves are circled.','First degree only lengthens the PR. Mobitz I lengthens the PR until a beat drops (AV node, usually benign); Mobitz II drops a beat with a fixed PR (infranodal, pacemaker). In complete block P waves and QRSs march independently and a slow escape keeps the ventricles going.'],
-c2reentry:['How a re-entry circuit starts','Choose a beat and watch the impulse (yellow) run through the two limbs. The β limb has the longer refractory period; red means refractory, green means ready.','A sinus beat runs down both limbs and the waves cancel. An early beat blocks in the β limb; only if the α limb conducts slowly enough does β recover in time, so the impulse turns back up β and loops: re-entry. Each lap sends a beat to the ventricle.'],
-c2wct:['Fast heart rate: what to do first','Answer three questions about the patient and the ECG. The path through the ACLS-style decision lights up with the likely rhythms and first treatment from the slides.','Stable → drugs, unstable → electricity, pulseless → CPR, shocks and drugs. A narrow regular rhythm gets vagal manoeuvres or adenosine; a wide one is VT until proven otherwise, and an IV calcium channel blocker is never given for it.'],
+c2avb:['AV block on a rhythm strip','Pick a rhythm. P waves are marked in teal and QRS complexes in red; PR intervals are labelled in ms and non-conducted P waves are circled.','First degree only lengthens the PR. Mobitz I lengthens the PR until a beat drops (AV node, usually benign); Mobitz II drops a beat with a fixed PR (infranodal, pacemaker). In complete block P waves and QRSs march independently and a slow escape keeps the ventricles going.'],
+c2reentry:['How a re-entry circuit starts','Pick a beat, then watch the impulse (the moving dot) run through the two limbs. The β limb has the longer refractory period; red means refractory, green means ready.','A sinus beat runs down both limbs and the waves cancel. An early beat blocks in the β limb; only if the α limb conducts slowly enough does β recover in time, so the impulse turns back up β and loops: re-entry. Each lap sends a beat to the ventricle.'],
+c2wct:['Fast heart rate: what to do first','Pick the patient\'s state, then the QRS width and the rhythm. The path through the ACLS-style decision lights up with the likely rhythms and first treatment from the slides.','Stable → drugs, unstable → electricity, pulseless → CPR, shocks and drugs. A narrow regular rhythm gets vagal manoeuvres or adenosine; a wide one is VT until proven otherwise, and an IV calcium channel blocker is never given for it.'],
 c2vw:['Vaughan Williams classes on the action potential','Pick a drug class. The dashed line shows how it changes the ventricular action potential (top) or the pacemaker cell (bottom), and the ECG strip shows what you would see.','Class I slows phase 0 and widens the QRS; Class III lengthens the plateau and the QT; Classes II and IV act on pacemaker cells, slowing the sinus rate and AV node. Adenosine and digoxin sit outside the classes but also block the AV node.'],
 c2chads:['CHADS-65: who needs an anticoagulant in AF','Tick what applies to the patient. The pathway is worked top to bottom and stops at the first yes.','Age 65 or more, or any CHADS2 factor (stroke/TIA, hypertension, CHF, diabetes), means an oral anticoagulant, DOAC preferred. Under 65 with only coronary or peripheral arterial disease means ASA 81 mg. Mechanical valves and moderate-severe mitral stenosis are outside the algorithm and get warfarin.']
 });
@@ -20,7 +20,7 @@ V.c2avb=el=>{
   {n:'3rd (nodal)',pp:700,av:1300,wide:false,tx:'Complete block in the AV node: P waves march through at their own rate, QRSs are regular and narrow (junctional escape, faster than 40 bpm), PR varies: AV dissociation.',v:'Pacemaker even if asymptomatic (sudden death risk).',vc:'var(--bad)'},
   {n:'3rd (infranodal)',pp:700,av:1750,wide:true,tx:'Complete block below the AV node: a slow wide ventricular escape (under 40 bpm) with P waves unrelated to the QRSs.',v:'Pacemaker even if asymptomatic; slow rates also lengthen the QT (torsade risk).',vc:'var(--bad)'}];
  let k=2;
- b.innerHTML=`${pills(R.map(r=>r.n),k,'pr')}<svg viewBox="0 0 480 200" class="vz"></svg><div class="vinfo"></div>`;
+ b.innerHTML=`<div class="vctl">${pills(R.map(r=>r.n),k,'pr')}</div><svg viewBox="0 0 480 200" class="vz"></svg><div class="vinfo"></div>`;
  const sv=b.querySelector('svg'),info=b.querySelector('.vinfo');
  const W=6000,X=t=>20+t/W*440,Y0=112;
  const g=(t,c,w,a)=>a*Math.exp(-((t-c)*(t-c))/(2*w*w));
@@ -41,7 +41,7 @@ V.c2avb=el=>{
    if(p.c)m+=`<line x1="${X(p.t)}" x2="${X(p.t+p.pr)}" y1="150" y2="150" stroke="var(--vio)" stroke-width="2"/>`+T((X(p.t)+X(p.t+p.pr))/2,166,p.pr,{a:'middle',s:10.5,w:700,c:'var(--vio)'});});
   Q.forEach(q=>{m+=`<line x1="${X(q.t)}" x2="${X(q.t)}" y1="172" y2="182" stroke="var(--bad)" stroke-width="2.5"/>`;});
   const hr=r.av?Math.round(60000/r.av):Math.round(60000/r.pp*Q.length/P.length);
-  sv.innerHTML=T(20,18,'P waves',{s:11,w:700,c:'var(--sky)'})+T(90,18,'QRS',{s:11,w:700,c:'var(--bad)'})+T(460,18,`atrial ${Math.round(60000/r.pp)} · ventricular ≈${hr} bpm`,{a:'end',s:11,c:'var(--mute)'})+gr+`<path d="${d}" fill="none" stroke="var(--ink)" stroke-width="1.6"/>`+m+(r.av?T(240,166,'PR varies: AV dissociation',{a:'middle',s:11,w:700,c:'var(--vio)'}):'');
+  sv.innerHTML=T(20,18,'P waves',{s:10.5,w:700,c:'var(--sky)'})+T(90,18,'QRS',{s:10.5,w:700,c:'var(--bad)'})+T(460,18,`atrial ${Math.round(60000/r.pp)} · ventricular ≈${hr} bpm`,{a:'end',s:10.5,c:'var(--mute)'})+gr+`<path d="${d}" fill="none" stroke="var(--ink)" stroke-width="1.6"/>`+m+(r.av?T(240,166,'PR varies: AV dissociation',{a:'middle',s:10.5,w:700,c:'var(--vio)'}):'');
   info.innerHTML=`<b>${r.n}.</b> ${r.tx}<div class="rx" style="color:${r.vc}">${r.v}</div>`;
  };
  b.querySelectorAll('.pr .pill').forEach(p=>p.onclick=()=>{k=+p.dataset.i;setPills(b.querySelector('.pr'),k);draw();});
@@ -55,7 +55,7 @@ V.c2reentry=el=>{
   {n:'Early beat, normal speed',tx:'A premature beat finds the β limb (long refractory period) still refractory and blocks there. It runs down α at normal speed, but when it reaches the bottom of β, β is still refractory: the impulse dies. Not enough slowing, no re-entry.'},
   {n:'Early beat + slow α',tx:'The premature beat blocks in β (uni-directional block) and creeps slowly down α. By the time it reaches the bottom, β has recovered, so it travels back up β and re-enters α, which has also recovered. The loop keeps going, firing the ventricle on every lap: tachycardia.'}];
  let k=2,beats=0,lastLap=-1;
- b.innerHTML=`${pills(S.map(s=>s.n),k,'rs')}<svg viewBox="0 0 480 230" class="vz"></svg><div class="vinfo"></div>`;
+ b.innerHTML=`<div class="vctl">${pills(S.map(s=>s.n),k,'rs')}</div><svg viewBox="0 0 480 230" class="vz"></svg><div class="vinfo"></div>`;
  const sv=b.querySelector('svg'),info=b.querySelector('.vinfo');
  const cx=240,cy=118,rr=58;
  // limb position: f 0 = top junction, 1 = bottom junction
@@ -90,11 +90,11 @@ V.c2reentry=el=>{
   if(s===2)g+=`<path d="${zig}" fill="none" stroke="var(--ink)" stroke-width="1.4"/>`;
   g+=`<circle cx="${cx}" cy="${cy}" r="24" fill="var(--ink)"/>`;
   g+=T(cx-rr-14,cy+4,'α',{a:'end',s:18,w:800})+T(cx+rr+14,cy+4,'β',{s:18,w:800});
-  g+=T(cx-rr-14,cy+22,s===2?'slow':'fast',{a:'end',s:11,c:'var(--mute)'})+T(cx+rr+14,cy+22,'long refractory',{s:11,c:'var(--mute)'});
-  g+=T(cx+10,20,s===0?'sinus beat':'premature beat',{s:11.5,w:700,c:'var(--mute)'});
+  g+=T(cx-rr-14,cy+22,s===2?'slow':'fast',{a:'end',s:10.5,c:'var(--mute)'})+T(cx+rr+14,cy+22,'long refractory',{s:10.5,c:'var(--mute)'});
+  g+=T(cx+10,20,s===0?'Sinus beat':'Premature beat',{s:11.5,w:700});
   blocks.forEach(p=>{g+=`<line x1="${p[0]-9}" x2="${p[0]+9}" y1="${p[1]}" y2="${p[1]}" stroke="var(--bad)" stroke-width="4"/>`;});
   dots.forEach(p=>{g+=`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="7" fill="var(--saf)" stroke="var(--ink)" stroke-width="1.2"/>`;});
-  if(msg)g+=T(470,222,msg,{a:'end',s:11.5,w:700,c:s===2?'var(--bad)':'var(--mute)'});
+  if(msg)g+=T(470,222,msg,{a:'end',s:10.5,w:700,c:s===2?'var(--bad)':'var(--mute)'});
   sv.innerHTML=g;
  };
  const L=loop(el,t=>frameAt(t));
@@ -107,9 +107,9 @@ V.c2reentry=el=>{
 V.c2wct=el=>{
  const b=frame(el,{t:'Fast heart rate: what to do first'});
  let st=0,wd=0,rg=0;
- b.innerHTML=`<div class="vctl"><span class="small">Patient:</span>${pills(['Stable','Unstable','No pulse'],st,'q1 sm')}</div>
- <div class="vctl"><span class="small">QRS:</span>${pills(['Narrow','Wide (≥0.12 s)'],wd,'q2 sm')}</div>
- <div class="vctl"><span class="small">Rhythm:</span>${pills(['Regular','Irregular'],rg,'q3 sm')}</div>
+ b.innerHTML=`<div class="vctl"><span class="small">Patient:</span>${pills(['Stable','Unstable','No pulse'],st,'q1')}</div>
+ <div class="vctl"><span class="small">QRS:</span>${pills(['Narrow','Wide (≥0.12 s)'],wd,'q2')}</div>
+ <div class="vctl"><span class="small">Rhythm:</span>${pills(['Regular','Irregular'],rg,'q3')}</div>
  <svg viewBox="0 0 420 250" class="vz"></svg><div class="vinfo"></div>`;
  const sv=b.querySelector('svg'),info=b.querySelector('.vinfo');
  const OUT={
@@ -135,10 +135,10 @@ V.c2wct=el=>{
   g+=box(250,150,90,28,'Narrow',s0&&!wd,'sky')+box(350,150,64,28,'Wide',s0&&wd,'bad');
   g+=ln(295,178,250,200,s0&&!wd&&!rg)+ln(295,178,304,200,s0&&!wd&&rg)+ln(382,178,350,200,s0&&wd&&!rg)+ln(382,178,396,200,s0&&wd&&rg);
   g+=box(222,200,56,40,'SVT',key==='nr','sky')+box(282,200,44,40,'AF',key==='ni','sky')+box(330,200,40,40,'VT',key==='wr','bad')+box(374,200,44,40,'PVT',key==='wi','bad');
-  g+=T(12,176,'Then: regular or irregular?',{s:11,c:'var(--mute)'});
+  g+=T(12,176,'Then: regular or irregular?',{s:10.5,c:'var(--mute)'});
   sv.innerHTML=g;
   const O=OUT[key];
-  info.innerHTML=`<b>${O[0]}</b><div class="rx">${O[1]}</div><p class="small" style="margin:6px 0 0">${O[2]}</p>`;
+  info.innerHTML=`<b>${O[0]}.</b><div class="rx">${O[1]}</div><p class="small" style="margin:6px 0 0">${O[2]}</p>`;
   b.querySelectorAll('.q2 .pill,.q3 .pill').forEach(p=>{p.style.opacity=st===0?1:.45;});
  };
  const hook=(c,f)=>b.querySelectorAll('.'+c+' .pill').forEach(p=>p.onclick=()=>{f(+p.dataset.i);setPills(b.querySelector('.'+c),+p.dataset.i);draw();});
@@ -157,7 +157,7 @@ V.c2vw=el=>{
   {n:'Adenosine',pm:{mdp:-12},ecg:{block:true},hl:'pm',d:'Outside the classes',tx:'A1 receptors open K+ channels and hyperpolarize nodal cells (more negative starting point), blocking the AV node for a few seconds.',use:'Ends AVNRT/AVRT; transiently slows AF or flutter for diagnosis; useless in VT.'},
   {n:'Digoxin',pm:{slope:0.85},ecg:{pr:1.35,rate:0.9},hl:'pm',d:'Outside the classes',tx:'Na+/K+ ATPase block raises intracellular Ca2+ (mild inotropy); an indirect vagal effect slows the AV node. In toxicity, Ca2+ overload causes delayed afterdepolarizations.',use:'AF rate control (not conversion), useful with heart failure; renal clearance, narrow therapeutic index.'}];
  let k=0;
- b.innerHTML=`${pills(C.map(c=>c.n),k,'vw sm')}<svg viewBox="0 0 480 300" class="vz"></svg><div class="vinfo"></div>`;
+ b.innerHTML=`<div class="vctl">${pills(C.map(c=>c.n),k,'vw')}</div><svg viewBox="0 0 480 300" class="vz"></svg><div class="vinfo"></div>`;
  const sv=b.querySelector('svg'),info=b.querySelector('.vinfo');
  const myAP=(o={})=>{const up=o.up||2,pl=(o.pl||1)*230;return t=>{if(t<0)return -90;if(t<up)return -90+110*t/up;if(t<up+12)return 20-15*(t-up)/12;if(t<up+12+pl)return 5-15*(t-up-12)/pl;const r=t-up-12-pl;if(r<110)return -10-80*(1-Math.cos(Math.PI*r/110))/2;return -90;};};
  const pmAP=(o={})=>{const s=(o.slope||1)*0.045,th=-40+(o.th||0),mdp=-60+(o.mdp||0);return t=>{const v=mdp;let tt=t;for(let n=0;n<6;n++){const d4=(th-mdp)/s;if(tt<d4)return mdp+s*tt;tt-=d4;if(tt<60)return th+50*Math.sin(Math.PI/2*tt/60);tt-=60;if(tt<150)return 10-(10-mdp)*tt/150;tt-=150;}return v;};};
@@ -167,17 +167,17 @@ V.c2vw=el=>{
   const Xp=t=>40+t*0.25,Yp=v=>150+(20-v)*0.9;
   let g=T(40,14,'Ventricular myocyte',{s:11.5,w:700,c:c.hl==='my'?'var(--vio)':'var(--mute)'})+T(40,142,'Pacemaker (nodal) cell',{s:11.5,w:700,c:c.hl==='pm'?'var(--vio)':'var(--mute)'});
   let d1='',d2='';for(let t=-10;t<=440;t+=3){d1+=(t>-10?'L':'M')+Xm(t).toFixed(1)+' '+Ym(base(t)).toFixed(1);d2+=(t>-10?'L':'M')+Xm(t).toFixed(1)+' '+Ym(drug(t)).toFixed(1);}
-  g+=`<g opacity="${c.hl==='my'?1:.45}"><line x1="40" x2="440" y1="${Ym(-90)}" y2="${Ym(-90)}" stroke="var(--line)"/>`+T(36,Ym(-90)+4,'−90',{a:'end',s:9.5,c:'var(--mute)'})+T(36,Ym(20)+4,'+20',{a:'end',s:9.5,c:'var(--mute)'})+`<path d="${d1}" fill="none" stroke="var(--sla)" stroke-width="2"/>`+(c.my?`<path d="${d2}" fill="none" stroke="var(--bad)" stroke-width="2.2" stroke-dasharray="6 4"/>`:'')+T(Xm(4)-6,Ym(-40),'0',{a:'end',s:10,c:'var(--mute)'})+T(Xm(120),Ym(10),'2',{s:10,c:'var(--mute)'})+T(Xm(290),Ym(-55),'3',{s:10,c:'var(--mute)'})+T(Xm(400),Ym(-84),'4',{s:10,c:'var(--mute)'})+`</g>`;
+  g+=`<g opacity="${c.hl==='my'?1:.45}"><line x1="40" x2="440" y1="${Ym(-90)}" y2="${Ym(-90)}" stroke="var(--line)"/>`+T(36,Ym(-90)+4,'−90',{a:'end',s:9.5,c:'var(--mute)'})+T(36,Ym(20)+4,'+20',{a:'end',s:9.5,c:'var(--mute)'})+`<path d="${d1}" fill="none" stroke="var(--sla)" stroke-width="2"/>`+(c.my?`<path d="${d2}" fill="none" stroke="var(--bad)" stroke-width="2.2" stroke-dasharray="6 4"/>`:'')+T(Xm(4)-6,Ym(-40),'0',{a:'end',s:12,w:800,c:'var(--mute)',h:1})+T(Xm(120),Ym(10),'2',{s:12,w:800,c:'var(--mute)',h:1})+T(Xm(290),Ym(-55),'3',{s:12,w:800,c:'var(--mute)',h:1})+T(Xm(400),Ym(-84),'4',{s:12,w:800,c:'var(--mute)',h:1})+`</g>`;
   // pacemaker panel at x from 40, width ~400 over 1600 ms
   let p1='',p2='';for(let t=0;t<=1600;t+=8){p1+=(t?'L':'M')+Xp(t).toFixed(1)+' '+Yp(pb(t)).toFixed(1);p2+=(t?'L':'M')+Xp(t).toFixed(1)+' '+Yp(pd(t)).toFixed(1);}
-  g+=`<g opacity="${c.hl==='pm'?1:.45}"><line x1="40" x2="440" y1="${Yp(-40)}" y2="${Yp(-40)}" stroke="var(--line)" stroke-dasharray="3 3"/>`+T(444,Yp(-40)+4,'threshold',{s:9.5,c:'var(--mute)'})+`<path d="${p1}" fill="none" stroke="var(--sla)" stroke-width="2"/>`+(c.pm?`<path d="${p2}" fill="none" stroke="var(--bad)" stroke-width="2.2" stroke-dasharray="6 4"/>`:'')+`</g>`;
+  g+=`<g opacity="${c.hl==='pm'?1:.45}"><line x1="40" x2="440" y1="${Yp(-40)}" y2="${Yp(-40)}" stroke="var(--line)" stroke-dasharray="3 3"/>`+T(440,Yp(-40)-4,'threshold',{a:'end',s:10.5,c:'var(--mute)'})+`<path d="${p1}" fill="none" stroke="var(--sla)" stroke-width="2"/>`+(c.pm?`<path d="${p2}" fill="none" stroke="var(--bad)" stroke-width="2.2" stroke-dasharray="6 4"/>`:'')+`</g>`;
   // ECG strip
   const e=c.ecg||{},Y0=268,rate=e.rate||1,rr=800/rate,pr=160*(e.pr||1),qw=(e.qrs||1),qt=(e.qt||1);
   const gs=(t,m,w,a)=>a*Math.exp(-((t-m)*(t-m))/(2*w*w));
   const beatsOf=mod=>{const r0=mod?rr:800,out=[];for(let t=80;t<2000;t+=r0)out.push(t);return out;};
   const ecg=(t,mod)=>{let s=0;beatsOf(mod).forEach((b0,i)=>{const P=mod?pr:160,q=mod?qw:1,Q=mod?qt:1;s+=gs(t,b0,30,5);if(mod&&e.block&&i>0)return;s+=gs(t,b0+P,9*q,30)+gs(t,b0+P+22*q,9*q,-7)+gs(t,b0+P+260*Q,45*Q,8);});return s;};
   let e1='',e2='';const Xe=t=>40+t*0.2;for(let t=0;t<=2000;t+=5){e1+=(t?'L':'M')+Xe(t).toFixed(1)+' '+(Y0-ecg(t,false)).toFixed(1);e2+=(t?'L':'M')+Xe(t).toFixed(1)+' '+(Y0-ecg(t,true)).toFixed(1);}
-  g+=T(40,234,'ECG: baseline (grey) vs drug (red)',{s:11,w:700,c:'var(--mute)'})+`<path d="${e1}" fill="none" stroke="var(--sla)" stroke-width="1.5" opacity=".7"/><path d="${e2}" fill="none" stroke="var(--bad)" stroke-width="1.8"/>`;
+  g+=T(40,234,'ECG: baseline (grey) vs drug (red)',{s:11.5,w:700})+`<path d="${e1}" fill="none" stroke="var(--sla)" stroke-width="1.5" opacity=".7"/><path d="${e2}" fill="none" stroke="var(--bad)" stroke-width="1.8"/>`;
   sv.innerHTML=g;
   const ecgTx=e.qrs?'wider QRS':e.qt?'longer QT':e.block?'P waves with no QRS for a few seconds (transient AV block)':'slower rate and longer PR';
   info.innerHTML=`<b>${c.n}: ${c.d}.</b> ${c.tx}<div class="rx">ECG: ${ecgTx}.</div><p class="small" style="margin:6px 0 0">${c.use}</p>`;

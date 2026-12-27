@@ -1,8 +1,8 @@
 /* ================= WEEK 3 (second half) VISUALS: hypertension and the pericardium ================= */
 Object.assign(VTXT,{
-c3xdx:['Is it hypertension? Walk the diagnostic pathway','Set the office reading and its method, then choose the out-of-office test and drag its reading. The boxes on the path you took light up.','A very high office reading (≥180/110) makes the diagnosis at once. Otherwise a high office reading only triggers out-of-office measurement (ABPM preferred): daytime ABPM or HBPM ≥135/85, or 24-hour ABPM ≥130/80, confirms hypertension; a normal result means white coat hypertension.'],
+c3xdx:['Is it hypertension? Walk the diagnostic pathway','Pick the office method and the out-of-office test, then drag the two readings. The boxes on the path you took light up.','A very high office reading (≥180/110) makes the diagnosis at once. Otherwise a high office reading only triggers out-of-office measurement (ABPM preferred): daytime ABPM or HBPM ≥135/85, or 24-hour ABPM ≥130/80, confirms hypertension; a normal result means white coat hypertension.'],
 c3xlever:['Which lever does each drug pull?','Pick a first drug, then a second (or none). The four levers show what each class does to heart rate, volume/preload, afterload and contractility, and the verdict says whether the pair is one the slides recommend.','BP = CO × TPR. Most classes lower afterload; beta blockers instead slow the heart and raise afterload. Effective pairs take one drug that stimulates the RAS (diuretic, CCB) and one that inhibits it (ACEi, ARB, BB); adding a second class beats doubling one.'],
-c3xperi:['Pericarditis, tamponade or constriction?','Choose a syndrome. The drawing shows what the pericardium is doing, the trace shows the JVP, and the panel lists the signature findings.','Inflammation gives pain, a rub and diffuse ST elevation with a normal JVP. Fluid under pressure (tamponade) stops filling: Beck\'s triad, pulsus paradoxus, blunted y descent, electrical alternans. A rigid shell (constriction) gives a high JVP with a prominent y descent, Kussmaul\'s sign and a knock.']
+c3xperi:['Pericarditis, tamponade or constriction?','Pick a syndrome. The drawing shows what the pericardium is doing, the trace shows the JVP, and the panel lists the signature findings.','Inflammation gives pain, a rub and diffuse ST elevation with a normal JVP. Fluid under pressure (tamponade) stops filling: Beck\'s triad, pulsus paradoxus, blunted y descent, electrical alternans. A rigid shell (constriction) gives a high JVP with a prominent y descent, Kussmaul\'s sign and a knock.']
 });
 SIDE.add('c3xperi');
 
@@ -12,14 +12,15 @@ const c3xcl=(v,a,z)=>Math.min(z,Math.max(a,isNaN(v)?a:v));
 V.c3xdx=el=>{
  const b=frame(el,{t:'Is it hypertension? Walk the diagnostic pathway'});
  const METH=['AOBP (automated office)','OBPM (manual office)'];
- const OUT=['Daytime ABPM or HBPM','24-hour ABPM','Not available: repeat office visits'];
+ const OUT=['Daytime ABPM or HBPM','24-hour ABPM','Repeat office visits'];
  let m=0,o=0,os=150,od=92,xs=142,xd=88;
  b.innerHTML=`<div class="vctl"><span class="small">Office method:</span>${pills(METH,m,'pm')}</div><div class="vctl"><span class="small">Out-of-office test:</span>${pills(OUT,o,'po')}</div>
- <svg viewBox="0 0 480 250" class="vz"></svg>
- <div><label class="small" style="display:block;margin-top:4px">Office reading: <b class="ov"></b> mmHg</label><input type="range" min="110" max="200" step="1" value="${os}" class="rng2 ros" aria-label="Office systolic"><input type="range" min="60" max="125" step="1" value="${od}" class="rng2 rod" aria-label="Office diastolic">
- <label class="small xl" style="display:block">Out-of-office reading: <b class="xv"></b> mmHg</label><input type="range" min="100" max="190" step="1" value="${xs}" class="rng2 rxs" aria-label="Out-of-office systolic"><input type="range" min="55" max="120" step="1" value="${xd}" class="rng2 rxd" aria-label="Out-of-office diastolic"></div><div class="vinfo"></div>`;
+ 
+ <div class="vctl" style="flex-direction:column;align-items:stretch;gap:0"><label class="small">Office reading: <b class="ov"></b> mmHg</label><input type="range" min="110" max="200" step="1" value="${os}" class="rng2 ros" aria-label="Office systolic"><input type="range" min="60" max="125" step="1" value="${od}" class="rng2 rod" aria-label="Office diastolic">
+ <label class="small xl">Out-of-office reading: <b class="xv"></b> mmHg</label><input type="range" min="100" max="190" step="1" value="${xs}" class="rng2 rxs" aria-label="Out-of-office systolic"><input type="range" min="55" max="120" step="1" value="${xd}" class="rng2 rxd" aria-label="Out-of-office diastolic"></div>
+ <svg viewBox="0 0 480 250" class="vz"></svg><div class="vinfo"></div>`;
  const sv=b.querySelector('svg'),info=b.querySelector('.vinfo');
- const box=(x,y,w,h,t1,t2,on,col)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${on?col+'-bg)':'var(--panel)'}" stroke="${on?col+')':'var(--line)'}" stroke-width="${on?2:1}" class="tr"/>`+T(x+w/2,y+(t2?17:h/2+4),t1,{a:'middle',s:11.5,w:800,c:on?col+')':'var(--mute)'})+(t2?T(x+w/2,y+32,t2,{a:'middle',s:10,c:'var(--mute)'}):'');
+ const box=(x,y,w,h,t1,t2,on,col)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${on?col+'-bg)':'var(--panel)'}" stroke="${on?col+')':'var(--line)'}" stroke-width="${on?2:1}" class="tr"/>`+T(x+w/2,y+(t2?17:h/2+4),t1,{a:'middle',s:11.5,w:800,c:on?col+')':'var(--mute)'})+(t2?T(x+w/2,y+32,t2,{a:'middle',s:10.5,c:'var(--mute)'}):'');
  const arr=(x1,y1,x2,y2,on)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${on?'var(--ink)':'var(--line)'}" stroke-width="${on?2:1.2}"/>`;
  const draw=()=>{
   if(od>=os-15)od=os-15;if(xd>=xs-15)xd=xs-15;
@@ -55,7 +56,7 @@ V.c3xdx=el=>{
    g+=box(10,170,150,40,'≥160/100','HTN at visit 3',v3,'var(--bad');
    g+=box(165,170,150,40,'≥140/90','HTN at visits 4-5',v45,'var(--bad');
    g+=box(320,170,150,40,'&lt;140/90','no hypertension',no,'var(--ok');}
-  g+=T(240,240,res,{a:'middle',s:15,w:800,c:col+')'});
+  g+=T(240,240,res,{a:'middle',s:15,w:800,c:col+')',h:1});
   sv.innerHTML=g;
   info.innerHTML=`<b>${res}.</b> ${why}<div class="rx">${m===1?'Manual office BP is the less accurate method; AOBP thresholds are 5 mmHg lower.':'ABPM is the preferred out-of-office test; night-time ABPM predicts CV risk best.'}</div>`;
  };
@@ -81,12 +82,12 @@ V.c3xlever=el=>{
  const col=s=>s==='↑'?'var(--bad)':s==='↔'?'var(--mute)':'var(--sky)';
  const ras=r=>r==='s'?['stimulates the RAS','var(--iod)']:r==='i'?['inhibits the RAS','var(--vio)']:['not in either column','var(--mute)'];
  const draw=()=>{
-  let g=T(240,18,'BP = cardiac output × total peripheral resistance',{a:'middle',s:13,w:800});
-  g+=T(240,36,'CO = heart rate × stroke volume (preload, contractility); TPR ≈ afterload',{a:'middle',s:11,c:'var(--mute)'});
+  let g=T(240,18,'BP = cardiac output × total peripheral resistance',{a:'middle',s:11.5,w:700});
+  g+=T(240,36,'CO = heart rate × stroke volume (preload, contractility); TPR ≈ afterload',{a:'middle',s:10.5,c:'var(--mute)'});
   const ds=c<6&&c!==a?[a,c]:[a];
   L.forEach((l,i)=>{const x=10+i*118;
    g+=`<rect x="${x}" y="50" width="108" height="${ds.length>1?104:78}" rx="10" fill="var(--panel)" stroke="var(--line)"/>`+T(x+54,68,l,{a:'middle',s:11.5,w:700});
-   ds.forEach((d,j)=>{const s=D[d].e[i];g+=T(x+54,96+j*36,s,{a:'middle',s:s.length>2?14:22,w:800,c:col(s)})+T(x+54,110+j*36,D[d].n,{a:'middle',s:9.5,c:'var(--mute)'});});});
+   ds.forEach((d,j)=>{const s=D[d].e[i];g+=T(x+54,96+j*36,s,{a:'middle',s:s.length>2?14:22,w:800,c:col(s)})+T(x+54,110+j*36,D[d].n,{a:'middle',s:10.5,c:'var(--mute)'});});});
   const y0=ds.length>1?176:150;
   ds.forEach((d,j)=>{const R=ras(D[d].r);g+=`<rect x="${10+j*240}" y="${y0}" width="220" height="26" rx="13" fill="var(--soft)" stroke="${R[1]}"/>`+T(120+j*240,y0+17,`${D[d].n} ${R[0]}`,{a:'middle',s:11.5,w:700,c:R[1]});});
   sv.innerHTML=g;
@@ -119,7 +120,7 @@ V.c3xperi=el=>{
   {n:'Constriction',jvp:[[0,14],[40,40],[80,12],[140,36],[165,-8],[195,22],[240,24]],off:26,lab:'High JVP, prominent y (Kussmaul)',
    f:[['Symptoms','Right and left heart failure, fatigue, ↓ exercise tolerance'],['Exam','Prominent y descent, Kussmaul\'s sign, pericardial knock, ascites, edema'],['Imaging','Septal bounce, plethoric IVC, normal systolic function; calcification on CXR/CT'],['Catheter','Equalised pressures in all four chambers, square root sign'],['Treatment','Diuretics, low salt, anti-inflammatories; early pericardiectomy']]}];
  let k=0;
- b.innerHTML=pills(S.map(x=>x.n),k,'pk')+`<svg viewBox="0 0 480 230" class="vz"></svg><div class="vinfo"></div>`;
+ b.innerHTML=`<div class="vctl">${pills(S.map(x=>x.n),k,'pk')}</div><svg viewBox="0 0 480 230" class="vz"></svg><div class="vinfo"></div>`;
  const sv=b.querySelector('svg'),info=b.querySelector('.vinfo');
  const path=(pts,x0,y0,sx,sy)=>{const P=pts.map(([x,y])=>[x0+x*sx,y0-y*sy]);let d='M'+P[0][0].toFixed(1)+' '+P[0][1].toFixed(1);
   for(let i=1;i<P.length;i++){const p0=P[Math.max(0,i-2)],p1=P[i-1],p2=P[i],p3=P[Math.min(P.length-1,i+1)];
@@ -127,20 +128,20 @@ V.c3xperi=el=>{
    d+=` C${c1[0].toFixed(1)} ${c1[1].toFixed(1)} ${c2[0].toFixed(1)} ${c2[1].toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;}
   return d;};
  const draw=()=>{
-  const s=S[k],cx=100,cy=110;let g=T(cx,16,'Pericardium',{a:'middle',s:12,w:700});
+  const s=S[k],cx=100,cy=110;let g=T(cx,16,'Pericardium',{a:'middle',s:11.5,w:700});
   if(k===2){g+=`<circle cx="${cx}" cy="${cy}" r="80" fill="var(--sky-bg)" stroke="var(--sla)" stroke-width="2"/>`+T(cx,cy-66,'fluid',{a:'middle',s:10.5,c:'var(--sky)'})+`<circle cx="${cx}" cy="${cy}" r="44" fill="var(--rose-bg)" stroke="var(--rose)" stroke-width="2"/>`;}
   else if(k===3){g+=`<circle cx="${cx}" cy="${cy}" r="66" fill="none" stroke="var(--sla)" stroke-width="10"/>`;for(let i=0;i<10;i++){const t=i/10*Math.PI*2;g+=`<circle cx="${(cx+66*Math.cos(t)).toFixed(1)}" cy="${(cy+66*Math.sin(t)).toFixed(1)}" r="3" fill="var(--ink)"/>`;}g+=`<circle cx="${cx}" cy="${cy}" r="58" fill="var(--rose-bg)" stroke="var(--rose)" stroke-width="2"/>`+T(cx,cy+92,'thick, stiff, calcified',{a:'middle',s:10.5,c:'var(--mute)'});}
   else{g+=`<circle cx="${cx}" cy="${cy}" r="66" fill="none" stroke="${k===1?'var(--bad)':'var(--sla)'}" stroke-width="${k===1?4:2}" ${k===1?'stroke-dasharray="5 3"':''}/><circle cx="${cx}" cy="${cy}" r="62" fill="var(--rose-bg)" stroke="var(--rose)" stroke-width="2"/>`+T(cx,cy+92,k===1?'inflamed (rub)':'thin, ~50 mL fluid',{a:'middle',s:10.5,c:k===1?'var(--bad)':'var(--mute)'});}
   g+=`<line x1="${cx}" y1="${cy-(k===2?40:54)}" x2="${cx}" y2="${cy+(k===2?40:54)}" stroke="var(--rose)" stroke-width="2"/>`+T(cx-(k===2?20:28),cy+4,'RV',{a:'middle',s:11,w:700,c:'var(--rose)'})+T(cx+(k===2?20:28),cy+4,'LV',{a:'middle',s:11,w:700,c:'var(--rose)'});
   const x0=215,base=170,sx=1.05,sy=1.4,yb=base-s.off;
-  g+=T(x0,16,'JVP',{s:12,w:700})+T(x0+36,16,s.lab,{s:11,c:'var(--mute)'});
-  g+=`<line x1="${x0}" x2="${x0+255}" y1="${base}" y2="${base}" stroke="var(--line)"/>`+T(x0+255,base+14,'normal level',{a:'end',s:9.5,c:'var(--mute)'});
-  if(s.off)g+=`<line x1="${x0}" x2="${x0+255}" y1="${yb}" y2="${yb}" stroke="var(--line)" stroke-dasharray="4 3"/>`+T(x0+255,yb-4,'raised',{a:'end',s:9.5,c:'var(--bad)'});
+  g+=T(x0,16,'JVP',{s:11.5,w:700})+T(x0+36,16,s.lab,{s:10.5,c:'var(--mute)'});
+  g+=`<line x1="${x0}" x2="${x0+255}" y1="${base}" y2="${base}" stroke="var(--line)"/>`+T(x0+255,base+14,'normal level',{a:'end',s:10.5,c:'var(--mute)'});
+  if(s.off)g+=`<line x1="${x0}" x2="${x0+255}" y1="${yb}" y2="${yb}" stroke="var(--line)" stroke-dasharray="4 3"/>`+T(x0+255,yb-4,'raised',{a:'end',s:10.5,c:'var(--bad)'});
   g+=`<path d="${path(s.jvp,x0,yb-20,sx,sy)}" fill="none" stroke="${k>=2?'var(--bad)':'var(--vio)'}" stroke-width="2.6"/>`;
-  const lab=k===3?[[1,'a'],[2,'x'],[3,'v'],[4,'y']]:[[1,'a'],[2,'x'],[3,'v'],[4,'y']];
+  const lab=[[1,'a'],[2,'x'],[3,'v'],[4,'y']];
   lab.forEach(([i,t])=>{const [x,y]=s.jvp[i];const up=t==='a'||t==='v';g+=T(x0+x*sx,yb-20-y*sy+(up?-6:15),t,{a:'middle',s:12,w:800,c:((k===2&&(t==='x'||t==='y'))||(k===3&&t==='y'))?'var(--bad)':'var(--ink)'});});
   sv.innerHTML=g;
-  info.innerHTML=`<b>${s.n}</b><table class="tbl">${s.f.map(([a,b2])=>`<tr><td><b>${a}</b></td><td>${b2}</td></tr>`).join('')}</table>`;
+  info.innerHTML=`<b>${s.n}.</b><table class="tbl" style="margin-top:6px">${s.f.map(([a,b2])=>`<tr><td><b>${a}</b></td><td>${b2}</td></tr>`).join('')}</table>`;
  };
  b.querySelectorAll('.pk .pill').forEach(p=>p.onclick=()=>{k=+p.dataset.i;setPills(b.querySelector('.pk'),k);draw();});
  draw();

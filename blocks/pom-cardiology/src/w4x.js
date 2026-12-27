@@ -8,23 +8,23 @@ secs:[
 {t:"Embryology and fetal circulation", lo:[1], y:"M", h:`
 <p class="small">This module has no objectives slide; the objectives above are built from its four section headings.</p>
 <p class="why">Each lesion is a step of development gone wrong, and the fetal shunts are exactly the holes that cause trouble when they stay open.</p>
-<p><b>Congenital heart disease (CHD)</b> = any alteration in the structural development of the heart. It is the <span class="k">most common congenital defect: 1% of births</span> (not counting bicuspid aortic valve and small muscular VSDs).</p>
+<p><b>Congenital heart disease (CHD)</b> = any alteration in the structural development of the heart. It is the most common congenital defect: 1% of births (not counting bicuspid aortic valve and small muscular VSDs).</p>
 <ol class="steps"><li><b>Day 14:</b> primary heart field in a crescent on the cranial side; rotates to lie ventral and caudal.</li>
 <li><b>Day 20-21:</b> bilateral endocardial tubes (filled with cardiac jelly) bulge together and fuse in the midline.</li>
 <li><b>Day 22:</b> primitive heart tube with precursors of the main structures; secondary heart field cells lengthen it.</li>
-<li><b>Day 24:</b> <span class="k">looping anterior and to the right</span>. <b>Day 35:</b> atria move cranially, then septation, valves, great arteries and veins.</li></ol>
+<li><b>Day 24:</b> looping anterior and to the right. <b>Day 35:</b> atria move cranially, then septation, valves, great arteries and veins.</li></ol>
 <table class="tbl"><tr><th>Fetal shunt</th><th>What it bypasses</th></tr>
 <tr><td><b>Ductus venosus</b></td><td>Placental (oxygenated) blood bypasses the liver</td></tr>
 <tr><td><b>Foramen ovale</b></td><td>Placental blood bypasses the right heart (RA → LA)</td></tr>
-<tr><td><b>Ductus arteriosus</b></td><td>(Deoxygenated) blood bypasses the lungs (PA → aorta)</td></tr></table>
-<p>The fetus runs a more <b>parallel</b> circulation: 100% to the body but only <span class="k">10% to the lungs</span>. Goals: reddest blood to the coronaries and brain, and do not overload the non-aerated lungs. After birth the circulations run in <b>series</b> (100% to body, 100% to lungs).</p>
+<tr><td><b>Ductus arteriosus</b></td><td><span class="k">(Deoxygenated) blood bypasses the lungs (PA → aorta)</span></td></tr></table>
+<p>The fetus runs a more <b>parallel</b> circulation: 100% to the body but only 10% to the lungs. Goals: reddest blood to the coronaries and brain, and do not overload the non-aerated lungs. After birth the circulations run in <b>series</b> (100% to body, 100% to lungs).</p>
 <div class="box"><b>What can go wrong:</b> looping stage → wrong connections or orientation; septal stage → holes; later → valve stenosis or regurgitation, abnormal venous connections, distal aorta and PA abnormalities; and <b>persistent fetal circulation</b>.</div>
 `},
 {t:"The approach: pink or blue, and pulmonary blood flow", lo:[2], y:"H", h:`
 <p class="why">The lecturer's whole framework: colour first, then pulmonary blood flow (PBF), then findings. It narrows any lesion to a short list.</p>
 <p><b>Where does shunted blood go?</b> Flow = ΔP/R, and R = ηL/r⁴. The impact of a shunt depends on the <b>pressure gradient</b> (its location), the <b>resistance of the capillary beds</b> and the size of the hole. Because <span class="k">PVR is much lower than SVR</span>, an isolated hole shunts left to right.</p>
-<ul><li><b>Blue:</b> deoxygenated Hb looks blue; cyanosis appears when <span class="k">deoxygenated Hb &gt;5 g/dL</span>. It needs desaturation, but is <b>less visible with anemia</b> (and more visible with polycythemia). You must have deoxygenated blood in the systemic circulation to be blue.</li>
-<li><b>PBF on CXR:</b> increased = lighter lungs; decreased = darker lungs.</li>
+<ul><li><b>Blue:</b> deoxygenated Hb looks blue; cyanosis appears when deoxygenated Hb &gt;5 g/dL. It needs desaturation, but is <b>less visible with anemia</b> (and more visible with polycythemia). You must have deoxygenated blood in the systemic circulation to be blue.</li>
+<li><b>PBF on CXR:</b> <span class="k">increased = lighter lungs; decreased = darker lungs</span>.</li>
 <li><b>Findings:</b> congestive symptoms; abnormal precordium, pulses, heart sounds, murmurs; ECG and CXR are less specific but available, echo is usually definitive.</li></ul>
 <table class="tbl"><tr><th>Heart failure in</th><th>Symptoms</th><th>Signs</th></tr>
 <tr><td>Infants</td><td><span class="k">Failure to thrive</span>, respiratory distress and sweating with feeds, poor feeding</td><td>Tachypnea, tachycardia, ↑ work of breathing, low weight, pallor, <b>hepatomegaly</b>, hyperdynamic precordium</td></tr>
@@ -35,10 +35,10 @@ secs:[
 {t:"Left to right shunts: ASD, VSD, PDA, AVSD", lo:[3], y:"H", h:`
 <p class="why">These are the commonest lesions you will meet; know when each shunts (systole, diastole or both) because that sets the murmur.</p>
 <table class="tbl"><tr><th>Lesion</th><th>Why it shunts</th><th>Key findings</th><th>Course</th></tr>
-<tr><td><b>ASD</b> (10% of CHD; <span class="k">most common CHD presenting in adults</span>, up to 30%)</td><td>↑ RA compliance, ↑ LA pressure; increased <b>flow</b></td><td>Usually asymptomatic as a child. RV heave, <span class="k">wide fixed split S2</span>, blowing SEM at the LUSB (extra flow across the pulmonary valve)</td><td>May close by 2 y; if significant, closed around 5 y (patch or device). Large ones in adults: arrhythmias, pulmonary hypertension, HF</td></tr>
+<tr><td><b>ASD</b> (10% of CHD; most common CHD presenting in adults, up to 30%)</td><td>↑ RA compliance, ↑ LA pressure; increased <b>flow</b></td><td>Usually asymptomatic as a child. RV heave, <span class="k">wide fixed split S2</span>, blowing SEM at the LUSB (extra flow across the pulmonary valve)</td><td>May close by 2 y; if significant, closed around 5 y (patch or device). Large ones in adults: arrhythmias, pulmonary hypertension, HF</td></tr>
 <tr><td><b>VSD</b> (20-30% of CHD)</td><td>Higher LV systolic pressure, low PVR; shunts <b>in systole only</b> (pressures similar in diastole)</td><td>Classically <span class="k">pansystolic murmur</span>; congestion often at <b>6-12 weeks</b></td><td>May close in 1-2 y, but may need earlier surgery</td></tr>
 <tr><td><b>PDA</b> (up to 80% of very premature; 5-10% of CHD at term)</td><td>Aortic pressure above PA in <b>systole and diastole</b></td><td><span class="k">Continuous murmur, left infraclavicular, radiating to the back</span>; diastolic run-off → wide pulse pressure, bounding pulses</td><td>Symptoms depend on size (like VSD)</td></tr>
-<tr><td><b>AVSD</b></td><td>Endocardial cushion defect: atrial and ventricular shunts, not just ASD + VSD</td><td><b>Universal AV valve abnormality</b></td><td><span class="k">Common in Down syndrome</span></td></tr></table>
+<tr><td><b>AVSD</b></td><td>Endocardial cushion defect: atrial and ventricular shunts, not just ASD + VSD</td><td><b>Universal AV valve abnormality</b></td><td>Common in Down syndrome</td></tr></table>
 <table class="tbl"><tr><th>VSD size</th><th>RV/PA pressure</th><th>Flow</th><th>Murmur</th><th>S2</th><th>CHF</th></tr>
 <tr><td>Small</td><td>Normal</td><td>Normal</td><td>Pansystolic</td><td>Normal</td><td>None</td></tr>
 <tr><td>Medium</td><td>Fairly normal</td><td>↑</td><td>Pansystolic</td><td>Narrowly split</td><td>±</td></tr>
@@ -48,7 +48,7 @@ secs:[
 {t:"Obstructive lesions: coarctation and valve lesions", lo:[3], y:"M", h:`
 <p class="why">Pink babies with normal PBF: the problem is obstruction, not a hole, and the clue is in the pulses.</p>
 <ul><li>No shunts, so <b>usually normal PBF</b>; isolated valve lesions (bicuspid AV, AS/AR, PS, MR).</li>
-<li><b>Coarctation of the aorta</b> (6-8% of CHD): narrowing <span class="k">where the ductus arteriosus inserted</span>.</li>
+<li><b>Coarctation of the aorta</b> (6-8% of CHD): narrowing where the ductus arteriosus inserted.</li>
 <li>Less flow to the lower body: <span class="k">decreased femoral pulses and lower leg BP than arm BP</span>.</li>
 <li><b>Critical:</b> heart failure as a neonate. <b>Less critical:</b> murmur and <b>hypertension</b> in an older child.</li></ul>
 <p>Symptoms come from valve dysfunction or obstructed flow; intervene if severe enough.</p>
@@ -56,19 +56,19 @@ secs:[
 {t:"Cyanotic lesions: the 5 Ts", lo:[4], y:"H", h:`
 <p class="why">Each T has one defining picture and one timing of surgery; these are the classic stems.</p>
 <table class="tbl"><tr><th>Lesion</th><th>Anatomy and physiology</th><th>Presentation</th><th>Surgery</th></tr>
-<tr><td><b>Tetralogy of Fallot</b> (6%; <span class="k">most common cyanotic CHD</span>)</td><td><span class="k">Pulmonary (RV) outflow obstruction, VSD, overriding aorta, eventual RVH</span>; ↓ PBF</td><td>Mild: harsh SEM, subtle or late cyanosis. Severe: newborn cyanosis. <b>Tet spells</b>. CXR: boot-shaped heart</td><td><span class="k">4-6 months</span>: close VSD, open RVOT</td></tr>
-<tr><td><b>Transposition of the great arteries</b> (5%; <span class="k">most common cyanotic CHD presenting as a neonate</span>)</td><td>Circulations in <b>parallel</b>: RV → aorta, LV → PA</td><td><span class="k">Profound newborn cyanosis</span>, minimal respiratory distress for the sats, little or no murmur; life threatening</td><td><b>First week</b>: arterial switch</td></tr>
+<tr><td><b>Tetralogy of Fallot</b> (6%; <span class="k">most common cyanotic CHD</span>)</td><td><span class="k">Pulmonary (RV) outflow obstruction, VSD, overriding aorta, eventual RVH</span>; ↓ PBF</td><td>Mild: harsh SEM, subtle or late cyanosis. Severe: newborn cyanosis. <b>Tet spells</b>. CXR: boot-shaped heart</td><td>4-6 months: close VSD, open RVOT</td></tr>
+<tr><td><b>Transposition of the great arteries</b> (5%; <span class="k">most common cyanotic CHD presenting as a neonate</span>)</td><td>Circulations in <b>parallel</b>: RV → aorta, LV → PA</td><td>Profound newborn cyanosis, minimal respiratory distress for the sats, little or no murmur; life threatening</td><td><b>First week</b>: arterial switch</td></tr>
 <tr><td><b>Tricuspid atresia</b> (3%)</td><td>No tricuspid valve: all venous return crosses an ASD; lungs get blood only via VSD or PDA; usually ↓ PBF</td><td>Hypoplastic RV: a <b>single ventricle</b> lesion</td><td><span class="k">No curative surgery</span>; 2-3 palliative operations in the first 5 y, usually survival into adulthood</td></tr>
 <tr><td><b>TAPVR</b> (~1%)</td><td>Pulmonary veins drain to a systemic vein; all blood mixes in the RA, some crosses an ASD, much goes to the lungs (↑ PBF)</td><td>Unobstructed: like a big ASD + mild cyanosis. <b>Obstructed</b>: marked cyanosis, pulmonary edema with a small heart</td><td>2-3 months; <b>emergency if obstructed</b></td></tr>
 <tr><td><b>Truncus arteriosus</b> (1%)</td><td>One trunk over a large VSD gives aorta and PAs; blood mixes; lungs take flow at the expense of organs</td><td>Cyanosis, pulmonary congestion, then end-organ failure (coronary, gut ischemia)</td><td><b>1-2 weeks</b>: patch VSD, conduit RV → PAs</td></tr></table>
 <div class="mn"><b>Counting the Ts:</b> truncus (1 trunk), transposition (2 arteries swapped), tri-cuspid (3), tetra-logy (4), TAPVR (5 letters).</div>
-<p>On the slide CXRs: Fallot is the <b>boot</b>, TGA the <b>egg</b>, unobstructed TAPVR the <b>snowman</b>.</p>
+<p>On the slide CXRs: Fallot is the <b>boot</b>, TGA the <b>egg</b>, <span class="k">unobstructed TAPVR the <b>snowman</b></span>.</p>
 `},
 {t:"Is the cyanosis cardiac? Hyperoxia test, prostaglandin and the case", lo:[4,5], y:"H", h:`
 <p class="why">A blue newborn is more often a lung or infection problem; the next step and the bridging drug are what get asked.</p>
 <ul><li>Most cyanosis is respiratory or infectious, and management differs completely.</li>
 <li><b>Hyperoxia test:</b> give 100% O2; <span class="k">PaO2 &lt;100-150 suggests a cardiac cause</span>.</li>
-<li><span class="k">All cyanotic CHD needs surgery</span>, usually curative; single ventricle lesions get palliation.</li>
+<li>All cyanotic CHD needs surgery, usually curative; single ventricle lesions get palliation.</li>
 <li><b>Prostaglandin (PGE)</b> keeps the <b>PDA open</b> to buy time: helpful when cyanosis is from <span class="k">decreased PBF</span> (ductal dependent lesions such as Fallot).</li></ul>
 <div class="case"><b>Case:</b> 1-month-old boy, murmur and duskiness, feeding and growing well, family history of Fallot and VSD. First: <b>general inspection (ABCs) and full vitals with O2 sat</b>. Sat 86%, harsh SEM at the LUSB radiating to axilla and back. No echo available → <b>CXR</b> (PBF? lung disease?): dark lungs → <b>Tetralogy of Fallot</b>. Refer to pediatric cardiology; follow for desaturation and tet spells; if sats stay &gt;80%, surgery at 4-6 months.</div>
 <div class="warn"><b>Same murmur at 12 hours old, sats 68% despite O2:</b> get IV access and <span class="k">start prostaglandin</span>. Not outpatient follow-up (too low), not emergency surgery (almost no CHD needs it), not antibiotics (not sepsis), not CPAP (ventilation won't fix cardiac cyanosis). Stabilise, then investigate.</div>
@@ -91,7 +91,7 @@ secs:[
 <p>The phonogram slide: ejection murmurs start after S1 once the semilunar valves open; S1-coincident (pansystolic) murmurs start with AV valve closure.</p>
 `},
 {t:"Innocent murmurs: the four to know", lo:[1,3], y:"H", h:`
-<p class="why">Up to <span class="k">80% of children</span> have a murmur at some point but CHD is 1%, so <span class="k">98-99% of murmurs are innocent</span>: normal sounds from blood ejected out of a normal heart.</p>
+<p class="why">Up to 80% of children have a murmur at some point but CHD is 1%, so <span class="k">98-99% of murmurs are innocent</span>: normal sounds from blood ejected out of a normal heart.</p>
 <p>Shared features: <b>systolic ejection, 1-3/6, soft, musical or vibratory, nothing else abnormal, louder supine or with ↑ cardiac output</b> (venous hum is the exception).</p>
 <table class="tbl"><tr><th>Murmur</th><th>Who</th><th>Sound and site</th><th>Tell-tale</th></tr>
 <tr><td><b>Still's</b> (<span class="k">most common</span>, 44% of referrals)</td><td>Classically 2-6 y</td><td>1-3/6 SEM, vibratory, musical, twangy; <b>left lower sternal border</b>, no radiation</td><td>Louder supine</td></tr>
@@ -112,7 +112,7 @@ secs:[
 <p>Most murmurs can be called innocent after a careful history and exam; pediatricians do this with reasonable accuracy. For an innocent murmur, <span class="k">reassure the family; no referral, ECG, echo or activity restriction</span>. Pathologic features point to echo and cardiology.</p>
 `},
 {t:"Chest pain in children", lo:[7], y:"H", h:`
-<p class="why">Parents fear a heart attack, but <span class="k">normal children don't have heart attacks</span>; the history sorts the rare cardiac case.</p>
+<p class="why">Parents fear a heart attack, but normal children don't have heart attacks; the history sorts the rare cardiac case.</p>
 <div class="cmp"><div><h5>Non-cardiac: common, relatively benign</h5><ul><li><b>MSK:</b> costochondritis, strain, slipping rib, pectus, Tietze, precordial catch, xiphoid pain</li><li><b>Pulmonary:</b> exercise asthma, bronchitis, pneumonia, pneumothorax, PE, sickle cell</li><li><b>GI:</b> GERD, ulcer, esophagitis, gastritis, cholecystitis</li><li><b>Other:</b> anxiety, hyperventilation, breast tissue, zoster, nerve compression</li></ul></div><div><h5>Cardiac: rare, potentially lethal</h5><ul><li>Inflammatory: pericarditis, myocarditis</li><li>↑ Demand: HCM, LV outflow obstruction, arrhythmia</li><li>↓ Supply: congenital or acquired coronary disease</li><li>Other: aortic dissection, MV prolapse, tumour, pulmonary hypertension, cocaine and stimulants</li></ul></div></div>
 <table class="tbl"><tr><th></th><th>Benign / MSK</th><th>Cardiac</th></tr>
 <tr><td>Aggravating</td><td>Random including rest, pleuritic, body position</td><td><span class="k">Exercise and only exercise</span>, at a predictable exertion</td></tr>
@@ -143,7 +143,7 @@ secs:[
 <tr><td>Acute (0-9 days)</td><td>Microvascular angiitis, endarteritis</td><td>Classic signs; thrombocytopenia, aseptic meningitis, sterile pyuria, ↑ CRP; rarely HF, arrhythmia</td></tr>
 <tr><td>Subacute (weeks 2-4)</td><td><span class="k">Coronary panvasculitis: aneurysms and thrombus</span></td><td>Desquamation of hands and feet, fever settles; <b>thrombocytosis</b></td></tr>
 <tr><td>Convalescent and chronic (1 month-4 y)</td><td>Coronary scarring, stenosis, calcification; myocardial fibrosis</td><td>CRP normalises</td></tr></table>
-<ul><li>Coronary aneurysm risk: <span class="k">25% untreated, 4% if treated within 10 days</span> of fever onset (Japanese > Hispanic > Caucasian > African).</li>
+<ul><li>Coronary aneurysm risk: 25% untreated, 4% if treated within 10 days of fever onset (Japanese > Hispanic > Caucasian > African).</li>
 <li><b>Prevent:</b> <span class="k">IVIG</span> (lowers aneurysm risk) + ASA (traditional).</li>
 <li><b>If coronary complications:</b> ongoing antiplatelets, anticoagulation, exercise restriction, lifelong follow-up, possibly stenting or CABG.</li></ul>
 `}],
@@ -161,7 +161,7 @@ secs:[
 <li>US 2008: an event every 26 s, a death every 60 s; <b>1 death in 5</b> from CAD; <b>37%</b> of those who have an event die within a year.</li>
 <li>Atherothrombosis shows up as <b>stroke and TIA, angina and MI, and PAD</b> (claudication, rest pain, gangrene).</li></ul>
 <table class="tbl"><tr><th>Symptomatic disease locations (REACH)</th><th>Risk factors only</th><th>1</th><th>2</th><th>3</th></tr>
-<tr><td>1-year CV death, MI, stroke or admission</td><td>5.3%</td><td>12.6%</td><td>21.1%</td><td><span class="k">26.3%</span></td></tr></table>
+<tr><td>1-year CV death, MI, stroke or admission</td><td>5.3%</td><td>12.6%</td><td>21.1%</td><td>26.3%</td></tr></table>
 <p><span class="k">Risk rises sharply with diffuse vascular disease.</span></p>
 `},
 {t:"Which lesions and patients benefit from CABG", lo:[1], y:"H", h:`
@@ -196,16 +196,16 @@ secs:[
 <tr><td><b>MI</b></td><td>Listed among the morbidities</td></tr></table>
 <p class="small">The transfusion slide lists "GP IIa/IIIb inhibitors"; the drug class is glycoprotein IIb/IIIa inhibitors.</p>
 `},
-{t:"Long-term results", lo:[1], y:"H", h:`
+{t:"Long-term results", lo:[1], y:"M", h:`
 <p class="why">This is why we operate: CABG is durable, and the late predictors are the risk factors you can still change.</p>
 <table class="tbl"><tr><th></th><th>5 years</th><th>10 years</th></tr>
-<tr><td>Survival</td><td><span class="k">92%</span></td><td><span class="k">81%</span></td></tr>
+<tr><td>Survival</td><td>92%</td><td>81%</td></tr>
 <tr><td>Freedom from angina</td><td>83%</td><td>63%</td></tr></table>
 <p>Fairly constant since the 1970s. Survival falls with worse LV function (good > moderate > severe dysfunction).</p>
 <div class="box"><b>Predictors of late mortality:</b> advanced age, low LVEF, <span class="k">no internal thoracic artery graft</span>, smoking, three vessel or left main disease, hypertension, high cholesterol, incomplete revascularisation, diabetes.</div>
 `},
 {t:"After CABG: medical therapy, and CABG vs PCI", lo:[2], y:"H", h:`
-<p class="why"><span class="k">CABG is not a curative procedure</span>: the drugs and habits afterwards protect the grafts and the native vessels.</p>
+<p class="why">CABG is not a curative procedure: the drugs and habits afterwards protect the grafts and the native vessels.</p>
 <div class="cmp"><div><h5>Lifestyle</h5><ul><li>Weight loss</li><li><b>Smoking cessation</b></li><li>Exercise, cardiac rehabilitation, psychosocial support</li></ul></div><div><h5>Medical management</h5><ul><li><span class="k">ASA</span> (cuts vein graft occlusion early, at 1 year and late)</li><li><b>Ticagrelor or clopidogrel</b></li><li><span class="k">Statin</span></li><li><b>β-blocker</b></li><li><span class="k">ACE inhibitor</span></li></ul></div></div>
 <table class="tbl"><tr><th>Post-CABG intervention</th><th>Class / level</th></tr>
 <tr><td>Antiplatelet therapy, ACE inhibitors, statins</td><td>I / A</td></tr>
@@ -222,10 +222,10 @@ cards:[["How does 1-year CV event risk change with the number of diseased vascul
 big:"After a first vascular event the risk of the next one is several times higher, and cardiac rehab (risk factor treatment, adherence, and a FITT exercise prescription set by risk stratification) halves death and readmission while being very safe.",
 los:["Benefits of cardiac rehab and secondary prevention","Review the CR strategy","Reinforce the need for paradigm or system change","Cardiac rehab as an exemplar of chronic CVD management"],
 secs:[
-{t:"Why secondary prevention: risk after a first event", lo:[1], y:"H", h:`
+{t:"Why secondary prevention: risk after a first event", lo:[1], y:"M", h:`
 <p class="why">Secondary prevention matters because the patient who has had one event is the highest risk person you will see.</p>
 <table class="tbl"><tr><th>Initial event</th><th>Future risk of MI</th><th>Future risk of stroke</th></tr>
-<tr><td>Stroke</td><td>2-3×</td><td><span class="k">9×</span></td></tr>
+<tr><td>Stroke</td><td>2-3×</td><td>9×</td></tr>
 <tr><td>MI</td><td><span class="k">5-7×</span></td><td>3-4×</td></tr>
 <tr><td>PVD</td><td>2-3×</td><td>2-3×</td></tr></table>
 <div class="box"><b>Principles of risk reduction, "cardiac rehab for all":</b> includes secondary prevention; actual or virtual program; healthy lifestyles; <span class="k">sensible regular exercise is key</span> (target HR from a treadmill test, <b>10 beats/min below the ischemic threshold</b>); avoid sudden severe stress (wet snow shovelling) and provoking symptoms; <b>address anxiety and depression</b>.</div>
@@ -239,20 +239,20 @@ secs:[
 <table class="tbl"><tr><th>Inpatient</th><th colspan="4">Outpatient (about 6 months)</th></tr>
 <tr><td><b>Identify the patient:</b> smoking cessation, initial activity assessment, outpatient referral</td><td><b>Evaluate:</b> history, risk factors, exercise stress test, vocational counselling</td><td><b>Prescribe exercise:</b> aerobic, resistance; on-site or at home</td><td><b>Modify risk factors:</b> education, nutrition, exercise, medication</td><td><b>Long-term goals:</b> physical, vocational, psychological, clinical</td></tr></table>
 <p><b>Mediterranean diet:</b> mainly grains, fruit, beans, vegetables; moderate fish and cheese; plenty of olive oil and garlic; very little red meat; up to 2 glasses of wine a day for men, 1 for women.</p>
-<p><b>Post-ACS pharmacotherapy</b> (CCS): dual antiplatelets (ASA 81 + ticagrelor 90 bid for 1 year), high-dose statin, ACE inhibitor and β-blocker (especially with HF or LVEF &lt;40%), BP and glucose control, and referral to cardiac rehab. Without them about <b>30%</b> have a second MI within 10 years (6 in 20); ASA lowers that risk by about 30%, ACE inhibitor 20%, statin 25% and β-blocker 25%, and <span class="k">all four together leave about 2 in 20</span>, on top of lifestyle change.</p>
+<p><b>Post-ACS pharmacotherapy</b> (CCS): dual antiplatelets (ASA 81 + ticagrelor 90 bid for 1 year), high-dose statin, ACE inhibitor and β-blocker (especially with HF or LVEF &lt;40%), BP and glucose control, and referral to cardiac rehab. Without them about <b>30%</b> have a second MI within 10 years (6 in 20); ASA lowers that risk by about 30%, ACE inhibitor 20%, statin 25% and β-blocker 25%, and all four together leave about 2 in 20, on top of lifestyle change.</p>
 `},
 {t:"The evidence for cardiac rehab", lo:[1,3], y:"H", h:`
 <p class="why">The gap between proven benefit and who actually attends is the "system change" the lecture asks for.</p>
 <ul><li><b>Cochrane meta-analysis</b> (exercise-based CR vs usual care): <span class="k">CV mortality RR 0.74, hospitalisation RR 0.82</span>.</li>
 <li><b>Ontario real world:</b> <span class="k">&gt;50% fewer deaths</span> with CR; high adherence saves about <b>$3,000 per patient per year</b> (Toronto).</li>
-<li><b>London hybrid CR:</b> about 50% fewer deaths or admissions for MI or HF; over 10 years 26% vs 44% had an event, <span class="k">NNT 6</span> to prevent one death or readmission.</li>
+<li><b>London hybrid CR:</b> about 50% fewer deaths or admissions for MI or HF; over 10 years 26% vs 44% had an event, NNT 6 to prevent one death or readmission.</li>
 <li>Closing Ontario's gap (60,000 patients a year not getting CR) could spare about 5,000 deaths or readmissions.</li>
-<li>2017 ESC STEMI guideline: <span class="k">participation in cardiac rehab is class I, level A</span>.</li></ul>
-<p class="small">The rehab trials and registry figures differ: trials give a 20-30% relative reduction, real-world programs report 40-60%.</p>
+<li>2017 ESC STEMI guideline: participation in cardiac rehab is class I, level A.</li></ul>
+<p class="small">The rehab trials and registry figures differ: <span class="k">trials give a 20-30% relative reduction, real-world programs report 40-60%</span>.</p>
 `},
-{t:"Fitness, exertion and risk stratification", lo:[2], y:"M", h:`
+{t:"Fitness, exertion and risk stratification", lo:[2], y:"L", h:`
 <p class="why">Fitness is a vital sign of prognosis, and risk stratification is what makes exercise safe.</p>
-<ul><li><b>Strenuous exertion (&gt;6 METs)</b> raises MI risk within the hour (RR 6 overall), but far less in the habitually active: <span class="k">RR 107 if &lt;1 session a week vs 2.4 if ≥5 a week</span>.</li>
+<ul><li><b>Strenuous exertion (&gt;6 METs)</b> raises MI risk within the hour (RR 6 overall), but far less in the habitually active: RR 107 if &lt;1 session a week vs 2.4 if ≥5 a week.</li>
 <li>Acute triggers act through heavy lifting and straining, anger and anxiety, alcohol, caffeine and drugs (cocaine, marijuana), air pollution and infection → sympathetic activation, BP rise, platelet activation → plaque rupture and thrombosis.</li>
 <li>Low fitness (&lt;5 METs) roughly doubles risk of death across hypertension, COPD, diabetes, smoking, BMI and cholesterol, compared with &gt;8 METs.</li>
 <li><b>Initial CR fitness</b> predicts survival (peak VO2 &gt;6.2 vs &lt;4.2 METs), and <b>improving</b> by &gt;0.7 METs adds more.</li></ul>
@@ -263,13 +263,13 @@ secs:[
 <p><span class="k">FITT = Frequency, Intensity, Time, Type</span>. Prescriptions come from risk stratification, by trained and certified staff.</p>
 <table class="tbl"><tr><th></th><th>Aerobic</th><th>Resistance</th></tr>
 <tr><td>Warm-up</td><td colspan="2">5-10 min at about 20-35% of HR reserve</td></tr>
-<tr><td>Frequency</td><td><span class="k">3-5 × per week</span></td><td>2-3 × per week</td></tr>
+<tr><td>Frequency</td><td>3-5 × per week</td><td>2-3 × per week</td></tr>
 <tr><td>Intensity</td><td><span class="k">40-85% of HRR</span> (50-80% of VO2max, HRmax or HRR)</td><td>Upper body 30-40% of 1RM; <span class="k">lower body 50-60% of 1RM</span></td></tr>
 <tr><td>Time</td><td>20-40 min</td><td>1-3 sets of 12-15 reps</td></tr>
 <tr><td>Type</td><td>Aerobic activities</td><td>6-10 exercises, upper and lower body</td></tr>
 <tr><td>Cool-down</td><td colspan="2">5-10 min at &lt;60% of maximum HR</td></tr></table>
 <div class="box"><b>Target HR by heart rate reserve (preferred):</b> <span class="k">(intensity factor) × (peak HR − rest HR) + rest HR</span>. Start deconditioned patients at 50%, target 70%. Time and type depend on exercise tolerance, functional capacity, disease burden and symptoms.</div>
-<p><b>Safety:</b> <span class="k">exercise is very, very safe</span>: in 3,300 CR patients over 16 years there were 5 serious cardiac events, under 1 per 50,000 hours of exercise.</p>
+<p><b>Safety:</b> exercise is very, very safe: in 3,300 CR patients over 16 years there were 5 serious cardiac events, under 1 per 50,000 hours of exercise.</p>
 `}],
 rr:["After MI: 5-7× risk of another MI; after stroke: 9× risk of another stroke; after PVD: 2-3× both.","Exercise target HR from a treadmill test: 10 beats/min below the ischemic threshold; avoid sudden severe exertion.","CR = risk factor therapy + behaviour change and adherence + therapeutic exercise; inpatient identification then a 6-month outpatient phase.","Mediterranean diet: grains, fruit, beans, vegetables, fish, olive oil; little red meat; wine 2/day men, 1/day women.","Cochrane: CR cuts CV mortality (RR 0.74) and admissions (RR 0.82); Ontario >50% fewer deaths; $3,000/patient/year saved.","London hybrid CR NNT 6; CR is class I, level A (ESC 2017).","Strenuous exertion MI risk: RR 107 if sedentary vs 2.4 if exercising ≥5×/week.","Duke Treadmill Score = time − 5×ST − 4×angina index; annual death <2% low, >5% high.","FITT aerobic: 3-5×/wk, 40-85% HRR, 20-40 min. Resistance: 2-3×/wk, upper 30-40% and lower 50-60% 1RM, 12-15 reps.","HRR target = factor × (peak − rest) + rest; start 50%, aim 70%. <1 serious event per 50,000 exercise hours."],
 cards:[["Future MI risk after a first MI?","5-7 times the primary prevention risk."],["Future stroke risk after a first stroke?","9 times."],["How is the exercise target heart rate set in CR?","From a treadmill test: 10 beats/min below the ischemic threshold."],["Name an activity cardiac patients should avoid.","Sudden severe exertion, e.g. shovelling wet snow."],["Three components of cardiac rehabilitation?","Targeted risk factor therapies, behaviour modification (lifestyle and adherence), therapeutic exercise."],["How long is the outpatient phase of CR?","About 6 months."],["Five stages of the CR strategy?","Identify the patient (inpatient), evaluate, prescribe exercise, modify risk factors, set long-term goals."],["Wine allowance in the Mediterranean diet slide?","2 glasses a day for men, 1 for women."],["Cochrane CR effect on CV mortality and hospitalisation?","RR 0.74 and 0.82."],["Relative risk reduction in mortality from CR in trials vs real world?","About 20-30% in trials; 40-60% in real-world programs."],["Cost saving with high CR adherence (Toronto)?","About $3,000 per patient per year."],["NNT for London hybrid CR to prevent one death or readmission?","6."],["ESC class and level for cardiac rehab after STEMI?","Class I, level A."],["MI risk in the hour after >6 MET exertion in a sedentary vs very active person?","RR 107 (<1/week) vs 2.4 (≥5/week)."],["Four 'life saving' drugs after MI and their approximate risk reductions?","ASA ~30%, ACE inhibitor ~20%, statin ~25%, β-blocker ~25%; together they cut 10-year second MI risk from about 6 in 20 to 2 in 20."],["Fitness thresholds tied to survival at CR entry?","Peak VO2 above 6.2 METs vs below 4.2 METs."],["Fitness gain in CR that predicts better survival?","More than 0.7 METs."],["Duke Treadmill Score formula?","Exercise time − (5 × max ST depression) − (4 × angina index)."],["DTS annual death risk categories?","Low <2%, intermediate 2-5%, high >5%."],["What does FITT stand for?","Frequency, Intensity, Time, Type."],["Aerobic training frequency and intensity?","3-5 times a week at 40-85% of heart rate reserve."],["Aerobic training session length?","20-40 minutes."],["Resistance training intensity?","Upper body 30-40% of 1RM; lower body 50-60% of 1RM."],["Resistance training sets and reps?","1-3 sets of 12-15 repetitions, 6-10 exercises."],["Heart rate reserve target formula?","(Intensity factor) × (peak HR − rest HR) + rest HR."],["Starting and target intensity factor?","Start at 50% if deconditioned; target 70%."],["Warm-up and cool-down intensities?","Warm-up 20-35% of HRR; cool-down below 60% of max HR."],["How safe is supervised CR exercise?","Very safe: under 1 serious event per 50,000 hours."]]}
@@ -283,7 +283,7 @@ secs:[
 <p class="why">The lecture opens with a riddle: whose leg survives longer, the fit 50-year-old marathoner with atrial fibrillation and a popliteal embolus, or the 50-year-old smoker with longstanding claudication who occludes a tight popliteal stenosis? <span class="k">The smoker's</span>, because his collaterals were already built.</p>
 <div class="tree"><b>Limb ischemia</b><ul><li><b>Acute:</b> embolic or thrombotic</li><li><b>Chronic:</b> functional (intermittent claudication) or limb threatening (critical limb ischemia: rest pain, tissue loss, gangrene)</li></ul></div>
 <table class="tbl"><tr><th></th><th>Embolic</th><th>Thrombotic</th></tr>
-<tr><td>Where</td><td>Lodges at an <span class="k">arterial bifurcation</span> where vessels narrow; the common femoral is the most common site (about a third), then popliteal and iliac</td><td>Clot forms on progressive atherosclerotic narrowing in the leg arteries</td></tr>
+<tr><td>Where</td><td>Lodges at an arterial bifurcation where vessels narrow; the common femoral is the most common site (about a third), then popliteal and iliac</td><td>Clot forms on progressive atherosclerotic narrowing in the leg arteries</td></tr>
 <tr><td>Collaterals</td><td><span class="k">None</span>: often a normal artery, so catastrophic</td><td><b>Robust</b>, so less dramatic</td></tr>
 <tr><td>Picture</td><td>Acute <b>white leg</b> with complete neurosensory deficit; progressive as secondary thrombus forms above and below</td><td>Usually a history of claudication; critical ischemia is the end result</td></tr>
 <tr><td>Causes</td><td><span class="k">Cardiac source most common</span>: AF (left atrial appendage thrombus), mural thrombus after acute MI, mechanical valves (mitral highest risk), endocarditis, cardiac tumour (send to pathology if young). Paradoxical: DVT through a PFO. Also aneurysms and atheroma</td><td>Atherosclerosis; also hypercoagulability, arterial dissection, bypass graft occlusion</td></tr></table>
@@ -291,7 +291,7 @@ secs:[
 {t:"Acute limb ischemia: the 6 Ps and first steps", lo:[3,4], y:"H", h:`
 <p class="why">The clock is the point: <span class="k">irreversible muscle necrosis within 6-8 hours</span>, so duration is the most important part of the history.</p>
 <div class="mn"><b>6 Ps</b> (sudden embolic SFA occlusion): <b>Pulseless</b>, <b>Paresthesia</b>, <b>Pain</b>, <b>Paresis</b>, <b>Polar</b> (cold), <b>Pallor</b>.</div>
-<ul><li>Tissues fail in order of sensitivity: sensory nerves (paresthesia, pain; <span class="k">numbness is an early sign</span>) → motor nerves (paresis) → skin (polar, pallor) → muscle (<span class="k">tenderness is a late sign</span>).</li>
+<ul><li>Tissues fail in order of sensitivity: sensory nerves (paresthesia, pain; numbness is an early sign) → motor nerves (paresis) → skin (polar, pallor) → muscle (tenderness is a late sign).</li>
 <li>A thrombotic SFA occlusion may be asymptomatic; the picture depends on artery size and collaterals, and causes can be mixed.</li>
 <li>Ask about claudication and AF. <span class="k">Normal pulses in the other leg point to embolism.</span> A strong pulse can still sit over an occlusion (water-hammer effect).</li></ul>
 <table class="tbl"><tr><th>Initial management</th><th>Detail</th></tr>
@@ -299,12 +299,12 @@ secs:[
 <tr><td>Oxygen</td><td>By facemask</td></tr>
 <tr><td>IV hydration</td><td>Monitor urine output</td></tr>
 <tr><td>Analgesia; thrombophilia screen if indicated</td><td></td></tr></table>
-<p><b>Investigations:</b> ultrasound, CT angiogram, angiography. <b>Endovascular:</b> thrombolysis, angioplasty, stenting. <b>Open:</b> thromboembolectomy, bypass, fasciotomy, amputation. It is a serious problem: <span class="k">mortality 25%, amputation 20%</span>.</p>
-<p><b>Compartment syndrome:</b> the slide shows swollen leg compartments and the pressures along the circulation (artery 100, capillary bed 5-7, vein 4-0 mmHg); once swelling after reperfusion raises compartment pressure past capillary pressure, tissue flow stops, which is what <b>fasciotomy</b> releases.</p>
+<p><b>Investigations:</b> ultrasound, CT angiogram, angiography. <b>Endovascular:</b> thrombolysis, angioplasty, stenting. <b>Open:</b> thromboembolectomy, bypass, fasciotomy, amputation. It is a serious problem: mortality 25%, amputation 20%.</p>
+<p><b>Compartment syndrome:</b> the slide shows swollen leg compartments and the pressures along the circulation (artery 100, capillary bed 5-7, vein 4-0 mmHg); once swelling after reperfusion raises compartment pressure past capillary pressure, tissue flow stops, which is what <span class="k"><b>fasciotomy</b></span> releases.</p>
 `},
 {t:"Chronic disease: claudication and the ABI", lo:[1,2,4], y:"H", h:`
 <p class="why">Claudication is common, rarely costs the leg, but marks a patient likely to die of coronary disease.</p>
-<ul><li><b>Risk factors:</b> <span class="k">smoking, diabetes, hypertension, hyperlipidemia</span>, genetics. Operative risk comes from CAD, CVD and COPD.</li>
+<ul><li><b>Risk factors:</b> smoking, diabetes, hypertension, hyperlipidemia, genetics. Operative risk comes from CAD, CVD and COPD.</li>
 <li><b>Claudication:</b> pain in a functional muscle group brought on by a <span class="k">predictable exertion and promptly relieved by rest</span> (reproducible); typically the calf, sometimes thigh or buttock.</li>
 <li><b>Investigations:</b> non-invasive flow studies such as the <b>ABI</b>; then CT angiography or angiography.</li>
 <li><b>Treatment:</b> <span class="k">medical management first</span>, the slide's "ABCDE'S" (antiplatelet, blood pressure, cholesterol, diabetes, exercise, smoking cessation).</li></ul>
@@ -313,20 +313,20 @@ secs:[
 <tr><td><span class="k">&lt;0.5</span></td><td>Severe: <b>ischemic rest pain</b></td></tr>
 <tr><td><span class="k">&lt;0.3</span></td><td>Severe ischemia: <b>tissue loss, gangrene</b></td></tr></table>
 <p class="small">The slide's ABI bands overlap (0.7-0.9 and 0.6-0.8) and leave 0.5-0.6 unassigned; learn the anchors: about 1 normal, &lt;0.5 rest pain, &lt;0.3 tissue loss. The slide gives ABCDE'S only as a mnemonic; the letters here are filled in from its risk factor and medical therapy slides.</p>
-<div class="box"><b>Claudication outcomes:</b> symptoms stay the same, improve or worsen; only <b>5% need surgery over 5 years</b>; <span class="k">amputation about 2% over 5-10 years</span>; but <span class="k">mortality 30%, 50%, 70% at 5, 10, 15 years</span> from coexisting CAD.</div>
+<div class="box"><b>Claudication outcomes:</b> symptoms stay the same, improve or worsen; only <b>5% need surgery over 5 years</b>; amputation about 2% over 5-10 years; but mortality 30%, 50%, 70% at 5, 10, 15 years from coexisting CAD.</div>
 `},
 {t:"Critical limb ischemia and who gets intervention", lo:[1,5], y:"H", h:`
 <p class="why">Intervention is for limbs at risk; the line between that and lifestyle-limiting pain is where the debate sits.</p>
 <p><b>Critical limb ischemia</b> = <span class="k">ischemic rest pain or tissue loss (ulcer, gangrene)</span>. Same investigations: flow studies, then CT or catheter angiography.</p>
 <p><b>Management:</b> medical therapy still matters (risk factor modification, <b>antiplatelet therapy</b>) plus revascularisation: open bypass or endovascular.</p>
 <div class="cmp"><div><h5>Critical limb ischemia</h5><ul><li>Rest pain, tissue loss</li><li><span class="k">Intervention: no controversy</span></li><li>Unless "saving the limb" would "threaten life"</li></ul></div><div><h5>Disabling claudication</h5><ul><li>"Economic claudicants" (can't work)</li><li><b>More controversial</b></li><li>Risk of worsening ischemia; cost</li></ul></div></div>
-<p><b>Bypass or endovascular depends on:</b> age, <span class="k">anatomy</span> (the slide's capitals), availability of vein conduit, comorbidities and life expectancy, indication, patient preference.</p>
+<p><b>Bypass or endovascular depends on:</b> age, anatomy (the slide's capitals), availability of vein conduit, comorbidities and life expectancy, indication, patient preference.</p>
 `},
 {t:"Open bypass vs endovascular revascularisation", lo:[6], y:"M", h:`
 <p class="why">The two are complementary; the trade is durability against invasiveness.</p>
 <p><b>Bypass anatomy:</b> inflow usually the <b>common femoral artery</b>; outflow the popliteal (above or below knee) or anterior tibial, posterior tibial or peroneal; conduit <span class="k">autogenous vein</span> (long or small saphenous, arm vein) or synthetic (Gore-Tex).</p>
 <table class="tbl"><tr><th></th><th>Open surgical bypass</th><th>Percutaneous (angioplasty, stent, atherectomy)</th></tr>
-<tr><td>Good</td><td>Effective, <span class="k">durable</span> (good anatomy and quality vein), long track record, inexpensive unless complications</td><td>Effective short to mid term, <span class="k">minimally invasive</span>, no incision or wound problems, local anaesthetic, outpatient, minimal infection risk</td></tr>
+<tr><td>Good</td><td>Effective, <span class="k">durable</span> (good anatomy and quality vein), long track record, inexpensive unless complications</td><td>Effective short to mid term, minimally invasive, no incision or wound problems, local anaesthetic, outpatient, minimal infection risk</td></tr>
 <tr><td>Bad</td><td>General anaesthetic, long hospital stay, prolonged recovery, wound complications</td><td>Secondary re-interventions ("touch-ups"), less durable than vein bypass, cost debatable</td></tr>
 <tr><td>Ugly</td><td>Graft thrombosis (thrombolysis, redo surgery), infected grafts: high limb loss and mortality</td><td>Puncture site: expanding hematoma, pseudoaneurysm, arterial thrombosis; distal embolisation; may rarely limit later surgery</td></tr></table>
 `}],
@@ -339,14 +339,14 @@ los:["Define aneurysm","Outline where aneurysms occur","Discuss the pathophysiol
 secs:[
 {t:"Definition, sites and classification", lo:[1,2,4], y:"H", h:`
 <p class="why">Whether a dilated vessel counts as an aneurysm is pure arithmetic against its normal size, and the classification decides how it is treated.</p>
-<div class="box"><b>Aneurysm</b> = <span class="k">persistent, focal dilatation of a vessel to ≥50% above its normal diameter</span>, anywhere in the arterial or venous system. <b>Ectasia</b> = enlarged but &lt;50% (e.g. infrarenal aorta 2-3 cm).</div>
+<div class="box"><b>Aneurysm</b> = <span class="k">persistent, focal dilatation of a vessel to ≥50% above its normal diameter</span>, anywhere in the arterial or venous system. <b>Ectasia</b> = <span class="k">enlarged but &lt;50%</span> (e.g. infrarenal aorta 2-3 cm).</div>
 <table class="tbl"><tr><th>Vessel</th><th>Normal</th><th>Aneurysm</th></tr>
 <tr><td>Descending thoracic aorta</td><td>2.5 cm</td><td>3.75 cm</td></tr>
-<tr><td>Infrarenal (abdominal) aorta</td><td>2 cm</td><td><span class="k">3 cm</span></td></tr>
+<tr><td>Infrarenal (abdominal) aorta</td><td>2 cm</td><td>3 cm</td></tr>
 <tr><td>Common iliac</td><td>1.2 cm</td><td>1.8 cm</td></tr>
 <tr><td>Popliteal</td><td></td><td>&gt;1.5 cm</td></tr></table>
 <table class="tbl"><tr><th>Scheme</th><th>Types</th></tr>
-<tr><td>Layers involved</td><td><b>True</b> (all three layers) vs <span class="k">pseudoaneurysm</span>: a localised disruption of the wall walled off by adventitia or perivascular tissue and inflammation; often saccular</td></tr>
+<tr><td>Layers involved</td><td><b>True</b> (all three layers) vs pseudoaneurysm: a localised disruption of the wall walled off by adventitia or perivascular tissue and inflammation; often saccular</td></tr>
 <tr><td>Morphology</td><td><b>Fusiform</b> (usually degenerative) vs <b>saccular</b> (often traumatic or infectious)</td></tr>
 <tr><td>Cause</td><td><span class="k">Degenerative (most common)</span>; rarer: infectious, traumatic, inflammatory, post-dissection, connective tissue (Marfan's)</td></tr>
 <tr><td>Relation to renals (AAA)</td><td>Infrarenal, juxtarenal, pararenal, suprarenal: <b>the closer to the renals, the harder to treat</b></td></tr>
@@ -355,15 +355,15 @@ secs:[
 `},
 {t:"Why degenerative aneurysms form", lo:[3], y:"M", h:`
 <p class="why">The same risk factors as atherosclerosis, acting for years on a susceptible wall.</p>
-<div class="cmp"><div><h5>Chronic arterial stressor</h5><ul><li><span class="k">Cigarette smoking</span> (collagenase)</li><li>Hypertension</li><li>Inflammation</li></ul></div><div><h5>Genetically susceptible person</h5><ul><li>Matrix metalloproteinases (<b>MMP-9</b>)</li><li>Inherited connective tissue disease (Marfan's)</li></ul></div></div>
+<div class="cmp"><div><h5>Chronic arterial stressor</h5><ul><li>Cigarette smoking (collagenase)</li><li>Hypertension</li><li>Inflammation</li></ul></div><div><h5>Genetically susceptible person</h5><ul><li>Matrix metalloproteinases (<b>MMP-9</b>)</li><li>Inherited connective tissue disease (Marfan's)</li></ul></div></div>
 <p>Over <b>years</b> these produce slowly growing, usually <b>fusiform</b> aneurysms of major vessels (sometimes called atherosclerotic).</p>
-<p><b>AAA:</b> prevalence about <span class="k">4-5% of men aged 50-79</span>. Risk factors: <span class="k">smoking (5×)</span>, family history, high cholesterol, hypertension, male sex, age, Caucasian.</p>
+<p><b>AAA:</b> prevalence about 4-5% of men aged 50-79. Risk factors: <span class="k">smoking (5×)</span>, family history, high cholesterol, hypertension, male sex, age, Caucasian.</p>
 <p><b>Family history:</b> 15-25% of patients having AAA repair have a first-degree relative with one (more often in women, multiple aneurysms, younger patients); sibling risk 7%, or 12% if the proband is a woman.</p>
 `},
 {t:"Presentation, imaging and screening", lo:[5,6,7], y:"H", h:`
 <p class="why">Aneurysms are silent until they rupture, so finding them depends on the right test in the right group.</p>
 <ul><li><span class="k">Most are asymptomatic</span>; pain and embolic events are very rare for aortic aneurysms.</li>
-<li><b>What repair prevents:</b> <span class="k">rupture for aortic aneurysms</span>; <span class="k">embolisation and thrombosis (limb loss) for peripheral ones</span> (popliteal, femoral).</li>
+<li><b>What repair prevents:</b> rupture for aortic aneurysms; embolisation and thrombosis (limb loss) for peripheral ones (popliteal, femoral).</li>
 <li><b>Natural history:</b> they <span class="k">never regress</span>; degenerative ones are stable or grow <b>1-3 mm/year</b>, faster when larger; saccular, pseudo and infected ones grow faster and rupture smaller.</li></ul>
 <table class="tbl"><tr><th>Test</th><th>Role</th></tr>
 <tr><td>Physical exam</td><td>Misses about half of 3.5-6 cm aneurysms; poor for size</td></tr>
@@ -376,23 +376,23 @@ secs:[
 {t:"Rupture risk and when to repair", lo:[8,9], y:"H", h:`
 <p class="why">Repair is prophylactic, so it only makes sense when rupture risk outweighs operative risk and the patient will live long enough to benefit.</p>
 <table class="tbl"><tr><th>AAA diameter</th><th>Annual rupture risk</th></tr>
-<tr><td>&lt;5 cm</td><td>&lt;1%</td></tr><tr><td>5.5 cm</td><td>5-10%</td></tr><tr><td>6-6.5 cm</td><td>10-15%</td></tr><tr><td>6.5-6.9 cm</td><td>15-20%</td></tr><tr><td>&gt;7 cm</td><td><span class="k">30%</span></td></tr></table>
-<div class="box"><b>Repair an infrarenal AAA when:</b> <span class="k">diameter ≥5.5 cm in men, 5 cm in women</span>; growth &gt;1 cm in a year; symptoms; rupture; saccular shape. The patient must be fit (no severe CHF, COPD, ESRD, cirrhosis), decided case by case.</div>
-<ul><li>Four RCTs (ADAM, UKSAT open; CAESAR, PIVOTAL endovascular) of 4-5.4 cm aneurysms: <span class="k">no survival benefit from earlier repair</span>, even endovascular.</li>
+<tr><td>&lt;5 cm</td><td>&lt;1%</td></tr><tr><td>5.5 cm</td><td>5-10%</td></tr><tr><td>6-6.5 cm</td><td>10-15%</td></tr><tr><td>6.5-6.9 cm</td><td>15-20%</td></tr><tr><td>&gt;7 cm</td><td>30%</td></tr></table>
+<div class="box"><b>Repair an infrarenal AAA when:</b> <span class="k">diameter ≥5.5 cm in men, 5 cm in women</span>; <span class="k">growth &gt;1 cm in a year</span>; symptoms; rupture; saccular shape. The patient must be fit (no severe CHF, COPD, ESRD, cirrhosis), decided case by case.</div>
+<ul><li>Four RCTs (ADAM, UKSAT open; CAESAR, PIVOTAL endovascular) of 4-5.4 cm aneurysms: no survival benefit from earlier repair, even endovascular.</li>
 <li><b>Pseudoaneurysms and mycotic (infected) aneurysms</b>: <span class="k">repair regardless of size</span>; 5.5 cm applies only to degenerative ones.</li>
-<li><b>Medical therapy:</b> CV events (MI, stroke, death), not rupture, are the <span class="k">leading cause of death during surveillance</span>. Stop smoking and control BP (modest effect on rupture). Doxycycline, statins, β-blockers and ACEi have equivocal evidence for slowing growth, but most patients should be on ASA (or clopidogrel), β-blocker, ACEi and a statin for CV risk anyway. Nothing shrinks an aneurysm.</li></ul>
+<li><b>Medical therapy:</b> CV events (MI, stroke, death), not rupture, are the leading cause of death during surveillance. Stop smoking and control BP (modest effect on rupture). Doxycycline, statins, β-blockers and ACEi have equivocal evidence for slowing growth, but most patients should be on ASA (or clopidogrel), β-blocker, ACEi and a statin for CV risk anyway. Nothing shrinks an aneurysm.</li></ul>
 <p class="small">The slide spells the endovascular trial "CAESER"; it is CAESAR.</p>
 `},
-{t:"Open repair vs EVAR", lo:[8,10], y:"H", h:`
+{t:"Open repair vs EVAR", lo:[8,10], y:"M", h:`
 <p class="why">Most patients now choose EVAR; the price is lifelong imaging because of endoleaks.</p>
 <table class="tbl"><tr><th></th><th>Open repair</th><th>EVAR (endovascular)</th></tr>
 <tr><td>How</td><td>Long abdominal incision; graft sewn into the aorta, aneurysm excluded</td><td>Stent graft placed from inside the vessel under X-ray guidance; anatomy must suit</td></tr>
-<tr><td>Perioperative mortality</td><td>3-5%</td><td><span class="k">0.5-1%</span></td></tr>
+<tr><td>Perioperative mortality</td><td>3-5%</td><td>0.5-1%</td></tr>
 <tr><td>Major morbidity</td><td>20-30%</td><td>Minimal</td></tr>
 <tr><td>Stay</td><td>7 days</td><td>1-2 days</td></tr>
-<tr><td>Follow-up</td><td>No surveillance imaging</td><td><span class="k">Yearly CT or US</span>; 5-15% need secondary intervention</td></tr></table>
+<tr><td>Follow-up</td><td>No surveillance imaging</td><td>Yearly CT or US; 5-15% need secondary intervention</td></tr></table>
 <p class="small">The slides give EVAR re-intervention as 5-15% on the comparison table and 10-20% on the next slide.</p>
-<p><span class="k">Mortality is equivalent at 3-4 years.</span> Open repair is mostly for patients whose anatomy doesn't suit EVAR; a frail patient (CHF, CAD, COPD) is better served by EVAR.</p>
+<p><span class="k">Mortality is equivalent at 3-4 years.</span> Open repair is mostly for patients whose anatomy doesn't suit EVAR; <span class="k">a frail patient (CHF, CAD, COPD) is better served by EVAR</span>.</p>
 <table class="tbl"><tr><th>Endoleak (blood filling the sac around the stent)</th><th>Action</th></tr>
 <tr><td>Type I and III (major)</td><td>Usually always repaired</td></tr>
 <tr><td>Type II: backfilling from patent sac branches (lumbar arteries, IMA)</td><td>Often observed</td></tr></table>
@@ -400,11 +400,11 @@ secs:[
 `},
 {t:"Ruptured AAA, thoracic and popliteal aneurysms", lo:[10], y:"H", h:`
 <p class="why">Rupture is the catastrophe screening tries to prevent, and each other site has its own threshold and goal.</p>
-<div class="warn"><b>Ruptured AAA:</b> overall mortality <span class="k">80%</span>; 40-50% even for those who reach hospital. <span class="k">Triad: hypotension, abdominal pain radiating to the back, pulsatile abdominal mass.</span> There is no "stable" or "leaking" aneurysm: all are ruptured until proven otherwise. Median survival without repair 6-8 h. CT if relatively stable to check EVAR suitability; EVAR preferred if anatomy fits.</div>
+<div class="warn"><b>Ruptured AAA:</b> overall mortality <span class="k">80%</span>; 40-50% even for those who reach hospital. Triad: hypotension, abdominal pain radiating to the back, pulsatile abdominal mass. There is no "stable" or "leaking" aneurysm: all are ruptured until proven otherwise. Median survival without repair 6-8 h. CT if relatively stable to check EVAR suitability; EVAR preferred if anatomy fits.</div>
 <table class="tbl"><tr><th>Site</th><th>Key facts</th><th>Repair</th></tr>
 <tr><td><b>Thoracic aorta</b></td><td>Less common; more likely in women, aortic dissection, connective tissue disease, family history, multiple aneurysms</td><td><span class="k">6-6.5 cm</span>; endovascular even more beneficial (less death, morbidity, paraplegia)</td></tr>
 <tr><td><b>Thoracoabdominal</b></td><td>Very difficult to treat by either route</td><td>Open mortality 10-20%, paraplegia 10-20%</td></tr>
-<tr><td><b>Popliteal</b></td><td><span class="k">30-50% also have an AAA: screen them all</span>. Concern is embolism or thrombosis: thrombosed popliteal aneurysm → <b>&gt;30% limb loss</b></td><td>Thrombus load, previous embolisation, <b>size &gt;3-4 cm</b>; usually <b>open bypass</b> (endovascular occludes)</td></tr>
+<tr><td><b>Popliteal</b></td><td><span class="k">30-50% also have an AAA: screen them all</span>. Concern is embolism or thrombosis: thrombosed popliteal aneurysm → <b>&gt;30% limb loss</b></td><td>Thrombus load, previous embolisation, <b>size &gt;3-4 cm</b>; <span class="k">usually <b>open bypass</b></span> (endovascular occludes)</td></tr>
 <tr><td><b>Isolated iliac</b></td><td></td><td>4 cm</td></tr></table>
 <p class="small">The slides list post-dissection aneurysms and aortic dissection as a thoracic aneurysm risk but do not teach dissection itself.</p>
 `}],
